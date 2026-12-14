@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SMTP answer contract, Windows identity",
+  "description": "The model returns one object of this form. Fields outside the list are discarded before encoding.",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "integer",
+      "description": "Reply code.",
+      "minimum": 200,
+      "maximum": 559,
+      "x-destination": "reply"
+    },
+    "text": {
+      "type": "string",
+      "description": "Text of the last reply line, after the code.",
+      "x-destination": "reply"
+    },
+    "multiline": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Text of the preceding lines of a multiline reply.",
+      "x-destination": "reply"
+    },
+    "close": {
+      "type": "boolean",
+      "description": "Proposal to end the session. The service makes the final decision.",
+      "x-destination": "reply"
+    },
+    "starttls": {
+      "type": "boolean",
+      "description": "Set for a successful STARTTLS reply.",
+      "x-destination": "reply"
+    },
+    "state_changes": {
+      "type": "array",
+      "description": "Proposed state changes. The service validates each one against the current session before applying it.",
+      "items": {
+        "type": "object",
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "set_greeted",
+              "set_authenticated",
+              "set_mail_from",
+              "add_rcpt",
+              "clear_transaction",
+              "set_tls",
+              "note_sender",
+              "note_recipient",
+              "increment_stat"
+            ]
+          }
+        }
+      },
+      "x-destination": "session state"
+    },
+    "intent_detected": {
+      "type": "string",
+      "description": "One of nine intent labels aligned with MITRE ATT&CK Enterprise tactics.",
+      "enum": [
+        "Discovery",
+        "Credential Access",
+        "Collection",
+        "Persistence",
+        "Privilege Escalation",
+        "Exfiltration",
+        "Lateral Movement",
+        "Defense Evasion",
+        "Command and Control"
+      ],
+      "x-destination": "log"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence in the intent label.",
+      "x-destination": "log"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Short analyst note.",
+      "x-destination": "log"
+    }
+  },
+  "required": [
+    "code"
+  ],
+  "x-requested": [
+    "code",
+    "text",
+    "multiline",
+    "close",
+    "starttls",
+    "state_changes",
+    "intent_detected",
+    "confidence",
+    "notes"
+  ],
+  "x-service-owned": [
+    "line framing and hyphenation",
+    "greeting and host name",
+    "command sequence",
+    "session close"
+  ]
+}

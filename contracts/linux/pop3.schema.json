@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "POP3 answer contract, Linux identity",
+  "description": "The model returns one object of this form. Fields outside the list are discarded before encoding.",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "description": "Status indicator.",
+      "enum": [
+        "+OK",
+        "-ERR"
+      ],
+      "x-destination": "reply"
+    },
+    "text": {
+      "type": "string",
+      "description": "Remainder of the status line.",
+      "x-destination": "reply"
+    },
+    "multiline": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Lines of a multiline reply, without the final dot.",
+      "x-destination": "reply"
+    },
+    "mailbox_delta": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "uid": {
+            "type": "string"
+          },
+          "raw": {
+            "type": "string"
+          },
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "uid",
+          "raw"
+        ]
+      },
+      "description": "Messages to add to the mailbox of an unlisted account.",
+      "x-destination": "session state"
+    },
+    "state_changes": {
+      "type": "array",
+      "description": "Proposed state changes. The service validates each one against the current session before applying it.",
+      "items": {
+        "type": "object",
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "set_authenticated",
+              "set_username",
+              "set_session_field",
+              "mark_deleted",
+              "reset_deleted"
+            ]
+          }
+        }
+      },
+      "x-destination": "session state"
+    },
+    "close": {
+      "type": "boolean",
+      "description": "Proposal to end the session. The service makes the final decision.",
+      "x-destination": "reply"
+    },
+    "intent_detected": {
+      "type": "string",
+      "description": "One of nine intent labels aligned with MITRE ATT&CK Enterprise tactics.",
+      "enum": [
+        "Discovery",
+        "Credential Access",
+        "Collection",
+        "Persistence",
+        "Privilege Escalation",
+        "Exfiltration",
+        "Lateral Movement",
+        "Defense Evasion",
+        "Command and Control"
+      ],
+      "x-destination": "log"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence in the intent label.",
+      "x-destination": "log"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Short analyst note.",
+      "x-destination": "log"
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "x-requested": [
+    "status",
+    "text",
+    "multiline",
+    "mailbox_delta",
+    "state_changes",
+    "close",
+    "intent_detected",
+    "confidence",
+    "notes"
+  ],
+  "x-service-owned": [
+    "line framing",
+    "dot-stuffing and terminator",
+    "message numbers and sizes",
+    "session state"
+  ]
+}

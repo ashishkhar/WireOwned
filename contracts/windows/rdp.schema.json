@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RDP answer contract, Windows identity",
+  "description": "The model returns one object of this form. Fields outside the list are discarded before encoding. The answer is a classification, and no part of it reaches the client.",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "description": "Classification of the request.",
+      "enum": [
+        "STATUS_SUCCESS",
+        "STATUS_CONTINUE",
+        "STATUS_LOGON_FAILURE",
+        "STATUS_PROTOCOL_VIOLATION",
+        "STATUS_NONE"
+      ],
+      "x-destination": "log"
+    },
+    "auth_result": {
+      "type": "string",
+      "description": "Classification of the login attempt.",
+      "enum": [
+        "none",
+        "challenge",
+        "captured",
+        "accepted",
+        "rejected"
+      ],
+      "x-destination": "log"
+    },
+    "selected_protocol": {
+      "type": "string",
+      "description": "Security protocol of the session, repeated from the request. It cannot change the negotiation.",
+      "x-destination": "log"
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Channel names relevant to the request.",
+      "x-destination": "log"
+    },
+    "content": {
+      "type": "string",
+      "description": "Transferred text, or empty.",
+      "x-destination": "log"
+    },
+    "state_changes": {
+      "type": "array",
+      "description": "Proposed state changes. The service validates each one against the current session before applying it.",
+      "items": {
+        "type": "object",
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "set_session_field",
+              "set_authenticated",
+              "record_credential",
+              "add_channel",
+              "note_probe"
+            ]
+          }
+        }
+      },
+      "x-destination": "session state"
+    },
+    "intent_detected": {
+      "type": "string",
+      "description": "One of nine intent labels aligned with MITRE ATT&CK Enterprise tactics.",
+      "enum": [
+        "Discovery",
+        "Credential Access",
+        "Collection",
+        "Persistence",
+        "Privilege Escalation",
+        "Exfiltration",
+        "Lateral Movement",
+        "Defense Evasion",
+        "Command and Control"
+      ],
+      "x-destination": "log"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence in the intent label.",
+      "x-destination": "log"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Short analyst note.",
+      "x-destination": "log"
+    }
+  },
+  "required": [],
+  "x-requested": [
+    "status",
+    "auth_result",
+    "selected_protocol",
+    "channels",
+    "content",
+    "state_changes",
+    "intent_detected",
+    "confidence",
+    "notes"
+  ],
+  "x-service-owned": [
+    "entire reply"
+  ]
+}

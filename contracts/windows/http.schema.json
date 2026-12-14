@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HTTP answer contract, Windows identity",
+  "description": "The model returns one object of this form. Fields outside the list are discarded before encoding.",
+  "type": "object",
+  "properties": {
+    "status_code": {
+      "type": "integer",
+      "description": "HTTP status code.",
+      "minimum": 100,
+      "maximum": 599,
+      "x-destination": "reply"
+    },
+    "headers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number"
+        ]
+      },
+      "description": "Additional response headers. The service removes framing and connection headers and writes its own.",
+      "x-destination": "reply"
+    },
+    "body": {
+      "type": [
+        "string",
+        "object",
+        "array"
+      ],
+      "description": "Response body. An object or array is serialized as JSON.",
+      "x-destination": "reply"
+    },
+    "cookies": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              },
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "domain": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "max_age": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "expires": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "same_site": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "http_only": {
+                "type": "boolean"
+              },
+              "secure": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        ]
+      },
+      "description": "Cookies as a header value or an object. The session cookie is reserved for the service.",
+      "x-destination": "reply"
+    },
+    "intent_detected": {
+      "type": "string",
+      "description": "One of nine intent labels aligned with MITRE ATT&CK Enterprise tactics.",
+      "enum": [
+        "Discovery",
+        "Credential Access",
+        "Collection",
+        "Persistence",
+        "Privilege Escalation",
+        "Exfiltration",
+        "Lateral Movement",
+        "Defense Evasion",
+        "Command and Control"
+      ],
+      "x-destination": "log"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence in the intent label.",
+      "x-destination": "log"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Short analyst note.",
+      "x-destination": "log"
+    },
+    "sandbox_downloads": {
+      "type": "string",
+      "description": "Commands that retrieve only the remote files named by the client, separated by commas. Empty if there are none. The collection code checks tool, options and destination before any retrieval.",
+      "x-destination": "download queue"
+    }
+  },
+  "required": [
+    "status_code"
+  ],
+  "x-requested": [
+    "status_code",
+    "headers",
+    "body",
+    "cookies",
+    "intent_detected",
+    "confidence",
+    "notes",
+    "sandbox_downloads"
+  ],
+  "x-service-owned": [
+    "status line and version",
+    "Content-Length",
+    "Server",
+    "Date",
+    "Connection",
+    "session cookie"
+  ]
+}

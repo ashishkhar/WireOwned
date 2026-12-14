@@ -1,0 +1,21 @@
+{
+  "python_path": [],
+  "ssh_server": "SSHServer",
+  "ssh_process": "serve_client",
+  "identities": {
+    "linux": {
+      "services": "../example/linux",
+      "schema": "fleet",
+      "table": "units",
+      "session_cookie": "SESSIONID",
+      "environment": {}
+    },
+    "windows": {
+      "services": "../example/windows",
+      "schema": "fleet",
+      "table": "units",
+      "session_cookie": "SESSIONID",
+      "environment": {}
+    }
+  }
+}
