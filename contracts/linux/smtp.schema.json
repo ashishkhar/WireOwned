@@ -24,7 +24,8 @@
         504,
         552
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The service decides the reply class. An unknown command gives 500 or 502."
     },
     "enhanced": {
       "type": "string",
@@ -47,7 +48,8 @@
     "close": {
       "type": "boolean",
       "description": "Proposal to end the session. The service makes the final decision.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The proposed value is not used."
     },
     "state_changes": {
       "type": "array",
@@ -70,7 +72,8 @@
           }
         }
       },
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "Login, dialect and protocol state are not accepted from an answer."
     },
     "intent_detected": {
       "type": "string",
@@ -119,6 +122,7 @@
     "line framing and hyphenation",
     "greeting and host name",
     "command sequence",
-    "session close"
+    "session close",
+    "reply class"
   ]
 }

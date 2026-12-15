@@ -17,19 +17,22 @@
         "UNSUBACK",
         "PINGRESP"
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "It must answer the request. A wrong type triggers the repair."
     },
     "reason_code": {
       "type": "integer",
       "description": "Return or reason code of the reply.",
       "minimum": 0,
       "maximum": 255,
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "Accepts or refuses a login. A refusal uses a listed code of the negotiated version."
     },
     "session_present": {
       "type": "boolean",
       "description": "Session-present flag of a CONNACK.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The service sets it from the broker state."
     },
     "granted_qos": {
       "type": "array",
@@ -50,7 +53,8 @@
         ]
       },
       "description": "One value per topic filter of a SUBACK. Values from 128 refuse the filter.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "Never above the requested level, one value for each filter."
     },
     "deliver_messages": {
       "type": "array",
@@ -80,7 +84,8 @@
         ]
       },
       "description": "Messages to publish to the subscriber.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The topic must match an accepted filter. The first text for a topic is kept for later subscribers."
     },
     "state_changes": {
       "type": "array",
@@ -107,7 +112,8 @@
           }
         }
       },
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "Login, dialect and protocol state are not accepted from an answer."
     },
     "intent_detected": {
       "type": "string",
@@ -157,6 +163,7 @@
     "packet identifiers",
     "topic length",
     "properties",
-    "keep-alive"
+    "keep-alive",
+    "session-present flag"
   ]
 }

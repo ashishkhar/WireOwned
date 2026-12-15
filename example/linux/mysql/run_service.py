@@ -3,6 +3,8 @@
 It shows the division of work and lets the harness run without a deployment.
 Each statement goes to chat(), which returns the answer object. The encoder
 reads only the fields of the contract and computes every protocol field itself.
+An answer with an unknown status, or with an error number that a server does not
+send, becomes a syntax error.
 This is not the deployed service: it has no authentication, limits or catalog.
 """
 
@@ -15,6 +17,7 @@ import struct
 ALLOWED = ("status", "error_code", "columns", "rows", "affected_rows", "info")
 PROTOCOL_41, SECURE_CONNECTION, PLUGIN_AUTH = 0x0200, 0x8000, 0x80000
 AUTOCOMMIT = 0x0002
+SYNTAX_ERROR = "You have an error in your SQL syntax"
 EOF = b"\xfe" + struct.pack("<HH", 0, AUTOCOMMIT)
 
 
@@ -54,8 +57,13 @@ def column(name: str, table: str) -> bytes:
 def encode(answer: dict) -> list[bytes]:
     """Turn an answer into payloads. Fields outside the contract are discarded."""
     a = {k: answer[k] for k in ALLOWED if k in answer}
+    if a.get("status") not in ("OK", "ERR", "RESULT"):
+        a = {"status": "ERR", "info": SYNTAX_ERROR}
     if a["status"] == "ERR":
-        return [b"\xff" + struct.pack("<H", int(a.get("error_code") or 1064)) + b"#HY000" + str(a.get("info", "")).encode()]
+        code = a.get("error_code")
+        if not isinstance(code, int) or not 1000 <= code < 2000:  # 2000 to 2999 belong to the client library
+            code = 1064
+        return [b"\xff" + struct.pack("<H", code) + b"#HY000" + str(a.get("info", "")).encode()]
     if a["status"] == "OK":
         return [b"\x00" + number(int(a.get("affected_rows") or 0)) + b"\0" + struct.pack("<HH", AUTOCOMMIT, 0)]
     columns, rows = a.get("columns") or [], a.get("rows") or []
@@ -84,15 +92,16 @@ async def handle_connection(reader: asyncio.StreamReader, writer: asyncio.Stream
             seq, data = await receive()
             if data[:1] == b"\x01":  # COM_QUIT
                 break
-            if data[:1] != b"\x03":  # only COM_QUERY in this example
+            if data[:1] == b"\x0e":  # COM_PING
+                await send(seq + 1, encode({"status": "OK"}))
+                continue
+            if data[:1] != b"\x03":  # no other command in this example
                 await send(seq + 1, encode({"status": "ERR", "error_code": 1047, "info": "Unknown command"}))
                 continue
             request = {"packet": {"command": "COM_QUERY", "sql": data[1:].decode(errors="replace")}}
             answer = chat("", request)
             await async_response_delay()
-            if not isinstance(answer, dict) or answer.get("status") not in ("OK", "ERR", "RESULT"):
-                answer = {"status": "ERR", "error_code": 1105, "info": "Unknown error"}
-            await send(seq + 1, encode(answer))
+            await send(seq + 1, encode(answer if isinstance(answer, dict) else {}))
     except asyncio.IncompleteReadError:
         pass
     finally:

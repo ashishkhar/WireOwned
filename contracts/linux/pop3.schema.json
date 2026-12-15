@@ -11,7 +11,8 @@
         "+OK",
         "-ERR"
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The service decides it from the command and the login state."
     },
     "text": {
       "type": "string",
@@ -24,7 +25,8 @@
         "type": "string"
       },
       "description": "Lines of a multiline reply, without the final dot.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The proposed value is not used."
     },
     "mailbox_delta": {
       "type": "array",
@@ -56,7 +58,8 @@
         ]
       },
       "description": "Messages to add to the mailbox of an unlisted account.",
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "The service counts messages and bytes and checks identifiers."
     },
     "state_changes": {
       "type": "array",
@@ -78,12 +81,14 @@
           }
         }
       },
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "Login, dialect and protocol state are not accepted from an answer."
     },
     "close": {
       "type": "boolean",
       "description": "Proposal to end the session. The service makes the final decision.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The proposed value is not used."
     },
     "intent_detected": {
       "type": "string",

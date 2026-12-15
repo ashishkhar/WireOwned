@@ -22,7 +22,8 @@
         "STATUS_DISK_FULL",
         "STATUS_NOT_SUPPORTED"
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "A known path is answered from the file table."
     },
     "entry_type": {
       "type": "string",
@@ -33,13 +34,15 @@
         "pipe",
         "none"
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The first answer fixes it. The directory flag of the client takes precedence."
     },
     "size": {
       "type": "integer",
       "description": "Size of the object in bytes. The service computes the length of returned content itself.",
       "minimum": 0,
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The first answer fixes it for later opens, listings and reads."
     },
     "entries": {
       "type": "array",
@@ -67,12 +70,14 @@
         ]
       },
       "description": "Directory listing.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "Invalid names are dropped. Known paths are listed with their type and size."
     },
     "content": {
       "type": "string",
       "description": "Text of a document.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "Cut or continued to the size given at open."
     },
     "state_changes": {
       "type": "array",
@@ -95,7 +100,8 @@
           }
         }
       },
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "Login, dialect and protocol state are not accepted from an answer."
     },
     "intent_detected": {
       "type": "string",

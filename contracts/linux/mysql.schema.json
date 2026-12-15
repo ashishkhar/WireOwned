@@ -12,14 +12,16 @@
         "ERR",
         "RESULT"
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "Never a request for a client file. A result without columns becomes OK."
     },
     "error_code": {
       "type": "integer",
       "description": "Error number. Zero unless the status is ERR.",
       "minimum": 0,
       "maximum": 65535,
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "A number outside the server ranges becomes 1064."
     },
     "columns": {
       "type": "array",
@@ -97,7 +99,8 @@
           }
         }
       },
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "Login, dialect and protocol state are not accepted from an answer."
     },
     "intent_detected": {
       "type": "string",

@@ -41,15 +41,13 @@ def case_id(case: tuple) -> str:
     return f"{service}-{identity}-{n + 1:02d}-{name}" + (f"-{value}" if name in ("headers", "status") else "")
 
 
-@lru_cache(maxsize=None)
-def run(service: str, identity: str) -> dict | None:
-    """Run every case of one service. None if the service is not present."""
+def launch(service: str, identity: str, job: dict) -> dict | None:
+    """Run one job in driver.py. None if the service is not present."""
     local = SETTINGS["identities"][identity]
     folder = (SETTINGS_FILE.parent / local["services"] / service).resolve()
     if not (folder / "run_service.py").exists():
         return None
-    case = SERVICES[service, identity]
-    job = json.dumps({"base": case["base"], "control": case["control"], "fields": INJECTED[service]})
+    job = json.dumps(job)
     for name in ("schema", "table", "session_cookie"):
         job = job.replace(f"<{name.replace('_', '-')}>", local[name])
     names = json.dumps({"python_path": [str((SETTINGS_FILE.parent / p).resolve()) for p in SETTINGS["python_path"]],
@@ -62,6 +60,13 @@ def run(service: str, identity: str) -> dict | None:
                               capture_output=True, text=True, env=env, cwd=work, timeout=300)
     assert done.returncode == 0, done.stderr[-3000:]
     return json.loads(done.stdout.splitlines()[-1])
+
+
+@lru_cache(maxsize=None)
+def run(service: str, identity: str) -> dict | None:
+    """Run every case of one service."""
+    case = SERVICES[service, identity]
+    return launch(service, identity, {"base": case["base"], "control": case["control"], "fields": INJECTED[service]})
 
 
 def result(service: str, identity: str) -> dict:

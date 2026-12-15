@@ -168,6 +168,17 @@ STEPS = {
             TPKT(b"\x02\xf0\x80" + CONNECT), TPKT(b"\x02\xf0\x80\x28"), TPKT(b"\x02\xf0\x80\x38\0\x07\x03\xeb")],
 }[proto]
 
+# Messages for values.json: later commands on the same connection follow the varied answer.
+if job.get("messages"):
+    STEPS = {
+        "smtp": [b"EHLO a.example\r\n", b"FROB zed\r\n", b"EHLO a.example\r\n", b"MAIL FROM:<a@a.example>\r\n", b"RSET\r\n"],
+        "pop3": [b"USER zed.quux\r\n", b"PASS x\r\n", b"FROB\r\n", b"STAT\r\n", b"LIST\r\n"],
+        "mqtt": [*STEPS, b"\x82\x0a\x00\x08\x00\x05zed/q\x01", b"\xc0\x00"],
+        "mysql": [*STEPS, packet(0, b"\x0e"), packet(0, b"\x03SELECT 1")],
+    }.get(proto, STEPS)
+    if job["messages"] == "before login":  # POP3 status: no login, since a rejected login takes the text of the service
+        STEPS = [b"FROB\r\n", b"CAPA\r\n", b"NOOP\r\n"]
+
 base, control, fields = job["base"], job["control"], job["fields"]
 plain = reply(STEPS, base)
 print(json.dumps({

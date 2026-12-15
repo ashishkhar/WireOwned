@@ -7,9 +7,43 @@
     "status_code": {
       "type": "integer",
       "description": "HTTP status code.",
-      "minimum": 100,
-      "maximum": 599,
-      "x-destination": "reply"
+      "enum": [
+        200,
+        201,
+        202,
+        204,
+        206,
+        207,
+        301,
+        302,
+        303,
+        307,
+        308,
+        400,
+        401,
+        403,
+        404,
+        405,
+        406,
+        408,
+        409,
+        410,
+        411,
+        413,
+        414,
+        415,
+        422,
+        429,
+        431,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505
+      ],
+      "x-destination": "reply",
+      "x-service-check": "Any other code is repaired once or becomes 503. A 206 is sent as 200. A 204 has no body and no length."
     },
     "headers": {
       "type": "object",
@@ -20,7 +54,8 @@
         ]
       },
       "description": "Additional response headers. The service removes framing and connection headers and writes its own.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "Framing, connection, date, server and session cookie headers are removed."
     },
     "body": {
       "type": [
@@ -91,7 +126,8 @@
         ]
       },
       "description": "Cookies as a header value or an object. The session cookie is reserved for the service.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The session cookie is set by the service."
     },
     "intent_detected": {
       "type": "string",

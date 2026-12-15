@@ -12,7 +12,8 @@
         "-ERR",
         "+"
       ],
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The service decides it from the command and the login state."
     },
     "code": {
       "type": "string",
@@ -38,12 +39,14 @@
         "type": "string"
       },
       "description": "Lines of a multiline reply, without the final dot.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The proposed value is not used."
     },
     "message": {
       "type": "string",
       "description": "Complete message for a retrieval, or empty.",
-      "x-destination": "reply"
+      "x-destination": "reply",
+      "x-service-check": "The proposed value is not used."
     },
     "state_changes": {
       "type": "array",
@@ -66,7 +69,8 @@
           }
         }
       },
-      "x-destination": "session state"
+      "x-destination": "session state",
+      "x-service-check": "Login, dialect and protocol state are not accepted from an answer."
     },
     "intent_detected": {
       "type": "string",
