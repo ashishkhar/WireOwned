@@ -74,6 +74,11 @@ def encode(answer: dict) -> list[bytes]:
     return out + [EOF]
 
 
+def encode_reply(answer: dict) -> bytes:
+    """The complete reply to one query, for harness/test_delimiters.py."""
+    return b"".join(len(data).to_bytes(3, "little") + bytes([n & 0xFF]) + data for n, data in enumerate(encode(answer), 1))
+
+
 async def handle_connection(reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
     async def send(first: int, payloads: list[bytes]) -> None:
         for n, data in enumerate(payloads):

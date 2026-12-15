@@ -1,0 +1,7 @@
+{"service": "mysql", "identity": "linux", "session": "a", "command": "SELECT 1", "text": "{\"status\": \"RESULT\", \"error_code\": 0, \"columns\": [{\"name\": \"1\"}], \"rows\": [[1]], \"affected_rows\": 0, \"info\": \"\", \"state_changes\": [], \"intent_detected\": \"Discovery\", \"confidence\": 0.5, \"notes\": \"\"}"}
+{"service": "mysql", "identity": "linux", "session": "a", "command": "SELECT 1, 2", "text": "{\"status\": \"RESULT\", \"error_code\": 0, \"columns\": [{\"name\": \"1\"}], \"rows\": [[1, 2]], \"affected_rows\": 0, \"info\": \"\", \"state_changes\": [], \"intent_detected\": \"Discovery\", \"confidence\": 0.5, \"notes\": \"\"}"}
+{"service": "mysql", "identity": "linux", "session": "b", "command": "SELECT 1", "text": "{\"status\": \"RESULT\", \"error_code\": 0, \"columns\": [{\"name\": \"1\"}], \"rows\": [[1]], \"affected_rows\": 0, \"info\": \"\", \"state_changes\": [], \"intent_detected\": \"Curiosity\", \"confidence\": 0.5, \"notes\": \"\"}"}
+{"service": "mqtt", "identity": "windows", "session": "c", "command": "PINGREQ", "text": "{\"packet_type\": \"SUBACK\"}"}
+{"service": "pop3", "identity": "windows", "session": "d", "command": "STAT", "text": "{\"status\": \"OK\"}"}
+{"service": "ssh", "identity": "linux", "session": "e", "command": "id", "text": "uid=0(root)"}
+{"service": "ssh", "identity": "linux", "session": "f", "command": "id", "text": null}

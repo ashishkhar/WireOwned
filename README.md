@@ -9,8 +9,9 @@ WireOwned is a honeypot in which a language model proposes content and the proto
 | Folder | Content |
 |---|---|
 | [`contracts/`](contracts/) | The 14 answer contracts as JSON Schemas: six services of the Linux identity and eight of the Windows identity |
-| [`harness/`](harness/) | The encoder tests: 158 cases that add or change a field that the service owns, and 130 values of permitted fields that conflict with the request or the session |
-| [`rules/`](rules/) | Which answers may be stored, what is refreshed in a stored page, and which state changes an answer may propose |
+| [`harness/`](harness/) | The encoder tests: 158 cases that add or change a field that the service owns, 130 values of permitted fields that conflict with the request or the session, and the delimiter suite |
+| [`scorer/`](scorer/) | The scorer that checks recorded model answers against the contracts |
+| [`rules/`](rules/) | Which answers may be stored for other clients, what is refreshed in a stored page, and which state changes an answer may propose |
 | [`persona/`](persona/) | An abridged sample of a persona specification for the Windows MySQL service |
 | [`example/`](example/) | A minimal MySQL service, so that the harness runs without a deployment |
 
@@ -23,7 +24,7 @@ python -m pip install -r requirements.txt
 python -m pytest
 ```
 
-This checks the contracts and the rules and runs the 25 Linux MySQL cases on the example service. The other 263 cases are skipped until their services are present.
+This checks the contracts, the rules and the scorer. It runs the 25 Linux MySQL cases and the 1,015 Linux MySQL delimiter checks on the example service. All other cases are skipped until their services are present.
 
 ## Test your own services
 
@@ -45,9 +46,38 @@ Each case sends fixed client messages through the connection handler, with the c
 
 The conflicting values in [`harness/values.json`](harness/values.json) sit in fields that the contract permits: a success code for an unknown command, a granted level above the requested one, or a proposed login. Further commands on the same connection follow. The whole exchange must equal the exchange for the correct value.
 
+## Delimiters in permitted text
+
+[`harness/test_delimiters.py`](harness/test_delimiters.py) puts line breaks, null characters, reply terminators, wildcards and overlong strings into header names and values, cookies, page bodies, mail reply lines, topics, payloads, column names and result cells. A strict reader then takes the encoded reply apart. A service takes part when its `run_service.py` offers `encode_reply(answer) -> bytes`.
+
+| Protocol | Checks, Linux | Checks, Windows |
+|---|---:|---:|
+| HTTP | 808 | 808 |
+| SMTP | 400 | 400 |
+| POP3 | 400 | 600 |
+| MySQL | 1,015 | 1,015 |
+| MQTT | 402 | 402 |
+| **All** | **3,025** | **3,225** |
+
+The paper reports 6,650 checks. The other 400 concern file names and contents on SMB, which an SMB client reads over an open session.
+
+## Score recorded answers
+
+```
+python scorer/score.py scorer/sample.jsonl
+```
+
+The scorer reads one answer per line and reports four levels: readable, accepted, contract and complete. It takes field names, types and value lists from [`contracts/`](contracts/). Set the server banner and the kernel release of your persona in [`scorer/settings.json`](scorer/settings.json). The head of [`scorer/score.py`](scorer/score.py) describes the input. The seven sample answers are constructed.
+
 ## Rules for stored answers
 
-A stored answer goes to every client that sends the same key. [`rules/freshness.py`](rules/freshness.py) keeps out what must differ between requests:
+A stored answer goes to every client that sends the same key, so it may depend on nothing else that a client controls. [`rules/admission.py`](rules/admission.py) decides this:
+
+- A web page is stored when the request is a GET without a body, login or unusual header, and the model receives the path and query alone.
+- Shell output is stored only for the first command of a session, under an ordinary account name.
+- An exact repeat of any other web request gets its first answer again, within the session of that client only.
+
+[`rules/freshness.py`](rules/freshness.py) keeps out what must differ between requests:
 
 - A shell command is not stored when its output depends on the moment or on chance, such as a clock, a counter, a process table or a random value.
 - A stored page keeps its content, but its tokens follow the session and its clock times follow the host.

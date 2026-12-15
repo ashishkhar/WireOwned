@@ -1,0 +1,4 @@
+{
+  "linux": {"server_banner": "nginx", "kernel_release": "5.15.0-100-generic"},
+  "windows": {"server_banner": "Microsoft-IIS/10.0"}
+}
