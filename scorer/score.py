@@ -48,7 +48,7 @@ def contract(identity: str, service: str) -> dict:
     return json.loads((CONTRACTS / identity / f"{service}.schema.json").read_text())
 
 
-def permitted(identity: str, service: str, field: str) -> set[str]:
+def permitted(identity: str, service: str, field: str) -> set[str | int]:
     return set(contract(identity, service)["properties"][field].get("enum", ()))
 
 
@@ -81,9 +81,11 @@ def has_type(schema: dict, value: object) -> bool:
 def usable(service: str, identity: str, answer: dict) -> bool:
     """Does the field that the service needs hold a permitted value?"""
     if service == "http":
-        return isinstance(answer.get("status_code"), int) and 100 <= answer["status_code"] <= 599
+        return type(answer.get("status_code")) is int and answer["status_code"] in permitted(identity, service, "status_code")
     if service == "smtp":
-        return isinstance(answer.get("code"), int) and 200 <= answer["code"] <= 559
+        code = answer.get("code")
+        codes = permitted(identity, service, "code")
+        return type(code) is int and (code in codes if codes else 200 <= code <= 559)
     if service == "ssh":
         return isinstance(answer.get("output"), str)
     field = "packet_type" if service == "mqtt" else "status"
