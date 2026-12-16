@@ -1,0 +1,787 @@
+{
+  "examples": [
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "R15",
+      "length": 79,
+      "passed": {
+        "before": 1,
+        "fit": 1,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 95
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "L02",
+      "length": 26,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 122
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "K44",
+      "length": 42,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 72
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "K44",
+      "length": 72,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 79
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "B12",
+      "length": 78,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 62
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "S06",
+      "length": 77,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 157
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "S06",
+      "length": 31,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 131
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "L02",
+      "length": 21,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 129
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "T70",
+      "length": 76,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 68
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "G61",
+      "length": 28,
+      "passed": {
+        "before": 1,
+        "fit": 1,
+        "raw": 1,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 28
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "L02",
+      "length": 65,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 136
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "H31",
+      "length": 66,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 49
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "H31",
+      "length": 76,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 68
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "T70",
+      "length": 22,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 42
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "B12",
+      "length": 29,
+      "passed": {
+        "before": 1,
+        "fit": 1,
+        "raw": 1,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 29
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "H31",
+      "length": 22,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 42
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "G61",
+      "length": 77,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 61
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "S06",
+      "length": 67,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 138
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "K44",
+      "length": 82,
+      "passed": {
+        "before": 1,
+        "fit": 1,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 98
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "S06",
+      "length": 28,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 124
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "R15",
+      "length": 69,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 76
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "B12",
+      "length": 24,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 36
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "G61",
+      "length": 67,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 42
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "R15",
+      "length": 39,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 69
+    },
+    {
+      "finish": "stop",
+      "fmt": "ini",
+      "id": "G61",
+      "length": 23,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 35
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "T70",
+      "length": 66,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 49
+    },
+    {
+      "finish": "stop",
+      "fmt": "xml",
+      "id": "L02",
+      "length": 75,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 155
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "K44",
+      "length": 33,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 65
+    },
+    {
+      "finish": "stop",
+      "fmt": "json",
+      "id": "B12",
+      "length": 68,
+      "passed": {
+        "before": 0,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 0
+      },
+      "target": 43
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "H31",
+      "length": 27,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 35
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "T70",
+      "length": 27,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 35
+    },
+    {
+      "finish": "stop",
+      "fmt": "csv",
+      "id": "R15",
+      "length": 30,
+      "passed": {
+        "before": 1,
+        "fit": 0,
+        "raw": 0,
+        "script": 1,
+        "whitespace": 1
+      },
+      "target": 62
+    }
+  ],
+  "summary": {
+    "all": {
+      "before": {
+        "both": 16,
+        "content": 16,
+        "correct_size": 32,
+        "n": 32,
+        "unchanged": 32
+      },
+      "fit": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 32,
+        "n": 32,
+        "unchanged": 2
+      },
+      "raw": {
+        "both": 2,
+        "content": 16,
+        "correct_size": 2,
+        "n": 32,
+        "unchanged": 32
+      },
+      "script": {
+        "both": 32,
+        "content": 32,
+        "correct_size": 32,
+        "n": 32,
+        "unchanged": 2
+      },
+      "whitespace": {
+        "both": 12,
+        "content": 16,
+        "correct_size": 24,
+        "n": 32,
+        "unchanged": 10
+      }
+    },
+    "csv": {
+      "before": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 2,
+        "content": 2,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 2
+      },
+      "raw": {
+        "both": 2,
+        "content": 8,
+        "correct_size": 2,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 2
+      },
+      "whitespace": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 2
+      }
+    },
+    "ini": {
+      "before": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "raw": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 0,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "whitespace": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      }
+    },
+    "json": {
+      "before": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "raw": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 0,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "whitespace": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 4,
+        "n": 8,
+        "unchanged": 4
+      }
+    },
+    "margin_0": {
+      "before": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 2,
+        "content": 2,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 2
+      },
+      "raw": {
+        "both": 2,
+        "content": 4,
+        "correct_size": 2,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 2
+      },
+      "whitespace": {
+        "both": 2,
+        "content": 4,
+        "correct_size": 4,
+        "n": 8,
+        "unchanged": 6
+      }
+    },
+    "margin_32": {
+      "before": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 2,
+        "content": 2,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "raw": {
+        "both": 0,
+        "content": 4,
+        "correct_size": 0,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "whitespace": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      }
+    },
+    "margin_8": {
+      "before": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "raw": {
+        "both": 0,
+        "content": 4,
+        "correct_size": 0,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "whitespace": {
+        "both": 2,
+        "content": 4,
+        "correct_size": 4,
+        "n": 8,
+        "unchanged": 4
+      }
+    },
+    "margin_96": {
+      "before": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 0,
+        "content": 0,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "raw": {
+        "both": 0,
+        "content": 4,
+        "correct_size": 0,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "whitespace": {
+        "both": 4,
+        "content": 4,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      }
+    },
+    "xml": {
+      "before": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 8
+      },
+      "fit": {
+        "both": 2,
+        "content": 2,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "raw": {
+        "both": 0,
+        "content": 8,
+        "correct_size": 0,
+        "n": 8,
+        "unchanged": 8
+      },
+      "script": {
+        "both": 8,
+        "content": 8,
+        "correct_size": 8,
+        "n": 8,
+        "unchanged": 0
+      },
+      "whitespace": {
+        "both": 4,
+        "content": 8,
+        "correct_size": 4,
+        "n": 8,
+        "unchanged": 4
+      }
+    }
+  }
+}

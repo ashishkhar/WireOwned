@@ -1,0 +1,566 @@
+{
+  "by_case": {
+    "diacritics-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "diacritics-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "diacritics-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "diacritics-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label-0-200": {
+      "body": "body",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label-0-404": {
+      "body": "body",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label_lines-0-200": {
+      "body": "pass",
+      "count": "framing",
+      "fields": "pass",
+      "lines": "framing",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label_lines-0-404": {
+      "body": "pass",
+      "count": "body",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label_lines-1-200": {
+      "body": "body",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "label_lines-1-404": {
+      "body": "body",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "list-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "list-0-404": {
+      "body": "pass",
+      "count": "body",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "list-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "list-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "markup-0-200": {
+      "body": "pass",
+      "count": "body",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "markup-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "markup-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "markup-1-404": {
+      "body": "pass",
+      "count": "body",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "notice-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "notice-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "notice-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "notice-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "paragraph-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "body",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "paragraph-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "body",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "paragraph-1-200": {
+      "body": "body",
+      "count": "pass",
+      "fields": "body",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "paragraph-1-404": {
+      "body": "body",
+      "count": "body",
+      "fields": "body",
+      "lines": "length",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "quotation-0-200": {
+      "body": "pass",
+      "count": "framing",
+      "fields": "pass",
+      "lines": "framing",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "quotation-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "quotation-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "quotation-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "scripts-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "scripts-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "scripts-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "scripts-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "short-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "pass",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "short-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "short-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "short-1-404": {
+      "body": "pass",
+      "count": "body",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "body",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "symbol-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "symbol-0-404": {
+      "body": "body",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "symbol-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "symbol-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "time-0-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "time-0-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "time-1-200": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    },
+    "time-1-404": {
+      "body": "pass",
+      "count": "pass",
+      "fields": "pass",
+      "lines": "length",
+      "repaired": "pass",
+      "strict": "framing",
+      "template": "pass"
+    }
+  },
+  "by_family": {
+    "diacritics": {
+      "body": 4,
+      "count": 4,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 4,
+      "strict": 0,
+      "template": 4
+    },
+    "label": {
+      "body": 2,
+      "count": 4,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 4,
+      "strict": 0,
+      "template": 4
+    },
+    "label_lines": {
+      "body": 2,
+      "count": 2,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 2,
+      "strict": 0,
+      "template": 4
+    },
+    "list": {
+      "body": 4,
+      "count": 3,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 3,
+      "strict": 0,
+      "template": 4
+    },
+    "markup": {
+      "body": 4,
+      "count": 2,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 2,
+      "strict": 0,
+      "template": 4
+    },
+    "notice": {
+      "body": 4,
+      "count": 4,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 4,
+      "strict": 0,
+      "template": 4
+    },
+    "paragraph": {
+      "body": 2,
+      "count": 3,
+      "fields": 0,
+      "lines": 0,
+      "repaired": 3,
+      "strict": 0,
+      "template": 4
+    },
+    "quotation": {
+      "body": 4,
+      "count": 3,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 3,
+      "strict": 0,
+      "template": 4
+    },
+    "scripts": {
+      "body": 4,
+      "count": 4,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 4,
+      "strict": 0,
+      "template": 4
+    },
+    "short": {
+      "body": 4,
+      "count": 3,
+      "fields": 4,
+      "lines": 1,
+      "repaired": 3,
+      "strict": 0,
+      "template": 4
+    },
+    "symbol": {
+      "body": 3,
+      "count": 4,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 4,
+      "strict": 0,
+      "template": 4
+    },
+    "time": {
+      "body": 4,
+      "count": 4,
+      "fields": 4,
+      "lines": 0,
+      "repaired": 4,
+      "strict": 0,
+      "template": 4
+    }
+  },
+  "finish": {
+    "stop": 144
+  },
+  "paired": {
+    "000": 1,
+    "010": 1,
+    "011": 2,
+    "101": 7,
+    "110": 5,
+    "111": 32
+  },
+  "passed": {
+    "body": 41,
+    "count": 40,
+    "fields": 44,
+    "lines": 1,
+    "repaired": 40,
+    "strict": 0,
+    "template": 48
+  }
+}
