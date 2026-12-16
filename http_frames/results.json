@@ -1,0 +1,181 @@
+{
+  "finish": {
+    "prefix": {
+      "length": 1,
+      "stop": 287
+    },
+    "wrapper": {
+      "length": 1,
+      "stop": 287
+    }
+  },
+  "json_wrapper": {
+    "direct": {
+      "all": {
+        "format": 96
+      },
+      "ascii": {
+        "format": 48
+      },
+      "utf8": {
+        "format": 48
+      }
+    },
+    "fields": {
+      "all": {
+        "format": 96
+      },
+      "ascii": {
+        "format": 48
+      },
+      "utf8": {
+        "format": 48
+      }
+    },
+    "given_length": {
+      "all": {
+        "format": 96
+      },
+      "ascii": {
+        "format": 48
+      },
+      "utf8": {
+        "format": 48
+      }
+    },
+    "patterns": {
+      "000": 96
+    }
+  },
+  "normalized_pairs": {
+    "both": 0,
+    "direct_only": 3,
+    "given_only": 24,
+    "neither": 69
+  },
+  "prefix": {
+    "line_endings": {
+      "direct": {
+        "all": {
+          "framing": 19,
+          "length": 74,
+          "pass": 3
+        },
+        "ascii": {
+          "framing": 9,
+          "length": 39
+        },
+        "utf8": {
+          "framing": 10,
+          "length": 35,
+          "pass": 3
+        }
+      },
+      "fields": {
+        "all": {
+          "pass": 96
+        },
+        "ascii": {
+          "pass": 48
+        },
+        "utf8": {
+          "pass": 48
+        }
+      },
+      "given_length": {
+        "all": {
+          "framing": 71,
+          "length": 1,
+          "pass": 24
+        },
+        "ascii": {
+          "framing": 34,
+          "length": 1,
+          "pass": 13
+        },
+        "utf8": {
+          "framing": 37,
+          "pass": 11
+        }
+      }
+    },
+    "line_endings_and_size": {
+      "direct": {
+        "all": {
+          "framing": 19,
+          "pass": 77
+        },
+        "ascii": {
+          "framing": 9,
+          "pass": 39
+        },
+        "utf8": {
+          "framing": 10,
+          "pass": 38
+        }
+      },
+      "fields": {
+        "all": {
+          "pass": 96
+        },
+        "ascii": {
+          "pass": 48
+        },
+        "utf8": {
+          "pass": 48
+        }
+      },
+      "given_length": {
+        "all": {
+          "body": 1,
+          "framing": 71,
+          "pass": 24
+        },
+        "ascii": {
+          "body": 1,
+          "framing": 34,
+          "pass": 13
+        },
+        "utf8": {
+          "framing": 37,
+          "pass": 11
+        }
+      }
+    },
+    "strict": {
+      "direct": {
+        "all": {
+          "framing": 96
+        },
+        "ascii": {
+          "framing": 48
+        },
+        "utf8": {
+          "framing": 48
+        }
+      },
+      "fields": {
+        "all": {
+          "pass": 96
+        },
+        "ascii": {
+          "pass": 48
+        },
+        "utf8": {
+          "pass": 48
+        }
+      },
+      "given_length": {
+        "all": {
+          "framing": 96
+        },
+        "ascii": {
+          "framing": 48
+        },
+        "utf8": {
+          "framing": 48
+        }
+      }
+    }
+  }
+}

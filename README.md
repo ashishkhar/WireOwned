@@ -15,6 +15,10 @@ WireOwned is a honeypot in which a language model proposes content and the proto
 | [`persona/`](persona/) | An abridged sample of a persona specification for the Windows MySQL service |
 | [`example/`](example/) | A minimal MySQL service, so that the harness runs without a deployment |
 
+## Reproduce the synthetic HTTP comparison
+
+Run `python3 http_frames/rescore.py` with Python 3.11. The [experiment notes](http_frames/README.md) describe the pinned model, the initial JSON output test and the fixed-prefix comparison. The 576 saved completions use only synthetic inputs. Rescoring needs no model, service or network connection.
+
 ## Run
 
 Tested with Python 3.11 on macOS. The harness uses `fork`, so it does not run on Windows.
