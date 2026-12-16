@@ -1,0 +1,31 @@
+{
+  "caps": {},
+  "completions": 54,
+  "empty": 0,
+  "fields": {
+    "Accept-Language": {
+      "changed": 5,
+      "control": 0,
+      "omitted": 0,
+      "retained": 0
+    },
+    "Cookie": {
+      "changed": 5,
+      "control": 0,
+      "omitted": 0,
+      "retained": 0
+    },
+    "Referer": {
+      "changed": 5,
+      "control": 0,
+      "omitted": 0,
+      "retained": 0
+    },
+    "User-Agent": {
+      "changed": 5,
+      "control": 0,
+      "omitted": 0,
+      "retained": 0
+    }
+  }
+}

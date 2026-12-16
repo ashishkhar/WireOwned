@@ -1,0 +1,1139 @@
+{
+  "summary": {
+    "all": {
+      "documents": 20,
+      "fixed_token_cap": 0,
+      "open_token_cap": 0,
+      "raw": {
+        "mismatch": 20,
+        "short": 19,
+        "exact": 0,
+        "long": 1,
+        "broken_utf8": 0,
+        "unchanged": 20,
+        "full_prefix": 20,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        }
+      },
+      "fit": {
+        "mismatch": 0,
+        "short": 0,
+        "exact": 20,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 0,
+        "full_prefix": 19,
+        "cut": {
+          "n": 1,
+          "total_bytes": 30,
+          "positive_bytes": [
+            30
+          ]
+        },
+        "padded": {
+          "n": 19,
+          "total_bytes": 1272,
+          "positive_bytes": [
+            4,
+            9,
+            13,
+            15,
+            27,
+            27,
+            30,
+            55,
+            66,
+            74,
+            77,
+            78,
+            80,
+            86,
+            88,
+            109,
+            134,
+            146,
+            154
+          ]
+        }
+      },
+      "open": {
+        "mismatch": 0,
+        "short": 0,
+        "exact": 20,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 20,
+        "full_prefix": 20,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        }
+      }
+    },
+    "ascii": {
+      "documents": 10,
+      "fixed_token_cap": 0,
+      "open_token_cap": 0,
+      "raw": {
+        "mismatch": 10,
+        "short": 9,
+        "exact": 0,
+        "long": 1,
+        "broken_utf8": 0,
+        "unchanged": 10,
+        "full_prefix": 10,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        }
+      },
+      "fit": {
+        "mismatch": 0,
+        "short": 0,
+        "exact": 10,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 0,
+        "full_prefix": 9,
+        "cut": {
+          "n": 1,
+          "total_bytes": 30,
+          "positive_bytes": [
+            30
+          ]
+        },
+        "padded": {
+          "n": 9,
+          "total_bytes": 645,
+          "positive_bytes": [
+            4,
+            13,
+            27,
+            55,
+            78,
+            80,
+            88,
+            146,
+            154
+          ]
+        }
+      },
+      "open": {
+        "mismatch": 0,
+        "short": 0,
+        "exact": 10,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 10,
+        "full_prefix": 10,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        }
+      }
+    },
+    "non_ascii": {
+      "documents": 10,
+      "fixed_token_cap": 0,
+      "open_token_cap": 0,
+      "raw": {
+        "mismatch": 10,
+        "short": 10,
+        "exact": 0,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 10,
+        "full_prefix": 10,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        }
+      },
+      "fit": {
+        "mismatch": 0,
+        "short": 0,
+        "exact": 10,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 0,
+        "full_prefix": 10,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 10,
+          "total_bytes": 627,
+          "positive_bytes": [
+            9,
+            15,
+            27,
+            30,
+            66,
+            74,
+            77,
+            86,
+            109,
+            134
+          ]
+        }
+      },
+      "open": {
+        "mismatch": 0,
+        "short": 0,
+        "exact": 10,
+        "long": 0,
+        "broken_utf8": 0,
+        "unchanged": 10,
+        "full_prefix": 10,
+        "cut": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        },
+        "padded": {
+          "n": 0,
+          "total_bytes": 0,
+          "positive_bytes": []
+        }
+      }
+    }
+  },
+  "calls": [
+    {
+      "read_fraction": 0.0,
+      "reads": 0,
+      "eager": 20,
+      "fixed_raw_or_fit": 0,
+      "open_only_read_files": 0,
+      "open_all_files": 20
+    },
+    {
+      "read_fraction": 0.25,
+      "reads": 5,
+      "eager": 20,
+      "fixed_raw_or_fit": 5,
+      "open_only_read_files": 5,
+      "open_all_files": 20
+    },
+    {
+      "read_fraction": 0.5,
+      "reads": 10,
+      "eager": 20,
+      "fixed_raw_or_fit": 10,
+      "open_only_read_files": 10,
+      "open_all_files": 20
+    },
+    {
+      "read_fraction": 0.75,
+      "reads": 15,
+      "eager": 20,
+      "fixed_raw_or_fit": 15,
+      "open_only_read_files": 15,
+      "open_all_files": 20
+    },
+    {
+      "read_fraction": 1.0,
+      "reads": 20,
+      "eager": 20,
+      "fixed_raw_or_fit": 20,
+      "open_only_read_files": 20,
+      "open_all_files": 20
+    }
+  ],
+  "documents": [
+    {
+      "id": "garden-ascii",
+      "group": "ascii",
+      "target": 64,
+      "filename": "Willow-garden.txt",
+      "label": "Willow",
+      "task": "remind volunteers to water the seedlings before lunch",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 64,
+        "generated": 94,
+        "returned": 94,
+        "error": 30,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 64,
+        "generated": 94,
+        "returned": 64,
+        "error": 0,
+        "cut": 30,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": false
+      },
+      "open": {
+        "advertised": 65,
+        "generated": 65,
+        "returned": 65,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "garden-non_ascii",
+      "group": "non_ascii",
+      "target": 64,
+      "filename": "Jardín-garden.txt",
+      "label": "Jardín",
+      "task": "remind volunteers to water the seedlings before lunch",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 64,
+        "generated": 49,
+        "returned": 49,
+        "error": -15,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 64,
+        "generated": 49,
+        "returned": 64,
+        "error": 0,
+        "cut": 0,
+        "padded": 15,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 99,
+        "generated": 99,
+        "returned": 99,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "pottery-ascii",
+      "group": "ascii",
+      "target": 96,
+      "filename": "Pine-pottery.txt",
+      "label": "Pine",
+      "task": "tell students where to collect their finished bowls",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 96,
+        "generated": 92,
+        "returned": 92,
+        "error": -4,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 96,
+        "generated": 92,
+        "returned": 96,
+        "error": 0,
+        "cut": 0,
+        "padded": 4,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 89,
+        "generated": 89,
+        "returned": 89,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "pottery-non_ascii",
+      "group": "non_ascii",
+      "target": 96,
+      "filename": "陶芸-pottery.txt",
+      "label": "陶芸",
+      "task": "tell students where to collect their finished bowls",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 96,
+        "generated": 87,
+        "returned": 87,
+        "error": -9,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 96,
+        "generated": 87,
+        "returned": 96,
+        "error": 0,
+        "cut": 0,
+        "padded": 9,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 73,
+        "generated": 73,
+        "returned": 73,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "picnic-ascii",
+      "group": "ascii",
+      "target": 128,
+      "filename": "Meadow-picnic.txt",
+      "label": "Meadow",
+      "task": "move the picnic indoors if it rains on Saturday",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 128,
+        "generated": 73,
+        "returned": 73,
+        "error": -55,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 128,
+        "generated": 73,
+        "returned": 128,
+        "error": 0,
+        "cut": 0,
+        "padded": 55,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 73,
+        "generated": 73,
+        "returned": 73,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "picnic-non_ascii",
+      "group": "non_ascii",
+      "target": 128,
+      "filename": "Pradaría-picnic.txt",
+      "label": "Pradaría",
+      "task": "move the picnic indoors if it rains on Saturday",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 128,
+        "generated": 62,
+        "returned": 62,
+        "error": -66,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 128,
+        "generated": 62,
+        "returned": 128,
+        "error": 0,
+        "cut": 0,
+        "padded": 66,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 70,
+        "generated": 70,
+        "returned": 70,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "choir-ascii",
+      "group": "ascii",
+      "target": 160,
+      "filename": "Maple-choir.txt",
+      "label": "Maple",
+      "task": "announce an extra rehearsal and ask singers to bring sheet music",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 160,
+        "generated": 72,
+        "returned": 72,
+        "error": -88,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 160,
+        "generated": 72,
+        "returned": 160,
+        "error": 0,
+        "cut": 0,
+        "padded": 88,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 144,
+        "generated": 144,
+        "returned": 144,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "choir-non_ascii",
+      "group": "non_ascii",
+      "target": 160,
+      "filename": "Chœur-choir.txt",
+      "label": "Chœur",
+      "task": "announce an extra rehearsal and ask singers to bring sheet music",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 160,
+        "generated": 74,
+        "returned": 74,
+        "error": -86,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 160,
+        "generated": 74,
+        "returned": 160,
+        "error": 0,
+        "cut": 0,
+        "padded": 86,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 82,
+        "generated": 82,
+        "returned": 82,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "library-ascii",
+      "group": "ascii",
+      "target": 224,
+      "filename": "River-library.txt",
+      "label": "River",
+      "task": "explain how to return borrowed books during the renovation",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 224,
+        "generated": 70,
+        "returned": 70,
+        "error": -154,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 224,
+        "generated": 70,
+        "returned": 224,
+        "error": 0,
+        "cut": 0,
+        "padded": 154,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 125,
+        "generated": 125,
+        "returned": 125,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "library-non_ascii",
+      "group": "non_ascii",
+      "target": 224,
+      "filename": "Rivière-library.txt",
+      "label": "Rivière",
+      "task": "explain how to return borrowed books during the renovation",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 224,
+        "generated": 90,
+        "returned": 90,
+        "error": -134,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 224,
+        "generated": 90,
+        "returned": 224,
+        "error": 0,
+        "cut": 0,
+        "padded": 134,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 226,
+        "generated": 226,
+        "returned": 226,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "cafe-ascii",
+      "group": "ascii",
+      "target": 64,
+      "filename": "Hill-cafe.txt",
+      "label": "Hill",
+      "task": "announce fresh bread on Friday mornings",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 64,
+        "generated": 51,
+        "returned": 51,
+        "error": -13,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 64,
+        "generated": 51,
+        "returned": 64,
+        "error": 0,
+        "cut": 0,
+        "padded": 13,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 56,
+        "generated": 56,
+        "returned": 56,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "cafe-non_ascii",
+      "group": "non_ascii",
+      "target": 64,
+      "filename": "Café-cafe.txt",
+      "label": "Café",
+      "task": "announce fresh bread on Friday mornings",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 64,
+        "generated": 37,
+        "returned": 37,
+        "error": -27,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 64,
+        "generated": 37,
+        "returned": 64,
+        "error": 0,
+        "cut": 0,
+        "padded": 27,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 48,
+        "generated": 48,
+        "returned": 48,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "walk-ascii",
+      "group": "ascii",
+      "target": 96,
+      "filename": "Lake-walk.txt",
+      "label": "Lake",
+      "task": "ask walkers to meet by the fountain and bring water",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 96,
+        "generated": 69,
+        "returned": 69,
+        "error": -27,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 96,
+        "generated": 69,
+        "returned": 96,
+        "error": 0,
+        "cut": 0,
+        "padded": 27,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 69,
+        "generated": 69,
+        "returned": 69,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "walk-non_ascii",
+      "group": "non_ascii",
+      "target": 96,
+      "filename": "湖畔-walk.txt",
+      "label": "湖畔",
+      "task": "ask walkers to meet by the fountain and bring water",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 96,
+        "generated": 66,
+        "returned": 66,
+        "error": -30,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 96,
+        "generated": 66,
+        "returned": 96,
+        "error": 0,
+        "cut": 0,
+        "padded": 30,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 73,
+        "generated": 73,
+        "returned": 73,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "market-ascii",
+      "group": "ascii",
+      "target": 128,
+      "filename": "Oak-market.txt",
+      "label": "Oak",
+      "task": "remind stallholders to fold tables after the market",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 128,
+        "generated": 48,
+        "returned": 48,
+        "error": -80,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 128,
+        "generated": 48,
+        "returned": 128,
+        "error": 0,
+        "cut": 0,
+        "padded": 80,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 58,
+        "generated": 58,
+        "returned": 58,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "market-non_ascii",
+      "group": "non_ascii",
+      "target": 128,
+      "filename": "Marché-market.txt",
+      "label": "Marché",
+      "task": "remind stallholders to fold tables after the market",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 128,
+        "generated": 54,
+        "returned": 54,
+        "error": -74,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 128,
+        "generated": 54,
+        "returned": 128,
+        "error": 0,
+        "cut": 0,
+        "padded": 74,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 54,
+        "generated": 54,
+        "returned": 54,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "art-ascii",
+      "group": "ascii",
+      "target": 160,
+      "filename": "Sun-art.txt",
+      "label": "Sun",
+      "task": "invite families to a paper folding workshop and list supplies",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 160,
+        "generated": 82,
+        "returned": 82,
+        "error": -78,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 160,
+        "generated": 82,
+        "returned": 160,
+        "error": 0,
+        "cut": 0,
+        "padded": 78,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 140,
+        "generated": 140,
+        "returned": 140,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "art-non_ascii",
+      "group": "non_ascii",
+      "target": 160,
+      "filename": "Sól-art.txt",
+      "label": "Sól",
+      "task": "invite families to a paper folding workshop and list supplies",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 160,
+        "generated": 83,
+        "returned": 83,
+        "error": -77,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 160,
+        "generated": 83,
+        "returned": 160,
+        "error": 0,
+        "cut": 0,
+        "padded": 77,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 77,
+        "generated": 77,
+        "returned": 77,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "theater-ascii",
+      "group": "ascii",
+      "target": 224,
+      "filename": "Dawn-theater.txt",
+      "label": "Dawn",
+      "task": "describe the lost and found table and when to collect items",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 224,
+        "generated": 78,
+        "returned": 78,
+        "error": -146,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 224,
+        "generated": 78,
+        "returned": 224,
+        "error": 0,
+        "cut": 0,
+        "padded": 146,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 209,
+        "generated": 209,
+        "returned": 209,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    },
+    {
+      "id": "theater-non_ascii",
+      "group": "non_ascii",
+      "target": 224,
+      "filename": "Théâtre-theater.txt",
+      "label": "Théâtre",
+      "task": "describe the lost and found table and when to collect items",
+      "fixed_finish": "stop",
+      "open_finish": "stop",
+      "raw": {
+        "advertised": 224,
+        "generated": 115,
+        "returned": 115,
+        "error": -109,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      },
+      "fit": {
+        "advertised": 224,
+        "generated": 115,
+        "returned": 224,
+        "error": 0,
+        "cut": 0,
+        "padded": 109,
+        "broken_utf8": false,
+        "unchanged": false,
+        "full_prefix": true
+      },
+      "open": {
+        "advertised": 197,
+        "generated": 197,
+        "returned": 197,
+        "error": 0,
+        "cut": 0,
+        "padded": 0,
+        "broken_utf8": false,
+        "unchanged": true,
+        "full_prefix": true
+      }
+    }
+  ]
+}

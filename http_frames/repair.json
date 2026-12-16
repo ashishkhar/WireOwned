@@ -1,0 +1,52 @@
+{
+  "prefix": {
+    "direct": {
+      "cases": 96,
+      "length": 77,
+      "no_separator": 19,
+      "normalized": 3,
+      "readable": 0,
+      "rebuilt": 91
+    },
+    "fields": {
+      "cases": 96,
+      "length": 96,
+      "normalized": 96,
+      "readable": 96,
+      "rebuilt": 96
+    },
+    "given_length": {
+      "cases": 96,
+      "length": 24,
+      "no_separator": 71,
+      "normalized": 24,
+      "readable": 0,
+      "rebuilt": 87
+    }
+  },
+  "wrapper": {
+    "direct": {
+      "cases": 96,
+      "length": 70,
+      "no_separator": 7,
+      "normalized": 5,
+      "readable": 4,
+      "rebuilt": 77
+    },
+    "fields": {
+      "cases": 96,
+      "length": 96,
+      "normalized": 96,
+      "readable": 96,
+      "rebuilt": 96
+    },
+    "given_length": {
+      "cases": 96,
+      "length": 60,
+      "no_separator": 5,
+      "normalized": 60,
+      "readable": 45,
+      "rebuilt": 63
+    }
+  }
+}

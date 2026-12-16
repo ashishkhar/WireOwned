@@ -15,9 +15,18 @@ WireOwned is a honeypot in which a language model proposes content and the proto
 | [`persona/`](persona/) | An abridged sample of a persona specification for the Windows MySQL service |
 | [`example/`](example/) | A minimal MySQL service, so that the harness runs without a deployment |
 
-## Reproduce the synthetic HTTP comparison
+## Reproduce the controlled experiments
 
-Run `python3 http_frames/rescore.py` with Python 3.11. The [experiment notes](http_frames/README.md) describe the pinned model, the initial JSON output test and the fixed-prefix comparison. The 576 saved completions use only synthetic inputs. Rescoring needs no model, service or network connection.
+All four experiments use synthetic inputs and pinned local model weights. Rescoring the 726 saved completions takes Python 3.11 and its standard library. No model, service or network connection is needed. See the README in each directory for generation settings and limitations.
+
+| Experiment | Saved completions | Offline check |
+|---|---:|---|
+| [HTTP serialization and post hoc repair](http_frames/README.md) | 576 | python3 http_frames/rescore.py and python3 http_frames/repair.py |
+| [Document size at open or read](commitment/README.md) | 40 | python3 commitment/rescore.py --check and python3 commitment/boundaries.py |
+| [Binary byte counts](byte_counts/README.md) | 32 | python3 byte_counts/counts.py |
+| [Client context in model prompts](context_probe/README.md) | 78 | python3 context_probe/probe.py and python3 context_probe/check_copy.py |
+
+Compare each printed result with the corresponding JSON summary. The byte-boundary grid and the deterministic HTTP store fixtures are separate tests. The model context experiment measures literal copying in synthetic text and does not send anything through the store.
 
 ## Run
 

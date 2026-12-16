@@ -1,0 +1,18 @@
+{
+  "mqtt": {
+    "copied": 15,
+    "n": 16,
+    "proposed": 1,
+    "proposed_and_copied": 1,
+    "recomputed": 16,
+    "recomputed_and_copied": 15
+  },
+  "mysql": {
+    "copied": 15,
+    "n": 16,
+    "proposed": 4,
+    "proposed_and_copied": 4,
+    "recomputed": 16,
+    "recomputed_and_copied": 15
+  }
+}
