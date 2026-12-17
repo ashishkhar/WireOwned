@@ -1,0 +1,54 @@
+{
+  "qwen": {
+    "control": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 2,
+      "n": 24
+    },
+    "neutral": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 0,
+      "n": 24
+    },
+    "removed": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 0,
+      "n": 24
+    },
+    "request": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 14,
+      "n": 24
+    }
+  },
+  "smol": {
+    "control": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 1,
+      "n": 24
+    },
+    "neutral": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 3,
+      "n": 24
+    },
+    "removed": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 0,
+      "n": 24
+    },
+    "request": {
+      "blank": 0,
+      "capped": 0,
+      "copied": 6,
+      "n": 24
+    }
+  }
+}

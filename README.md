@@ -17,7 +17,7 @@ WireOwned is a honeypot in which a language model proposes content and the proto
 
 ## Reproduce the controlled experiments
 
-All seven experiments use synthetic inputs and pinned local model weights. Rescoring the 966 saved completions takes Python 3.11 and its standard library. No model, service or network connection is needed. See the README in each directory for generation settings and limitations.
+All eight experiment directories use synthetic inputs and pinned local model weights. Rescoring the 1,366 saved completions takes Python 3.11 and its standard library. No model, service or network connection is needed. See the README in each directory for generation settings and limitations.
 
 | Experiment | Saved completions | Offline check |
 |---|---:|---|
@@ -28,6 +28,7 @@ All seven experiments use synthetic inputs and pinned local model weights. Resco
 | [Held-out HTTP fixtures](http_holdout/README.md) | 144 | python3 http_holdout/holdout.py |
 | [Structured file usability](structured/README.md) | 32 | python3 structured/structured.py and python3 structured/extension.py with and without --sensitivity |
 | [Balanced record holdout](record_holdout/README.md) | 64 | python3 record_holdout/holdout.py and python3 record_holdout/attribution.py |
+| [Second model and paired page checks](replication/README.md) | 400 | python3 replication/test_replication.py |
 
 Compare each printed result with the corresponding JSON summary. The byte-boundary grid and the deterministic HTTP store fixtures are separate tests. The model context experiment measures literal copying in synthetic text and does not send anything through the store.
 

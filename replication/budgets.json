@@ -1,0 +1,76 @@
+{
+  "qwen": {
+    "128": {
+      "fit": 16,
+      "repack": 32,
+      "scripted": 64,
+      "structured": 32,
+      "tests": 64
+    },
+    "192": {
+      "fit": 0,
+      "repack": 32,
+      "scripted": 64,
+      "structured": 32,
+      "tests": 64
+    },
+    "32": {
+      "fit": 3,
+      "repack": 11,
+      "scripted": 12,
+      "structured": 11,
+      "tests": 64
+    },
+    "64": {
+      "fit": 1,
+      "repack": 27,
+      "scripted": 59,
+      "structured": 16,
+      "tests": 64
+    },
+    "96": {
+      "fit": 17,
+      "repack": 32,
+      "scripted": 64,
+      "structured": 32,
+      "tests": 64
+    }
+  },
+  "smol": {
+    "128": {
+      "fit": 16,
+      "repack": 44,
+      "scripted": 64,
+      "structured": 44,
+      "tests": 64
+    },
+    "192": {
+      "fit": 0,
+      "repack": 44,
+      "scripted": 64,
+      "structured": 44,
+      "tests": 64
+    },
+    "32": {
+      "fit": 3,
+      "repack": 8,
+      "scripted": 12,
+      "structured": 8,
+      "tests": 64
+    },
+    "64": {
+      "fit": 16,
+      "repack": 39,
+      "scripted": 59,
+      "structured": 28,
+      "tests": 64
+    },
+    "96": {
+      "fit": 32,
+      "repack": 44,
+      "scripted": 64,
+      "structured": 44,
+      "tests": 64
+    }
+  }
+}
