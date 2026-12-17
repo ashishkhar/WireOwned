@@ -86,9 +86,13 @@ python scorer/score.py scorer/sample.jsonl
 
 The scorer reads one answer per line and reports four levels: readable, accepted, contract and complete. It takes field names, types and value lists from [`contracts/`](contracts/). Set the server banner and the kernel release of your persona in [`scorer/settings.json`](scorer/settings.json). The head of [`scorer/score.py`](scorer/score.py) describes the input. The seven sample answers are constructed.
 
+## Service policy controls
+
+[File disclosure](disclosure/README.md) compares the size in the directory listing with the size at open and the bytes read. [SSH sharing](scope_control/README.md) compares four keys over every pair of visitor orders. Both controls run offline without additional inference. The [second model replication](supplement.md) reports the sensitivity of the original experiments to the source of the generated text.
+
 ## Rules for stored answers
 
-A stored answer goes to every client that sends the same key, so it may depend on nothing else that a client controls. [`rules/admission.py`](rules/admission.py) decides this:
+A shared answer should apply to every client that sends the same key. A check for literal names in shell output can miss dependencies on permissions. The admission rules in [rules/admission.py](rules/admission.py) cover these cases.
 
 - A web page is stored when the request is a GET without a body, login or unusual header, and the model receives the path and query alone.
 - Shell output is stored only for the first command of a session, under an ordinary account name.

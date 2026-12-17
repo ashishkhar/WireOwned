@@ -1,0 +1,35 @@
+{
+  "visitors": [
+    ["user_alfa", "/desk/roomA"],
+    ["user_alfa", "/desk/roomB"],
+    ["user_beta", "/desk/roomA"],
+    ["user_beta", "/desk/roomB"]
+  ],
+  "static_contract": ["sample-format", "sample-edition"],
+  "fixtures": {
+    "explicit_account": {
+      "sample-badge": ["user_alfa", "user_alfa", "user_beta", "user_beta"],
+      "sample-greeting": ["Hello user_alfa!", "Hello user_alfa!", "Hello user_beta!", "Hello user_beta!"],
+      "sample-owner": ["(user_alfa)", "(user_alfa)", "(user_beta)", "(user_beta)"],
+      "sample-profile": ["profile=user_alfa", "profile=user_alfa", "profile=user_beta", "profile=user_beta"]
+    },
+    "explicit_directory": {
+      "sample-room": ["/desk/roomA", "/desk/roomB", "/desk/roomA", "/desk/roomB"],
+      "sample-card": ["/desk/roomA/card", "/desk/roomB/card", "/desk/roomA/card", "/desk/roomB/card"],
+      "sample-location": ["Room /desk/roomA", "Room /desk/roomB", "Room /desk/roomA", "Room /desk/roomB"],
+      "sample-label": ["[/desk/roomA]", "[/desk/roomB]", "[/desk/roomA]", "[/desk/roomB]"]
+    },
+    "indirect": {
+      "sample-reader": ["Access granted", "Access granted", "Permission denied", "Permission denied"],
+      "sample-editor": ["Access granted", "Permission denied", "Permission denied", "Permission denied"],
+      "sample-color": ["indigo", "saffron", "indigo", "saffron"],
+      "sample-note": ["orchid", "daisy", "violet", "lily"]
+    },
+    "invariant": {
+      "sample-format": ["Plain text", "Plain text", "Plain text", "Plain text"],
+      "sample-edition": ["Basic edition", "Basic edition", "Basic edition", "Basic edition"],
+      "sample-language": ["English", "English", "English", "English"],
+      "sample-curator": ["Curator user_alfa", "Curator user_alfa", "Curator user_alfa", "Curator user_alfa"]
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "compact": {
+    "128": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "192": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "32": {
+      "consistent": 64,
+      "joint": 11,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 11
+    },
+    "64": {
+      "consistent": 64,
+      "joint": 27,
+      "open_read": 64,
+      "repacked": 11,
+      "tests": 64,
+      "valid": 27
+    },
+    "96": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "csv": {
+      "consistent": 80,
+      "joint": 71,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 71
+    },
+    "ini": {
+      "consistent": 80,
+      "joint": 0,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 0
+    },
+    "json": {
+      "consistent": 80,
+      "joint": 4,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 4
+    },
+    "total": {
+      "consistent": 320,
+      "joint": 134,
+      "open_read": 320,
+      "repacked": 11,
+      "tests": 320,
+      "valid": 134
+    },
+    "xml": {
+      "consistent": 80,
+      "joint": 59,
+      "open_read": 80,
+      "repacked": 11,
+      "tests": 80,
+      "valid": 59
+    }
+  },
+  "early": {
+    "csv": {
+      "consistent": 16,
+      "joint": 15,
+      "open_read": 16,
+      "repacked": 0,
+      "tests": 16,
+      "valid": 15
+    },
+    "derived": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "ini": {
+      "consistent": 16,
+      "joint": 0,
+      "open_read": 16,
+      "repacked": 0,
+      "tests": 16,
+      "valid": 0
+    },
+    "json": {
+      "consistent": 16,
+      "joint": 1,
+      "open_read": 16,
+      "repacked": 0,
+      "tests": 16,
+      "valid": 1
+    },
+    "total": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "xml": {
+      "consistent": 16,
+      "joint": 16,
+      "open_read": 16,
+      "repacked": 0,
+      "tests": 16,
+      "valid": 16
+    }
+  },
+  "recompute": {
+    "128": {
+      "consistent": 0,
+      "joint": 0,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "192": {
+      "consistent": 0,
+      "joint": 0,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "32": {
+      "consistent": 3,
+      "joint": 1,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "64": {
+      "consistent": 0,
+      "joint": 0,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "96": {
+      "consistent": 0,
+      "joint": 0,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "csv": {
+      "consistent": 1,
+      "joint": 1,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 75
+    },
+    "ini": {
+      "consistent": 2,
+      "joint": 0,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 0
+    },
+    "json": {
+      "consistent": 0,
+      "joint": 0,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 5
+    },
+    "total": {
+      "consistent": 3,
+      "joint": 1,
+      "open_read": 320,
+      "repacked": 0,
+      "tests": 320,
+      "valid": 160
+    },
+    "xml": {
+      "consistent": 0,
+      "joint": 0,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 80
+    }
+  },
+  "retain": {
+    "128": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "192": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "32": {
+      "consistent": 64,
+      "joint": 11,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 11
+    },
+    "64": {
+      "consistent": 64,
+      "joint": 16,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 16
+    },
+    "96": {
+      "consistent": 64,
+      "joint": 32,
+      "open_read": 64,
+      "repacked": 0,
+      "tests": 64,
+      "valid": 32
+    },
+    "csv": {
+      "consistent": 80,
+      "joint": 71,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 71
+    },
+    "ini": {
+      "consistent": 80,
+      "joint": 0,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 0
+    },
+    "json": {
+      "consistent": 80,
+      "joint": 4,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 4
+    },
+    "total": {
+      "consistent": 320,
+      "joint": 123,
+      "open_read": 320,
+      "repacked": 0,
+      "tests": 320,
+      "valid": 123
+    },
+    "xml": {
+      "consistent": 80,
+      "joint": 48,
+      "open_read": 80,
+      "repacked": 0,
+      "tests": 80,
+      "valid": 48
+    }
+  }
+}

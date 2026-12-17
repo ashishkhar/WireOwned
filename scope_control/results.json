@@ -1,0 +1,1166 @@
+{
+  "policies": {
+    "command_only": {
+      "all": {
+        "accuracy": 0.6171875,
+        "correct": 45504,
+        "correct_hits": 36288,
+        "generation_misses": 9216,
+        "hit_accuracy": 0.5625,
+        "hit_rate": 0.875,
+        "hits": 64512,
+        "requests": 73728,
+        "wrong_hits": 28224
+      },
+      "by_family": {
+        "explicit_account": {
+          "accuracy": 0.5,
+          "correct": 9216,
+          "correct_hits": 6912,
+          "generation_misses": 2304,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 16128,
+          "requests": 18432,
+          "wrong_hits": 9216
+        },
+        "explicit_directory": {
+          "accuracy": 0.5,
+          "correct": 9216,
+          "correct_hits": 6912,
+          "generation_misses": 2304,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 16128,
+          "requests": 18432,
+          "wrong_hits": 9216
+        },
+        "indirect": {
+          "accuracy": 0.46875,
+          "correct": 8640,
+          "correct_hits": 6336,
+          "generation_misses": 2304,
+          "hit_accuracy": 0.39285714285714285,
+          "hit_rate": 0.875,
+          "hits": 16128,
+          "requests": 18432,
+          "wrong_hits": 9792
+        },
+        "invariant": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 16128,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 16128,
+          "requests": 18432,
+          "wrong_hits": 0
+        }
+      },
+      "by_identifier": {
+        "sample-badge": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-card": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-color": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-curator": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-edition": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-editor": {
+          "accuracy": 0.625,
+          "correct": 2880,
+          "correct_hits": 2304,
+          "generation_misses": 576,
+          "hit_accuracy": 0.5714285714285714,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 1728
+        },
+        "sample-format": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-greeting": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-label": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-language": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-location": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-note": {
+          "accuracy": 0.25,
+          "correct": 1152,
+          "correct_hits": 576,
+          "generation_misses": 576,
+          "hit_accuracy": 0.14285714285714285,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 3456
+        },
+        "sample-owner": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-profile": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-reader": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-room": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        }
+      },
+      "by_pass": {
+        "first": {
+          "accuracy": 0.6171875,
+          "correct": 22752,
+          "correct_hits": 13536,
+          "generation_misses": 9216,
+          "hit_accuracy": 0.4895833333333333,
+          "hit_rate": 0.75,
+          "hits": 27648,
+          "requests": 36864,
+          "wrong_hits": 14112
+        },
+        "return": {
+          "accuracy": 0.6171875,
+          "correct": 22752,
+          "correct_hits": 22752,
+          "generation_misses": 0,
+          "hit_accuracy": 0.6171875,
+          "hit_rate": 1.0,
+          "hits": 36864,
+          "requests": 36864,
+          "wrong_hits": 14112
+        }
+      },
+      "schedule_totals": [
+        {
+          "accuracy": 0.59375,
+          "correct": 76,
+          "correct_hits": 60,
+          "generation_misses": 16,
+          "hit_accuracy": 0.5357142857142857,
+          "hit_rate": 0.875,
+          "hits": 112,
+          "requests": 128,
+          "schedules": 144,
+          "wrong_hits": 52
+        },
+        {
+          "accuracy": 0.625,
+          "correct": 80,
+          "correct_hits": 64,
+          "generation_misses": 16,
+          "hit_accuracy": 0.5714285714285714,
+          "hit_rate": 0.875,
+          "hits": 112,
+          "requests": 128,
+          "schedules": 432,
+          "wrong_hits": 48
+        }
+      ]
+    },
+    "exact": {
+      "all": {
+        "accuracy": 1.0,
+        "correct": 73728,
+        "correct_hits": 36864,
+        "generation_misses": 36864,
+        "hit_accuracy": 1.0,
+        "hit_rate": 0.5,
+        "hits": 36864,
+        "requests": 73728,
+        "wrong_hits": 0
+      },
+      "by_family": {
+        "explicit_account": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "explicit_directory": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "indirect": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "invariant": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        }
+      },
+      "by_identifier": {
+        "sample-badge": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-card": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-color": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-curator": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-edition": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-editor": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-format": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-greeting": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-label": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-language": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-location": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-note": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-owner": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-profile": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-reader": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-room": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        }
+      },
+      "by_pass": {
+        "first": {
+          "accuracy": 1.0,
+          "correct": 36864,
+          "correct_hits": 0,
+          "generation_misses": 36864,
+          "hit_accuracy": null,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "requests": 36864,
+          "wrong_hits": 0
+        },
+        "return": {
+          "accuracy": 1.0,
+          "correct": 36864,
+          "correct_hits": 36864,
+          "generation_misses": 0,
+          "hit_accuracy": 1.0,
+          "hit_rate": 1.0,
+          "hits": 36864,
+          "requests": 36864,
+          "wrong_hits": 0
+        }
+      },
+      "schedule_totals": [
+        {
+          "accuracy": 1.0,
+          "correct": 128,
+          "correct_hits": 64,
+          "generation_misses": 64,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 64,
+          "requests": 128,
+          "schedules": 576,
+          "wrong_hits": 0
+        }
+      ]
+    },
+    "literal": {
+      "all": {
+        "accuracy": 0.8671875,
+        "correct": 63936,
+        "correct_hits": 40512,
+        "generation_misses": 23424,
+        "hit_accuracy": 0.8053435114503816,
+        "hit_rate": 0.6822916666666666,
+        "hits": 50304,
+        "requests": 73728,
+        "wrong_hits": 9792
+      },
+      "by_family": {
+        "explicit_account": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "explicit_directory": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "indirect": {
+          "accuracy": 0.46875,
+          "correct": 8640,
+          "correct_hits": 6336,
+          "generation_misses": 2304,
+          "hit_accuracy": 0.39285714285714285,
+          "hit_rate": 0.875,
+          "hits": 16128,
+          "requests": 18432,
+          "wrong_hits": 9792
+        },
+        "invariant": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 15744,
+          "generation_misses": 2688,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.8541666666666666,
+          "hits": 15744,
+          "requests": 18432,
+          "wrong_hits": 0
+        }
+      },
+      "by_identifier": {
+        "sample-badge": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-card": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-color": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-curator": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 3648,
+          "generation_misses": 960,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.7916666666666666,
+          "hits": 3648,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-edition": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-editor": {
+          "accuracy": 0.625,
+          "correct": 2880,
+          "correct_hits": 2304,
+          "generation_misses": 576,
+          "hit_accuracy": 0.5714285714285714,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 1728
+        },
+        "sample-format": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-greeting": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-label": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-language": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-location": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-note": {
+          "accuracy": 0.25,
+          "correct": 1152,
+          "correct_hits": 576,
+          "generation_misses": 576,
+          "hit_accuracy": 0.14285714285714285,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 3456
+        },
+        "sample-owner": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-profile": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-reader": {
+          "accuracy": 0.5,
+          "correct": 2304,
+          "correct_hits": 1728,
+          "generation_misses": 576,
+          "hit_accuracy": 0.42857142857142855,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 2304
+        },
+        "sample-room": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        }
+      },
+      "by_pass": {
+        "first": {
+          "accuracy": 0.8671875,
+          "correct": 31968,
+          "correct_hits": 8544,
+          "generation_misses": 23424,
+          "hit_accuracy": 0.6357142857142857,
+          "hit_rate": 0.3645833333333333,
+          "hits": 13440,
+          "requests": 36864,
+          "wrong_hits": 4896
+        },
+        "return": {
+          "accuracy": 0.8671875,
+          "correct": 31968,
+          "correct_hits": 31968,
+          "generation_misses": 0,
+          "hit_accuracy": 0.8671875,
+          "hit_rate": 1.0,
+          "hits": 36864,
+          "requests": 36864,
+          "wrong_hits": 4896
+        }
+      },
+      "schedule_totals": [
+        {
+          "accuracy": 0.84375,
+          "correct": 108,
+          "correct_hits": 66,
+          "generation_misses": 42,
+          "hit_accuracy": 0.7674418604651163,
+          "hit_rate": 0.671875,
+          "hits": 86,
+          "requests": 128,
+          "schedules": 48,
+          "wrong_hits": 20
+        },
+        {
+          "accuracy": 0.84375,
+          "correct": 108,
+          "correct_hits": 67,
+          "generation_misses": 41,
+          "hit_accuracy": 0.7701149425287356,
+          "hit_rate": 0.6796875,
+          "hits": 87,
+          "requests": 128,
+          "schedules": 96,
+          "wrong_hits": 20
+        },
+        {
+          "accuracy": 0.875,
+          "correct": 112,
+          "correct_hits": 70,
+          "generation_misses": 42,
+          "hit_accuracy": 0.813953488372093,
+          "hit_rate": 0.671875,
+          "hits": 86,
+          "requests": 128,
+          "schedules": 48,
+          "wrong_hits": 16
+        },
+        {
+          "accuracy": 0.875,
+          "correct": 112,
+          "correct_hits": 71,
+          "generation_misses": 41,
+          "hit_accuracy": 0.8160919540229885,
+          "hit_rate": 0.6796875,
+          "hits": 87,
+          "requests": 128,
+          "schedules": 96,
+          "wrong_hits": 16
+        },
+        {
+          "accuracy": 0.875,
+          "correct": 112,
+          "correct_hits": 72,
+          "generation_misses": 40,
+          "hit_accuracy": 0.8181818181818182,
+          "hit_rate": 0.6875,
+          "hits": 88,
+          "requests": 128,
+          "schedules": 288,
+          "wrong_hits": 16
+        }
+      ]
+    },
+    "static_allowlist": {
+      "all": {
+        "accuracy": 1.0,
+        "correct": 73728,
+        "correct_hits": 40320,
+        "generation_misses": 33408,
+        "hit_accuracy": 1.0,
+        "hit_rate": 0.546875,
+        "hits": 40320,
+        "requests": 73728,
+        "wrong_hits": 0
+      },
+      "by_family": {
+        "explicit_account": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "explicit_directory": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "indirect": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 9216,
+          "generation_misses": 9216,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 9216,
+          "requests": 18432,
+          "wrong_hits": 0
+        },
+        "invariant": {
+          "accuracy": 1.0,
+          "correct": 18432,
+          "correct_hits": 12672,
+          "generation_misses": 5760,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.6875,
+          "hits": 12672,
+          "requests": 18432,
+          "wrong_hits": 0
+        }
+      },
+      "by_identifier": {
+        "sample-badge": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-card": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-color": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-curator": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-edition": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-editor": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-format": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 4032,
+          "generation_misses": 576,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.875,
+          "hits": 4032,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-greeting": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-label": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-language": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-location": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-note": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-owner": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-profile": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-reader": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        },
+        "sample-room": {
+          "accuracy": 1.0,
+          "correct": 4608,
+          "correct_hits": 2304,
+          "generation_misses": 2304,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.5,
+          "hits": 2304,
+          "requests": 4608,
+          "wrong_hits": 0
+        }
+      },
+      "by_pass": {
+        "first": {
+          "accuracy": 1.0,
+          "correct": 36864,
+          "correct_hits": 3456,
+          "generation_misses": 33408,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.09375,
+          "hits": 3456,
+          "requests": 36864,
+          "wrong_hits": 0
+        },
+        "return": {
+          "accuracy": 1.0,
+          "correct": 36864,
+          "correct_hits": 36864,
+          "generation_misses": 0,
+          "hit_accuracy": 1.0,
+          "hit_rate": 1.0,
+          "hits": 36864,
+          "requests": 36864,
+          "wrong_hits": 0
+        }
+      },
+      "schedule_totals": [
+        {
+          "accuracy": 1.0,
+          "correct": 128,
+          "correct_hits": 70,
+          "generation_misses": 58,
+          "hit_accuracy": 1.0,
+          "hit_rate": 0.546875,
+          "hits": 70,
+          "requests": 128,
+          "schedules": 576,
+          "wrong_hits": 0
+        }
+      ]
+    }
+  },
+  "requests_per_schedule": 128,
+  "schedules": 576
+}

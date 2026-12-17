@@ -1,0 +1,5 @@
+581ec328cfe0449d9fb287edb5b63702246bdbade09500cc0c8c7d6f4ee36907  disclosure.py
+de1fc4333c24166308d00fa6053820b2c1cdffe4f74b2fd8f4c819f0117ddf5d  protocol.md
+286739f544a4ff013ffa67b0352c67a417cbb15db3ec7347db212537e2eaeaef  ../record_holdout/holdout.py
+b422a50d99a8ccfa8d9691f70d8e64e4436564799b5594db40d5504b1d313678  ../record_holdout/outputs.jsonl
+3c660c19495312e438fe0b5794ecb6e6268b556495b8d33296ad87d5b35b22ba  ../record_holdout/repack.py
