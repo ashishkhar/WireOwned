@@ -1,0 +1,57 @@
+{
+  "changed": {
+    "json": 8
+  },
+  "policies": {
+    "before": {
+      "both": 24,
+      "matching": 32,
+      "n": 32
+    },
+    "fit": {
+      "both": 6,
+      "matching": 32,
+      "n": 32
+    },
+    "raw": {
+      "both": 2,
+      "matching": 2,
+      "n": 32
+    },
+    "script": {
+      "both": 32,
+      "matching": 32,
+      "n": 32
+    },
+    "structured": {
+      "both": 16,
+      "matching": 32,
+      "n": 32
+    },
+    "structured_csv": {
+      "both": 8,
+      "matching": 8,
+      "n": 8
+    },
+    "structured_ini": {
+      "both": 0,
+      "matching": 8,
+      "n": 8
+    },
+    "structured_json": {
+      "both": 4,
+      "matching": 8,
+      "n": 8
+    },
+    "structured_xml": {
+      "both": 4,
+      "matching": 8,
+      "n": 8
+    },
+    "whitespace": {
+      "both": 16,
+      "matching": 24,
+      "n": 32
+    }
+  }
+}
