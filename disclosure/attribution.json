@@ -1,0 +1,90 @@
+{
+  "by_format_and_limit": {
+    "csv": {
+      "32": {
+        "already_preserved": 11,
+        "canonical_too_long": 4,
+        "source_incorrect": 1
+      },
+      "64": {
+        "already_preserved": 15,
+        "source_incorrect": 1
+      },
+      "96": {
+        "already_preserved": 15,
+        "source_incorrect": 1
+      },
+      "128": {
+        "already_preserved": 15,
+        "source_incorrect": 1
+      },
+      "192": {
+        "already_preserved": 15,
+        "source_incorrect": 1
+      }
+    },
+    "ini": {
+      "32": {
+        "source_incorrect": 16
+      },
+      "64": {
+        "source_incorrect": 16
+      },
+      "96": {
+        "source_incorrect": 16
+      },
+      "128": {
+        "source_incorrect": 16
+      },
+      "192": {
+        "source_incorrect": 16
+      }
+    },
+    "json": {
+      "32": {
+        "canonical_too_long": 1,
+        "source_incorrect": 15
+      },
+      "64": {
+        "already_preserved": 1,
+        "source_incorrect": 15
+      },
+      "96": {
+        "already_preserved": 1,
+        "source_incorrect": 15
+      },
+      "128": {
+        "already_preserved": 1,
+        "source_incorrect": 15
+      },
+      "192": {
+        "already_preserved": 1,
+        "source_incorrect": 15
+      }
+    },
+    "xml": {
+      "32": {
+        "canonical_too_long": 16
+      },
+      "64": {
+        "canonical_too_long": 5,
+        "recovered": 11
+      },
+      "96": {
+        "already_preserved": 16
+      },
+      "128": {
+        "already_preserved": 16
+      },
+      "192": {
+        "already_preserved": 16
+      }
+    }
+  },
+  "totals": {
+    "already_preserved": 123,
+    "canonical_too_long": 26,
+    "recovered": 11,
+    "source_incorrect": 160
+  }
+}

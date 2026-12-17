@@ -75,3 +75,9 @@ and 36,864 additional lookups after log reload per class. Reload checks
 are excluded from the table. This check covers the specified eligible
 text-only cases. The public package reproduces the synthetic results
 independently. Repeating the class comparison requires the private sources.
+
+## Exploratory sensitivity to one incorrect declaration
+
+    python3 -B -S sensitivity.py | cmp - sensitivity.json
+
+Replace one of the two declared invariants with each of the 12 identifiers whose answers vary. Keeping the number of exceptions fixed holds the miss count at 33,408. One mistaken declaration produces 1,728 to 3,456 wrong hits per 73,728 requests, depending on the chosen identifier. The calculation checks each simulation against the number of ordered visitor pairs whose texts disagree. It does not estimate the probability of making a declaration error.

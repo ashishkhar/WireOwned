@@ -1,0 +1,74 @@
+{
+  "sample-badge": {
+    "family": "explicit_account",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-card": {
+    "family": "explicit_directory",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-color": {
+    "family": "indirect",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-editor": {
+    "family": "indirect",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 1728
+  },
+  "sample-greeting": {
+    "family": "explicit_account",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-label": {
+    "family": "explicit_directory",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-location": {
+    "family": "explicit_directory",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-note": {
+    "family": "indirect",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 3456
+  },
+  "sample-owner": {
+    "family": "explicit_account",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-profile": {
+    "family": "explicit_account",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-reader": {
+    "family": "indirect",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  },
+  "sample-room": {
+    "family": "explicit_directory",
+    "misses": 33408,
+    "requests": 73728,
+    "wrong_hits": 2304
+  }
+}

@@ -16,3 +16,9 @@ The exploratory comparison reuses the 64 completions in record_holdout. It uses 
 | Choose size before listing | 64 | 64 | 64 | 32 | 32 |
 
 The last row changes the budget and has one observation per completion. These are paired, repeated evaluations. They do not measure prevalence. The public script scores the policy logic. The separate loopback check used a private service implementation and an independent SMB client.
+
+## Exploratory failure analysis
+
+    python3 -B -S attribution.py | cmp - attribution.json
+
+Of 320 file and limit pairs, 160 failed the required record check before fitting. The chosen compact serializer exceeded the budget for 26 of the other 160. Of the remaining 134, preserving the listing without rewriting worked for 123. The 11 recoveries were all XML at 64 bytes. The reference record is used for this analysis only. It is never supplied to the repair function. Other encodings could have different feasibility limits.
