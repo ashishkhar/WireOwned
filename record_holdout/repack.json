@@ -1,0 +1,14 @@
+{
+  "strict": {
+    "both": 128,
+    "declined": 128,
+    "size": 128,
+    "tests": 256
+  },
+  "unfenced": {
+    "both": 188,
+    "declined": 68,
+    "size": 188,
+    "tests": 256
+  }
+}

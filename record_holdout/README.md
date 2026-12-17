@@ -100,3 +100,18 @@ entry counts 16 records for a single format or 64 pairs for all formats.
 Run `python3 -B attribution.py` to reproduce `attribution.json`. This follow-up separates records lost during padding from records lost during truncation. It adds a simple baseline after inspection. Use line feeds for every short file and the generic UTF-8 truncation rule for every overrun. The pass decisions match the service for all 256 evaluations under both scoring conventions. This does not imply that the bytes or policies agree for other formats.
 
 The two strict fitting arms were also checked with Impacket 0.13.1 over loopback on the private service at b57ba6d. Each arm used a separate synthetic path and the same saved text and advertised size. The client checked the file identifier and size in CREATE and compared successive 32-byte reads up to EOF against the offline bytes. All 512 files agreed. The published scripts reproduce the byte and content scores without running that service.
+
+## Exploratory schema-aware baseline
+
+Run `python3 -B repack.py` and `python3 -B test_repack.py`. The post hoc
+function receives the format, generated text and byte budget. It parses the
+model output, requires the three string fields, writes their values in compact
+form, appends line feeds and checks the round trip. It declines malformed,
+oversized or lossy conversions. A decline counts as failure. The function
+has no access to the requested field values. Only the scorer uses them.
+
+On the fixed outputs the rule passed 128/256 strict and 188/256 after removing
+outer fences. It declined the other 128 and 68 evaluations. This result depends
+on a known schema, the fixture serializer and budgets that accommodate compact
+records. It does not cover arbitrary files, infer missing values or preserve
+layout. This is an offline comparison, separate from the loopback test.
