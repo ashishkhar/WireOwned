@@ -13,11 +13,10 @@ def test_rules_differ_as_designed():
     assert result["recorded facts"]["reused"] > result["unchanged machine"]["reused"]
 
 
-def test_varying_output_is_counted_apart():
-    row = dict(ROWS[0], command="uptime", varying=True)
-    rows = [dict(row, source="x", answer="1"), dict(row, source="y", answer="2")]
-    assert score(rows, "account and folder")["varying"] == 1
+def test_an_answer_that_may_not_be_kept_is_never_reused():
+    rows = [dict(ROWS[0], source=name, storable=False) for name in "xyz"]
     assert score(rows, "deployed rule")["reused"] == 0
+    assert score(rows, "account and folder")["reused"] == 2
 
 
 def test_recorder_keeps_the_value_from_before():

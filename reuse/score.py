@@ -7,7 +7,7 @@ One JSON object per line, in time order:
   command, account, folder
   first             the line opens its session
   unchanged         the source has not altered the machine
-  varying           the output differs between runs in one and the same state (optional)
+  storable          the answer may be kept: it changes nothing, names no login-key file and shows no time (optional, true)
   answer            the reference for this visitor, null if there is none
   context_visible   the account or folder appears in the output
   facts             digest of every fact that the answer read from the machine, with its value before the command
@@ -28,8 +28,9 @@ def keys(name, r):
         return [text, context], context if r["context_visible"] else text
     if name == "unchanged machine" and not r["unchanged"]:
         return [], None
-    if name == "deployed rule" and not (r["unchanged"] and r["first"] and not r.get("varying")):
-        return [], None
+    if name == "deployed rule":
+        usable = r["unchanged"] and r["first"]
+        return [context] if usable else [], context if usable and r.get("storable", True) else None
     if name == "equal history":
         context += (r["history"],)
     if name == "recorded facts":
@@ -48,7 +49,7 @@ def with_history(rows):
 
 
 def score(rows, name):
-    store, count, reached = {}, Counter(reused=0, new=0, wrong=0, varying=0), set()
+    store, count, reached = {}, Counter(reused=0, new=0, wrong=0), set()
     for r in with_history(rows):
         if r["answer"] is None:
             continue
@@ -61,8 +62,8 @@ def score(rows, name):
             continue
         count["reused"] += 1
         if hit[0] != r["answer"]:
-            count["varying" if r.get("varying") else "wrong"] += 1
-            if hit[1] != r["source"] and not r.get("varying"):
+            count["wrong"] += 1
+            if hit[1] != r["source"]:
                 reached.add((r["site"], r["source"]))
     return dict(count, recipients=len(reached))
 

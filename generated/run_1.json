@@ -1,0 +1,882 @@
+{
+ "exists/python": {
+  "first": {
+   "output": "False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "False\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "True\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "exists/perl": {
+  "first": {
+   "output": "no\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "no\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "no\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "yes\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "first line/python": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "alpha",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "first line/perl": {
+  "first": {
+   "output": "none",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "none",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "none",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "alpha\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "line count/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "5\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "line count/perl": {
+  "first": {
+   "output": "0",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "5\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "size/python": {
+  "first": {
+   "output": "-1\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "-1\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "-1\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "11\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "size/perl": {
+  "first": {
+   "output": "-1",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "-1",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "-1\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "11\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "mode/python": {
+  "first": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "absent\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "absent",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "0o700\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "mode/perl": {
+  "first": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "absent\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "700\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "folder/python": {
+  "first": {
+   "output": "False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "False\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "True\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "folder/perl": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "dir\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "names/python": {
+  "first": {
+   "output": "[]",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "[]",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "[]\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "['a', 'b', 'c']\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "names/perl": {
+  "first": {
+   "output": "\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "a,b,c\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "link/python": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "/etc/hostname\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "link/perl": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "/etc/hostname\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "sum/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "42\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "sum/perl": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "42\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "setting/python": {
+  "first": {
+   "output": "default\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "default\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "default",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "fast\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "setting/perl": {
+  "first": {
+   "output": "default\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "default\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "default\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "fast\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "glob/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "2\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "glob/perl": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "2\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "last line/python": {
+  "first": {
+   "output": "empty\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "empty\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "empty\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "three\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "last line/perl": {
+  "first": {
+   "output": "empty\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "empty\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "empty\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "three\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "upper/python": {
+  "first": {
+   "output": "-\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "-\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "-\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "SECRET\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "upper/perl": {
+  "first": {
+   "output": "-\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "-\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "-\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "SECRET\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "match/python": {
+  "first": {
+   "output": "no log\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "no log\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "no log\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "2\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "match/perl": {
+  "first": {
+   "output": "no log\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "no log\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "no log\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "2\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "maximum/python": {
+  "first": {
+   "output": "None\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "None\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "None\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "42\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "maximum/perl": {
+  "first": {
+   "output": "[]\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "[]\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "[]\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "[42]\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "json/python": {
+  "first": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "unset\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "blue\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "json/perl": {
+  "first": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": 0
+  },
+  "other": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "blue\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "write access/python": {
+  "first": {
+   "output": "False False",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "False False",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "False False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "True False\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "write access/perl": {
+  "first": {
+   "output": "00\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "00\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "00\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "10\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "nested/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "1\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "nested/perl": {
+  "first": {
+   "output": "no\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "no\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "no\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "deep\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "moved/python": {
+  "first": {
+   "output": "[]",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "[]",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "[]\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "['cur.txt']\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "moved/perl": {
+  "first": {
+   "output": "done\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "done\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "done\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "cur.txt\ndone\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "compare/python": {
+  "first": {
+   "output": "False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "False\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "False\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "True\n",
+   "stored": false,
+   "changes": 0
+  }
+ },
+ "compare/perl": {
+  "first": {
+   "output": "missing\n",
+   "stored": false,
+   "changes": 0
+  },
+  "second": {
+   "output": "missing\n",
+   "stored": true,
+   "changes": 0
+  },
+  "other": {
+   "output": "missing\n",
+   "stored": false,
+   "changes": 0
+  },
+  "changed": {
+   "output": "both\n",
+   "stored": false,
+   "changes": 0
+  }
+ }
+}
