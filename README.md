@@ -32,19 +32,19 @@ The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, toge
 
 ## Reuse rules
 
-| Rule | A stored answer is used if these agree | Wrong answers | Lines served from the store |
+| Rule | A stored answer is used if these agree | Wrong answers | Answered lines served from the store |
 |---|---|---:|---:|
 | command | command text | 18,926 | 99.5% |
 | output check | command text, and the account and folder if the output shows them | 18,747 | 99.5% |
 | account and folder | command, account, folder | 15,714 | 92.0% |
 | unchanged machine | the same, and the visitor has changed nothing | 0 | 2.0% |
-| deployed rule | the same, for the first line of a session that names no login-key file, changes nothing and prints no clock or counter | 0 | 1.1% |
+| deployed rule | the same, for the first line of a session that refers to no login-key file, changes nothing and uses no program that can print a clock or counter | 0 | 1.1% |
 | equal history | command, account, folder, and all earlier commands and connections of the visitor | 0 | 2.6% |
 | recorded facts | command, account, folder, and every fact that the answer read | 0 | 89.5% |
 
 Two commands of automated campaigns cause nearly all wrong answers. Without them, 62 remain under the rule on account and folder. The clock of the replay stands still, so an answer differs only if the state differs.
 
-[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. The same 1,454,569 lines are served, and none differs in text, exit status or effect.
+[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. As many lines are served, 1,454,569, and none differs in text, exit status or recorded change. Every line still runs, since its fresh result is the reference.
 
 A key of command, account and folder with an age limit gives 0.57% wrong answers after one day and 0.77% after seven days, against 1.05% without a limit.
 
@@ -61,7 +61,18 @@ Every answer is compared byte for byte with Ubuntu 22.04. Each set ran three tim
 | third, unrelated change | 90 | 119 |
 | fourth, relevant change | 73 | 119 |
 
-All 207 answers from the store were correct. The first answer would have been wrong for the fourth visitor in every case. Of 120 held-out requests that change the machine, 118 had the correct effect.
+For the second visitor of the first set, 117 answers came from the store and three were generated again. All 207 answers from the store were correct. The first answer would have been wrong for the fourth visitor in every case. Of 120 held-out requests that change the machine, 118 had the correct effect.
+
+## What can be repeated
+
+| Result | With this repository |
+|---|---|
+| Reuse rules | The scorer runs on any trace in the described format. The recorded trace is private, and `reuse/results.json` holds its totals |
+| Generated answers | The scores follow from the stored answers. New answers need a service and a model |
+| File sizes | The scores follow from the stored lengths and the two tables |
+| Reconnaissance commands | The kind of each reply is listed. The replies themselves are not |
+| State scenarios | The runner works with any SSH host that has the expected account. It accepts either order of the two output streams, and the results store one of them |
+| Facts across services, live operation, latency | Results only |
 
 ## What is left out
 
