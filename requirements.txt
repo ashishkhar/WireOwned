@@ -1,4 +1,0 @@
-asyncssh
-jsonschema
-pytest
-PyYAML

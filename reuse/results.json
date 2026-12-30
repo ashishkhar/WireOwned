@@ -1,0 +1,53 @@
+{
+ "lines": 1626225,
+ "answered": 1625848,
+ "distinct_texts": 8845,
+ "distinct_texts_answered": 8736,
+ "site_address_pairs": 8874,
+ "lines_after_a_change": 1581044,
+ "texts_with_changing_output": 5,
+ "rules": {
+  "command": {
+   "reused": 1617056,
+   "new": 8792,
+   "wrong": 19130,
+   "wrong_for_another_source": 19058,
+   "changing": 9475,
+   "recipients_of_wrong_answers": 2449
+  },
+  "output check": {
+   "reused": 1616965,
+   "new": 8883,
+   "wrong": 18951,
+   "wrong_for_another_source": 18932,
+   "changing": 9475,
+   "recipients_of_wrong_answers": 2403
+  },
+  "account and folder": {
+   "reused": 1496002,
+   "new": 129846,
+   "wrong": 15884,
+   "wrong_for_another_source": 15759,
+   "changing": 10562,
+   "recipients_of_wrong_answers": 2509
+  },
+  "unchanged machine": {
+   "reused": 31845,
+   "new": 1594003,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "changing": 5155,
+   "recipients_of_wrong_answers": 0
+  },
+  "recorded facts": {
+   "reused": 1454425,
+   "new": 171423,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "changing": 9105,
+   "recipients_of_wrong_answers": 0,
+   "reused_after_a_change": 1419925,
+   "facts_read_median": 82
+  }
+ }
+}

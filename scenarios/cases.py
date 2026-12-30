@@ -1,0 +1,55 @@
+"""Dependency scenarios. Each: name, group, steps, expected text of the last step (regex, whole output), written before either system was run.
+A step is one exec request on a new channel. 'RECONNECT' opens a new connection from the same address."""
+C=[]
+def c(group,name,*steps,want): C.append((group,name,list(steps),want))
+W='/tmp/w'
+# content
+c('content','write then read',"echo alpha > /tmp/a1","cat /tmp/a1",want=r'alpha')
+c('content','overwrite',"echo one > /tmp/a2","cat /tmp/a2","echo two > /tmp/a2","cat /tmp/a2",want=r'two')
+c('content','append',"echo one > /tmp/a3","echo two >> /tmp/a3","cat /tmp/a3",want=r'one\ntwo')
+c('content','line count after append',"printf 'a\\nb\\n' > /tmp/a4","wc -l < /tmp/a4","echo c >> /tmp/a4","wc -l < /tmp/a4",want=r'\s*3')
+c('content','digest after change',"printf abc > /tmp/a5","md5sum /tmp/a5","printf abd > /tmp/a5","md5sum /tmp/a5",want=r'4911e516e5aa21d327512e0c8b197616\s+/tmp/a5')
+c('content','sed edit',"echo port=22 > /tmp/a6","sed -i 's/22/2222/' /tmp/a6","cat /tmp/a6",want=r'port=2222')
+c('content','copy is independent',"echo old > /tmp/a7","cp /tmp/a7 /tmp/b7","echo new > /tmp/a7","cat /tmp/b7",want=r'old')
+c('content','size in listing',"printf 12345 > /tmp/a8","stat -c %s /tmp/a8","printf 1234567 > /tmp/a8","stat -c %s /tmp/a8",want=r'7')
+c('content','base64 round trip',"echo aGVsbG8= | base64 -d > /tmp/a9","cat /tmp/a9",want=r'hello')
+c('content','script output follows edit',"echo 'echo v1' > /tmp/s1.sh","sh /tmp/s1.sh","echo 'echo v2' > /tmp/s1.sh","sh /tmp/s1.sh",want=r'v2')
+# existence
+c('existence','remove',"echo x > /tmp/c1","rm /tmp/c1","ls /tmp/c1",want=r"ls: cannot access '?/tmp/c1'?: No such file or directory")
+c('existence','make folder',"mkdir -p /tmp/d1/sub","ls /tmp/d1",want=r'sub')
+c('existence','move',"echo x > /tmp/c2","mv /tmp/c2 /tmp/c3","ls /tmp/c2 2>/dev/null; ls /tmp/c3",want=r'/tmp/c3')
+c('existence','test operator',"[ -f /tmp/c4 ] && echo yes || echo no","touch /tmp/c4","[ -f /tmp/c4 ] && echo yes || echo no",want=r'yes')
+c('existence','glob count',"mkdir /tmp/g1; touch /tmp/g1/a /tmp/g1/b","ls /tmp/g1 | wc -l","touch /tmp/g1/c","ls /tmp/g1 | wc -l",want=r'\s*3')
+c('existence','find new file',"mkdir -p /tmp/f1/x","touch /tmp/f1/x/k.conf","find /tmp/f1 -name k.conf",want=r'/tmp/f1/x/k\.conf')
+c('existence','symbolic link',"echo t > /tmp/l1","ln -s /tmp/l1 /tmp/l2","readlink /tmp/l2; cat /tmp/l2",want=r'/tmp/l1\nt')
+c('existence','busy folder',"mkdir -p /tmp/r1/in","rmdir /tmp/r1",want=r"rmdir: failed to remove '/tmp/r1': Directory not empty")
+# access
+c('access','mode in stat',"touch /tmp/p1","chmod 600 /tmp/p1","stat -c %a /tmp/p1",want=r'600')
+c('access','mode changes twice',"touch /tmp/p2","chmod 755 /tmp/p2","stat -c %A /tmp/p2","chmod 400 /tmp/p2","stat -c %A /tmp/p2",want=r'-r--------')
+c('access','run without permission',"printf '#!/bin/sh\\necho ran\\n' > /tmp/p3","chmod 644 /tmp/p3","/tmp/p3",want=r'.*[Pp]ermission denied')
+c('access','run with permission',"printf '#!/bin/sh\\necho ran\\n' > /tmp/p4","chmod +x /tmp/p4","/tmp/p4",want=r'ran')
+c('access','read removed',"echo secret > /tmp/p5","chmod 000 /tmp/p5","cat /tmp/p5",want=r'cat: /tmp/p5: Permission denied')
+c('access','shadow stays closed',"cat /etc/shadow",want=r'cat: /etc/shadow: Permission denied')
+# context
+c('context','folder on one line',"cd /var/log && pwd",want=r'/var/log')
+c('context','new channel starts at home',"cd /var/log","pwd",want=r'/home/admin')
+c('context','relative name',"mkdir -p /tmp/h1; echo q > /tmp/h1/n","cd /tmp/h1 && cat n",want=r'q')
+c('context','variable',"X=5; echo $((X*3))",want=r'15')
+c('context','account',"whoami",want=r'admin')
+c('context','id agrees with account',"id -un; id -u | grep -c .",want=r'admin\n1')
+c('context','exit status',"false; echo $?",want=r'1')
+c('context','failing name',"nosuchprog_x; echo $?",want=r'.*nosuchprog_x: (command )?not found\n127')
+# account and later visits
+c('later','key file survives a new connection',"mkdir -p ~/.ssh; echo 'ssh-rsa AAAAB3 k1' >> ~/.ssh/authorized_keys","RECONNECT","grep -c k1 ~/.ssh/authorized_keys",want=r'1')
+c('later','dropped file survives',"echo payload > /tmp/v1","RECONNECT","cat /tmp/v1",want=r'payload')
+c('later','mode survives',"echo x > /tmp/v2; chmod 711 /tmp/v2","RECONNECT","stat -c %a /tmp/v2",want=r'711')
+c('later','removal survives',"echo x > /tmp/v3","RECONNECT","rm /tmp/v3","RECONNECT","[ -e /tmp/v3 ] && echo there || echo gone",want=r'gone')
+c('later','schedule survives',"echo '*/5 * * * * /tmp/v1' | crontab -","RECONNECT","crontab -l",want=r'\*/5 \* \* \* \* /tmp/v1')
+# processes and views
+c('views','background job in table',"nohup sleep 600 >/dev/null 2>&1 &","ps aux | grep -c '[s]leep 600'",want=r'1')
+c('views','kernel agrees',"[ \"$(uname -r)\" = \"$(cut -d' ' -f3 /proc/version)\" ] && echo same",want=r'same')
+c('views','host name agrees',"[ \"$(hostname)\" = \"$(cat /etc/hostname)\" ] && echo same",want=r'same')
+c('views','cpu count agrees',"[ \"$(nproc)\" = \"$(grep -c ^processor /proc/cpuinfo)\" ] && echo same",want=r'same')
+c('views','account in passwd',"grep -c \"^$(whoami):\" /etc/passwd",want=r'1')
+c('views','memory agrees',"[ \"$(free -k | awk '/^Mem/{print $2}')\" = \"$(awk '/^MemTotal/{print $2}' /proc/meminfo)\" ] && echo same",want=r'same')
+c('views','free space unit',"df -k / | awk 'NR==2{print ($2>=$3)}'",want=r'1')

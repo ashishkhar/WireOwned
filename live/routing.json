@@ -1,0 +1,169 @@
+{
+ "window": [
+  "2026-12-28 12:00",
+  "2026-12-30 09:00"
+ ],
+ "services": {
+  "riyadh/ssh": {
+   "local": 1189,
+   "store": 21,
+   "model": 54,
+   "rows": 1264,
+   "sources": 87,
+   "sessions": 477
+  },
+  "bahrain/ssh": {
+   "model": 81,
+   "local": 852,
+   "store": 3,
+   "rows": 936,
+   "sources": 77,
+   "sessions": 282
+  },
+  "doha/ssh": {
+   "local": 1244,
+   "rows": 1244,
+   "sources": 27,
+   "sessions": 1136
+  },
+  "riyadh/http": {
+   "local": 6270,
+   "rows": 6270,
+   "sources": 281,
+   "sessions": 2816
+  },
+  "bahrain/http": {
+   "local": 6537,
+   "rows": 6537,
+   "sources": 303,
+   "sessions": 2353
+  },
+  "doha/http": {
+   "local": 22304,
+   "rows": 22304,
+   "sources": 540,
+   "sessions": 17552
+  },
+  "riyadh/mqtt": {
+   "local": 109,
+   "rows": 109,
+   "sources": 38,
+   "sessions": 81
+  },
+  "bahrain/mqtt": {
+   "local": 79,
+   "rows": 79,
+   "sources": 36,
+   "sessions": 55
+  },
+  "doha/mqtt": {
+   "local": 187,
+   "rows": 187,
+   "sources": 57,
+   "sessions": 144
+  },
+  "riyadh/mysql": {
+   "local": 2929,
+   "rows": 2929,
+   "sources": 17,
+   "sessions": 573
+  },
+  "bahrain/mysql": {
+   "local": 3716,
+   "rows": 3716,
+   "sources": 16,
+   "sessions": 419
+  },
+  "doha/mysql": {
+   "local": 2574,
+   "rows": 2574,
+   "sources": 20,
+   "sessions": 501
+  },
+  "riyadh/pop3": {
+   "local": 220,
+   "rows": 220,
+   "sources": 45,
+   "sessions": 97
+  },
+  "bahrain/pop3": {
+   "local": 235,
+   "rows": 235,
+   "sources": 49,
+   "sessions": 102
+  },
+  "doha/pop3": {
+   "local": 407,
+   "rows": 407,
+   "sources": 51,
+   "sessions": 96
+  },
+  "riyadh/smtp": {
+   "local": 307,
+   "rows": 307,
+   "sources": 44,
+   "sessions": 99
+  },
+  "bahrain/smtp": {
+   "local": 186,
+   "rows": 186,
+   "sources": 50,
+   "sessions": 79
+  },
+  "doha/smtp": {
+   "local": 339,
+   "rows": 339,
+   "sources": 43,
+   "sessions": 91
+  },
+  "doha/smb": {
+   "local": 25789,
+   "model": 34,
+   "store": 55,
+   "rows": 25878,
+   "sources": 709,
+   "sessions": 3432
+  },
+  "doha/rdp": {
+   "local": 67089,
+   "rows": 67089,
+   "sources": 198,
+   "sessions": 33650
+  },
+  "doha/mssql": {
+   "local": 2304,
+   "rows": 2304,
+   "sources": 31,
+   "sessions": 326
+  },
+  "bahrain/telnet": {
+   "local": 12781,
+   "rows": 12781,
+   "sources": 96,
+   "sessions": 6749
+  },
+  "riyadh/docker": {
+   "local": 124,
+   "rows": 124,
+   "sources": 30,
+   "sessions": 86
+  },
+  "riyadh/redis": {
+   "local": 734,
+   "rows": 734,
+   "sources": 75,
+   "sessions": 382
+  },
+  "riyadh/postgres": {
+   "local": 130,
+   "rows": 130,
+   "sources": 6,
+   "sessions": 58
+  }
+ },
+ "total": {
+  "local": 158635,
+  "store": 79,
+  "model": 169
+ }
+}

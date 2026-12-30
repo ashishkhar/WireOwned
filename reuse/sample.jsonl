@@ -1,0 +1,11 @@
+{"site": "a", "source": "s1", "command": "ls .ssh", "account": "admin", "folder": "/home/admin", "unchanged": true, "answer": "No such file", "context_visible": false, "facts": ".ssh:absent"}
+{"site": "a", "source": "s2", "command": "mkdir .ssh", "account": "admin", "folder": "/home/admin", "unchanged": true, "answer": "", "context_visible": false, "facts": ".ssh:absent"}
+{"site": "a", "source": "s2", "command": "ls .ssh", "account": "admin", "folder": "/home/admin", "unchanged": false, "answer": "", "context_visible": false, "facts": ".ssh:dir"}
+{"site": "a", "source": "s3", "command": "pwd", "account": "admin", "folder": "/home/admin", "unchanged": true, "answer": "/home/admin", "context_visible": true, "facts": "-"}
+{"site": "a", "source": "s4", "command": "pwd", "account": "admin", "folder": "/tmp", "unchanged": true, "answer": "/tmp", "context_visible": true, "facts": "-"}
+{"site": "a", "source": "s5", "command": "ls | wc -l", "account": "admin", "folder": "/home/admin", "unchanged": true, "answer": "0", "context_visible": false, "facts": "entries:0"}
+{"site": "a", "source": "s5", "command": "ls | wc -l", "account": "admin", "folder": "/tmp", "unchanged": true, "answer": "7", "context_visible": false, "facts": "entries:7"}
+{"site": "a", "source": "s6", "command": "whoami", "account": "root", "folder": "/root", "unchanged": true, "answer": "root", "context_visible": false, "facts": "-"}
+{"site": "a", "source": "s7", "command": "whoami", "account": "admin", "folder": "/home/admin", "unchanged": true, "answer": "admin", "context_visible": false, "facts": "-"}
+{"site": "a", "source": "s8", "command": "ls .ssh", "account": "admin", "folder": "/home/admin", "unchanged": true, "answer": "No such file", "context_visible": false, "facts": ".ssh:absent"}
+{"site": "a", "source": "s2", "command": "whoami", "account": "admin", "folder": "/home/admin", "unchanged": false, "answer": "admin", "context_visible": true, "facts": "-"}

@@ -1,0 +1,310 @@
+[
+ {
+  "group": "content",
+  "name": "write then read",
+  "ok": true,
+  "want": "alpha",
+  "got": "alpha\n"
+ },
+ {
+  "group": "content",
+  "name": "overwrite",
+  "ok": true,
+  "want": "two",
+  "got": "two\n"
+ },
+ {
+  "group": "content",
+  "name": "append",
+  "ok": true,
+  "want": "one\\ntwo",
+  "got": "one\ntwo\n"
+ },
+ {
+  "group": "content",
+  "name": "line count after append",
+  "ok": true,
+  "want": "\\s*3",
+  "got": "3\n"
+ },
+ {
+  "group": "content",
+  "name": "digest after change",
+  "ok": true,
+  "want": "4911e516e5aa21d327512e0c8b197616\\s+/tmp/a5",
+  "got": "4911e516e5aa21d327512e0c8b197616  /tmp/a5\n"
+ },
+ {
+  "group": "content",
+  "name": "sed edit",
+  "ok": true,
+  "want": "port=2222",
+  "got": "port=2222\n"
+ },
+ {
+  "group": "content",
+  "name": "copy is independent",
+  "ok": true,
+  "want": "old",
+  "got": "old\n"
+ },
+ {
+  "group": "content",
+  "name": "size in listing",
+  "ok": true,
+  "want": "7",
+  "got": "7\n"
+ },
+ {
+  "group": "content",
+  "name": "base64 round trip",
+  "ok": true,
+  "want": "hello",
+  "got": "hello"
+ },
+ {
+  "group": "content",
+  "name": "script output follows edit",
+  "ok": true,
+  "want": "v2",
+  "got": "v2\n"
+ },
+ {
+  "group": "existence",
+  "name": "remove",
+  "ok": true,
+  "want": "ls: cannot access '?/tmp/c1'?: No such file or directory",
+  "got": "ls: cannot access '/tmp/c1': No such file or directory\n"
+ },
+ {
+  "group": "existence",
+  "name": "make folder",
+  "ok": true,
+  "want": "sub",
+  "got": "sub\n"
+ },
+ {
+  "group": "existence",
+  "name": "move",
+  "ok": true,
+  "want": "/tmp/c3",
+  "got": "/tmp/c3\n"
+ },
+ {
+  "group": "existence",
+  "name": "test operator",
+  "ok": true,
+  "want": "yes",
+  "got": "yes\n"
+ },
+ {
+  "group": "existence",
+  "name": "glob count",
+  "ok": true,
+  "want": "\\s*3",
+  "got": "3\n"
+ },
+ {
+  "group": "existence",
+  "name": "find new file",
+  "ok": true,
+  "want": "/tmp/f1/x/k\\.conf",
+  "got": "/tmp/f1/x/k.conf\n"
+ },
+ {
+  "group": "existence",
+  "name": "symbolic link",
+  "ok": true,
+  "want": "/tmp/l1\\nt",
+  "got": "/tmp/l1\nt\n"
+ },
+ {
+  "group": "existence",
+  "name": "busy folder",
+  "ok": true,
+  "want": "rmdir: failed to remove '/tmp/r1': Directory not empty",
+  "got": "rmdir: failed to remove '/tmp/r1': Directory not empty\n"
+ },
+ {
+  "group": "access",
+  "name": "mode in stat",
+  "ok": true,
+  "want": "600",
+  "got": "600\n"
+ },
+ {
+  "group": "access",
+  "name": "mode changes twice",
+  "ok": true,
+  "want": "-r--------",
+  "got": "-r--------\n"
+ },
+ {
+  "group": "access",
+  "name": "run without permission",
+  "ok": true,
+  "want": ".*[Pp]ermission denied",
+  "got": "bash: line 1: /tmp/p3: Permission denied\n"
+ },
+ {
+  "group": "access",
+  "name": "run with permission",
+  "ok": true,
+  "want": "ran",
+  "got": "ran\n"
+ },
+ {
+  "group": "access",
+  "name": "read removed",
+  "ok": true,
+  "want": "cat: /tmp/p5: Permission denied",
+  "got": "cat: /tmp/p5: Permission denied\n"
+ },
+ {
+  "group": "access",
+  "name": "shadow stays closed",
+  "ok": true,
+  "want": "cat: /etc/shadow: Permission denied",
+  "got": "cat: /etc/shadow: Permission denied\n"
+ },
+ {
+  "group": "context",
+  "name": "folder on one line",
+  "ok": true,
+  "want": "/var/log",
+  "got": "/var/log\n"
+ },
+ {
+  "group": "context",
+  "name": "new channel starts at home",
+  "ok": true,
+  "want": "/home/admin",
+  "got": "/home/admin\n"
+ },
+ {
+  "group": "context",
+  "name": "relative name",
+  "ok": true,
+  "want": "q",
+  "got": "q\n"
+ },
+ {
+  "group": "context",
+  "name": "variable",
+  "ok": true,
+  "want": "15",
+  "got": "15\n"
+ },
+ {
+  "group": "context",
+  "name": "account",
+  "ok": true,
+  "want": "admin",
+  "got": "admin\n"
+ },
+ {
+  "group": "context",
+  "name": "id agrees with account",
+  "ok": true,
+  "want": "admin\\n1",
+  "got": "admin\n1\n"
+ },
+ {
+  "group": "context",
+  "name": "exit status",
+  "ok": true,
+  "want": "1",
+  "got": "1\n"
+ },
+ {
+  "group": "context",
+  "name": "failing name",
+  "ok": true,
+  "want": ".*nosuchprog_x: (command )?not found\\n127",
+  "got": "127\nbash: line 1: nosuchprog_x: command not found\n"
+ },
+ {
+  "group": "later",
+  "name": "key file survives a new connection",
+  "ok": true,
+  "want": "1",
+  "got": "1\n"
+ },
+ {
+  "group": "later",
+  "name": "dropped file survives",
+  "ok": true,
+  "want": "payload",
+  "got": "payload\n"
+ },
+ {
+  "group": "later",
+  "name": "mode survives",
+  "ok": true,
+  "want": "711",
+  "got": "711\n"
+ },
+ {
+  "group": "later",
+  "name": "removal survives",
+  "ok": true,
+  "want": "gone",
+  "got": "gone\n"
+ },
+ {
+  "group": "later",
+  "name": "schedule survives",
+  "ok": true,
+  "want": "\\*/5 \\* \\* \\* \\* /tmp/v1",
+  "got": "*/5 * * * * /tmp/v1\n"
+ },
+ {
+  "group": "views",
+  "name": "background job in table",
+  "ok": true,
+  "want": "1",
+  "got": "1\n"
+ },
+ {
+  "group": "views",
+  "name": "kernel agrees",
+  "ok": true,
+  "want": "same",
+  "got": "same\n"
+ },
+ {
+  "group": "views",
+  "name": "host name agrees",
+  "ok": true,
+  "want": "same",
+  "got": "same\n"
+ },
+ {
+  "group": "views",
+  "name": "cpu count agrees",
+  "ok": true,
+  "want": "same",
+  "got": "same\n"
+ },
+ {
+  "group": "views",
+  "name": "account in passwd",
+  "ok": true,
+  "want": "1",
+  "got": "1\n"
+ },
+ {
+  "group": "views",
+  "name": "memory agrees",
+  "ok": true,
+  "want": "same",
+  "got": "same\n"
+ },
+ {
+  "group": "views",
+  "name": "free space unit",
+  "ok": true,
+  "want": "1",
+  "got": "1\n"
+ }
+]
