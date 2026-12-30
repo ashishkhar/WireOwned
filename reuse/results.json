@@ -9,9 +9,9 @@
  "facts_per_line_median": 82,
  "account_and_folder_wrong_percent": {
   "rate": 1.0503996652410892,
-  "low": 0.9157727305437067,
-  "high": 1.2024207091402486,
-  "addresses": 8230,
+  "low": 0.8907722592257247,
+  "high": 1.2493359116095581,
+  "addresses": 6074,
   "resamples": 2000
  },
  "account_and_folder_with_expiry_in_days": {
@@ -143,5 +143,11 @@
    "sources_served_by_another": 5248,
    "recipients_of_wrong_answers": 0
   }
- }
+ },
+ "reused_by_unchanged_machine_but_excluded_by_deployed_rule": {
+  "login_key_file": 7439,
+  "clock_process_counter_or_transfer": 6874,
+  "other": 413
+ },
+ "recorded_facts_reuses_of_clock_process_or_counter_lines": 12718
 }
