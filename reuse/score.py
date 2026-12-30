@@ -3,7 +3,9 @@
     python reuse/score.py reuse/sample.jsonl
 
 One JSON object per line, in time order:
-  site, source      the sensor and the visitor
+  time              seconds
+  site, source      the sensor and the address of the visitor
+  session, login    the connection and the account it logged in with
   command, account, folder
   first             the line opens its session
   unchanged         the source has not altered the machine
@@ -12,6 +14,7 @@ One JSON object per line, in time order:
   context_visible   the account or folder appears in the output
   facts             digest of every fact that the answer read from the machine, with its value before the command
 """
+import hashlib
 import json
 import sys
 from collections import Counter
@@ -38,34 +41,60 @@ def keys(name, r):
     return [context], context
 
 
+DAY = 86400
+
+
 def with_history(rows):
-    """Add the commands and connections of each source before the line."""
+    """Add what each source did before the line, on the machine it had then.
+
+    A visitor's changes last for one day after the latest login. Older commands no longer count, except that a login key
+    added late may outlive the files. The mark "day" keeps such a history apart from one without a pause.
+    """
     past = {}
     for r in rows:
-        source = r["site"], r["source"]
-        before = past.get(source, ()) + (("connection", r["account"]),) * r["first"]
-        past[source] = before + (r["command"],)
-        yield {**r, "history": before}
+        p = past.setdefault((r["site"], r["source"]), {"login": 0, "used": 0, "session": None, "seen": set(), "done": ""})
+        if r["session"] != p["session"]:
+            if r["session"] not in p["seen"]:
+                if r["time"] - p["used"] > DAY:
+                    p["done"] = ""
+                elif r["time"] - p["login"] > DAY:
+                    p["done"] = link(p["done"], "day")
+                p["login"] = r["time"]
+                p["seen"].add(r["session"])
+            p["session"] = r["session"]
+            p["done"] = link(p["done"], "connection", r["login"])
+        yield {**r, "history": p["done"]}
+        p["done"], p["used"] = link(p["done"], "command", r["command"]), r["time"]
 
 
-def score(rows, name):
-    store, count, reached = {}, Counter(reused=0, new=0, wrong=0), set()
+def link(done, *event):
+    """Digest of a history with one more event, so that a long history stays short."""
+    return hashlib.md5(json.dumps([done, *event]).encode("utf8")).hexdigest()
+
+
+def score(rows, name, keep_days=None):
+    """Totals of one rule. Each site has its own store. Recipients are addresses, counted once even if they visit two sites."""
+    store, count, served, reached = {}, Counter(reused=0, new=0, wrong=0), set(), set()
     for r in with_history(rows):
         if r["answer"] is None:
             continue
         look, put = keys(name, r)
         hit = next((store[r["site"], k] for k in look if (r["site"], k) in store), None)
+        if hit and keep_days and r["time"] - hit[2] > keep_days * DAY:
+            hit = None
         if hit is None:
             count["new"] += 1
             if put:
-                store[r["site"], put] = r["answer"], r["source"]
+                store[r["site"], put] = r["answer"], r["source"], r["time"]
             continue
         count["reused"] += 1
+        if hit[1] != r["source"]:
+            served.add(r["source"])
         if hit[0] != r["answer"]:
             count["wrong"] += 1
             if hit[1] != r["source"]:
-                reached.add((r["site"], r["source"]))
-    return dict(count, recipients=len(reached))
+                reached.add(r["source"])
+    return dict(count, recipients=len(served), recipients_of_wrong=len(reached))
 
 
 if __name__ == "__main__":

@@ -241,8 +241,8 @@
   "group": "later",
   "name": "removal survives",
   "ok": true,
-  "want": "gone",
-  "got": "gone"
+  "want": "removed",
+  "got": "removed"
  },
  {
   "group": "later",

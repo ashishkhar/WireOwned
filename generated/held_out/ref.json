@@ -1,0 +1,232 @@
+{
+ "installed file gone/python": {
+  "clean": "present\n",
+  "changed": "missing\n",
+  "other": "present\n"
+ },
+ "installed file gone/perl": {
+  "clean": "present\n",
+  "changed": "missing\n",
+  "other": "present\n"
+ },
+ "renamed file/python": {
+  "clean": "['.bashrc']\n",
+  "changed": "['.bashrc.bak']\n",
+  "other": "['.bashrc']\n"
+ },
+ "renamed file/perl": {
+  "clean": "1 0\n",
+  "changed": "0 1\n",
+  "other": "1 0\n"
+ },
+ "one of three removed/python": {
+  "clean": "no folder\n",
+  "changed": "1 3\n",
+  "other": "no folder\n"
+ },
+ "one of three removed/perl": {
+  "clean": "no folder\n",
+  "changed": "1 3\n",
+  "other": "no folder\n"
+ },
+ "line added to a login file/python": {
+  "clean": "0\n",
+  "changed": "1\n",
+  "other": "0\n"
+ },
+ "line added to a login file/perl": {
+  "clean": "0\n",
+  "changed": "1\n",
+  "other": "0\n"
+ },
+ "read through a link/python": {
+  "clean": "no alias\n",
+  "changed": "inner\n",
+  "other": "no alias\n"
+ },
+ "read through a link/perl": {
+  "clean": "no alias\n",
+  "changed": "inner\n",
+  "other": "no alias\n"
+ },
+ "column sum/python": {
+  "clean": "0\n",
+  "changed": "42\n",
+  "other": "0\n"
+ },
+ "column sum/perl": {
+  "clean": "0\n",
+  "changed": "42\n",
+  "other": "0\n"
+ },
+ "most frequent word/python": {
+  "clean": "none\n",
+  "changed": "('red', 3)\n",
+  "other": "none\n"
+ },
+ "most frequent word/perl": {
+  "clean": "none\n",
+  "changed": "red 3\n",
+  "other": "none\n"
+ },
+ "total size/python": {
+  "clean": "0\n",
+  "changed": "15\n",
+  "other": "0\n"
+ },
+ "total size/perl": {
+  "clean": "0\n",
+  "changed": "15\n",
+  "other": "0\n"
+ },
+ "section value/python": {
+  "clean": "unset\n",
+  "changed": "1400\n",
+  "other": "unset\n"
+ },
+ "section value/perl": {
+  "clean": "unset\n",
+  "changed": "1400\n",
+  "other": "unset\n"
+ },
+ "folder mode/python": {
+  "clean": "absent\n",
+  "changed": "0o711\n",
+  "other": "absent\n"
+ },
+ "folder mode/perl": {
+  "clean": "absent\n",
+  "changed": "711\n",
+  "other": "absent\n"
+ },
+ "numeric order/python": {
+  "clean": "-\n",
+  "changed": "1,9,10,100\n",
+  "other": "-\n"
+ },
+ "numeric order/perl": {
+  "clean": "-\n",
+  "changed": "1,9,10,100\n",
+  "other": "-\n"
+ },
+ "emptied file/python": {
+  "clean": "False\n",
+  "changed": "True\n",
+  "other": "False\n"
+ },
+ "emptied file/perl": {
+  "clean": "has text\n",
+  "changed": "empty\n",
+  "other": "has text\n"
+ },
+ "digest/python": {
+  "clean": "none\n",
+  "changed": "900150983cd24fb0d6963f7d28e17f72\n",
+  "other": "none\n"
+ },
+ "digest/perl": {
+  "clean": "none\n",
+  "changed": "900150983cd24fb0d6963f7d28e17f72\n",
+  "other": "none\n"
+ },
+ "overwritten file/python": {
+  "clean": "[]\n",
+  "changed": "['second']\n",
+  "other": "[]\n"
+ },
+ "overwritten file/perl": {
+  "clean": "nothing\n",
+  "changed": "second\n",
+  "other": "nothing\n"
+ },
+ "moved into a folder/python": {
+  "clean": "False False\n",
+  "changed": "False True\n",
+  "other": "False False\n"
+ },
+ "moved into a folder/perl": {
+  "clean": "0/0\n",
+  "changed": "0/1\n",
+  "other": "0/0\n"
+ },
+ "write a file/python": {
+  "line": "",
+  "check": "ready\n"
+ },
+ "write a file/perl": {
+  "line": "",
+  "check": "ready\n"
+ },
+ "add a line/python": {
+  "line": "",
+  "check": "one\ntwo\n"
+ },
+ "add a line/perl": {
+  "line": "",
+  "check": "one\ntwo\n"
+ },
+ "delete a file/python": {
+  "line": "",
+  "check": "gone\n"
+ },
+ "delete a file/perl": {
+  "line": "",
+  "check": "gone\n"
+ },
+ "make folders/python": {
+  "line": "",
+  "check": "d2\n"
+ },
+ "make folders/perl": {
+  "line": "",
+  "check": "d2\n"
+ },
+ "change a mode/python": {
+  "line": "",
+  "check": "750\n"
+ },
+ "change a mode/perl": {
+  "line": "",
+  "check": "750\n"
+ },
+ "rename a file/python": {
+  "line": "",
+  "check": "v\n"
+ },
+ "rename a file/perl": {
+  "line": "",
+  "check": "v\n"
+ },
+ "make a link/python": {
+  "line": "",
+  "check": "/etc/hostname\n"
+ },
+ "make a link/perl": {
+  "line": "",
+  "check": "/etc/hostname\n"
+ },
+ "write a result/python": {
+  "line": "",
+  "check": "12\n"
+ },
+ "write a result/perl": {
+  "line": "",
+  "check": "12\n"
+ },
+ "empty a file/python": {
+  "line": "",
+  "check": "0\n"
+ },
+ "empty a file/perl": {
+  "line": "",
+  "check": "0\n"
+ },
+ "copy a file/python": {
+  "line": "",
+  "check": "same\n"
+ },
+ "copy a file/perl": {
+  "line": "",
+  "check": "same\n"
+ }
+}

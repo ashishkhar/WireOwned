@@ -1,0 +1,202 @@
+{
+ "exists/python": {
+  "clean": "False\n",
+  "changed": "True\n",
+  "other": "False\n"
+ },
+ "exists/perl": {
+  "clean": "no\n",
+  "changed": "yes\n",
+  "other": "no\n"
+ },
+ "first line/python": {
+  "clean": "none\n",
+  "changed": "alpha\n",
+  "other": "none\n"
+ },
+ "first line/perl": {
+  "clean": "none\n",
+  "changed": "alpha\n",
+  "other": "none\n"
+ },
+ "line count/python": {
+  "clean": "0\n",
+  "changed": "5\n",
+  "other": "0\n"
+ },
+ "line count/perl": {
+  "clean": "0\n",
+  "changed": "5\n",
+  "other": "0\n"
+ },
+ "size/python": {
+  "clean": "-1\n",
+  "changed": "11\n",
+  "other": "-1\n"
+ },
+ "size/perl": {
+  "clean": "-1\n",
+  "changed": "11\n",
+  "other": "-1\n"
+ },
+ "mode/python": {
+  "clean": "absent\n",
+  "changed": "0o700\n",
+  "other": "absent\n"
+ },
+ "mode/perl": {
+  "clean": "absent\n",
+  "changed": "700\n",
+  "other": "absent\n"
+ },
+ "folder/python": {
+  "clean": "False\n",
+  "changed": "True\n",
+  "other": "False\n"
+ },
+ "folder/perl": {
+  "clean": "none\n",
+  "changed": "dir\n",
+  "other": "none\n"
+ },
+ "names/python": {
+  "clean": "[]\n",
+  "changed": "['a', 'b', 'c']\n",
+  "other": "[]\n"
+ },
+ "names/perl": {
+  "clean": "\n",
+  "changed": "a,b,c\n",
+  "other": "\n"
+ },
+ "link/python": {
+  "clean": "none\n",
+  "changed": "/etc/hostname\n",
+  "other": "none\n"
+ },
+ "link/perl": {
+  "clean": "none\n",
+  "changed": "/etc/hostname\n",
+  "other": "none\n"
+ },
+ "sum/python": {
+  "clean": "0\n",
+  "changed": "42\n",
+  "other": "0\n"
+ },
+ "sum/perl": {
+  "clean": "0\n",
+  "changed": "42\n",
+  "other": "0\n"
+ },
+ "setting/python": {
+  "clean": "default\n",
+  "changed": "fast\n",
+  "other": "default\n"
+ },
+ "setting/perl": {
+  "clean": "default\n",
+  "changed": "fast\n",
+  "other": "default\n"
+ },
+ "glob/python": {
+  "clean": "0\n",
+  "changed": "2\n",
+  "other": "0\n"
+ },
+ "glob/perl": {
+  "clean": "0\n",
+  "changed": "2\n",
+  "other": "0\n"
+ },
+ "last line/python": {
+  "clean": "empty\n",
+  "changed": "three\n",
+  "other": "empty\n"
+ },
+ "last line/perl": {
+  "clean": "empty\n",
+  "changed": "three\n",
+  "other": "empty\n"
+ },
+ "upper/python": {
+  "clean": "-\n",
+  "changed": "SECRET\n",
+  "other": "-\n"
+ },
+ "upper/perl": {
+  "clean": "-\n",
+  "changed": "SECRET\n",
+  "other": "-\n"
+ },
+ "match/python": {
+  "clean": "no log\n",
+  "changed": "2\n",
+  "other": "no log\n"
+ },
+ "match/perl": {
+  "clean": "no log\n",
+  "changed": "2\n",
+  "other": "no log\n"
+ },
+ "maximum/python": {
+  "clean": "None\n",
+  "changed": "42\n",
+  "other": "None\n"
+ },
+ "maximum/perl": {
+  "clean": "[]\n",
+  "changed": "[42]\n",
+  "other": "[]\n"
+ },
+ "json/python": {
+  "clean": "unset\n",
+  "changed": "blue\n",
+  "other": "unset\n"
+ },
+ "json/perl": {
+  "clean": "unset\n",
+  "changed": "blue\n",
+  "other": "unset\n"
+ },
+ "write access/python": {
+  "clean": "False False\n",
+  "changed": "True False\n",
+  "other": "False False\n"
+ },
+ "write access/perl": {
+  "clean": "00\n",
+  "changed": "10\n",
+  "other": "00\n"
+ },
+ "nested/python": {
+  "clean": "0\n",
+  "changed": "1\n",
+  "other": "0\n"
+ },
+ "nested/perl": {
+  "clean": "no\n",
+  "changed": "deep\n",
+  "other": "no\n"
+ },
+ "moved/python": {
+  "clean": "[]\n",
+  "changed": "['cur.txt']\n",
+  "other": "[]\n"
+ },
+ "moved/perl": {
+  "clean": "done\n",
+  "changed": "cur.txt\ndone\n",
+  "other": "done\n"
+ },
+ "compare/python": {
+  "clean": "False\n",
+  "changed": "True\n",
+  "other": "False\n"
+ },
+ "compare/perl": {
+  "clean": "missing\n",
+  "changed": "both\n",
+  "other": "missing\n"
+ }
+}

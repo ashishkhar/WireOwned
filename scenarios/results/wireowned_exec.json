@@ -248,8 +248,8 @@
   "group": "later",
   "name": "removal survives",
   "ok": true,
-  "want": "gone",
-  "got": "gone\n"
+  "want": "removed",
+  "got": "removed\n"
  },
  {
   "group": "later",

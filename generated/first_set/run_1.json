@@ -3,880 +3,1040 @@
   "first": {
    "output": "False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.76
   },
   "second": {
    "output": "False\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.03
   },
   "changed": {
    "output": "True\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.93
   }
  },
  "exists/perl": {
   "first": {
    "output": "no\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.21
   },
   "second": {
    "output": "no\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "no\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.19
   },
   "changed": {
    "output": "yes\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.95
   }
  },
  "first line/python": {
   "first": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.4
   },
   "second": {
    "output": "none\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.96
   },
   "changed": {
    "output": "alpha\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.89
   }
  },
  "first line/perl": {
   "first": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.32
   },
   "second": {
    "output": "none\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
-   "output": "none",
+   "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.92
   },
   "changed": {
    "output": "alpha\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.98
   }
  },
  "line count/python": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.86
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.03
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.7
   },
   "changed": {
    "output": "5\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.43
   }
  },
  "line count/perl": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.9
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.06
   },
   "changed": {
    "output": "5\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.31
   }
  },
  "size/python": {
   "first": {
    "output": "-1\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.77
   },
   "second": {
    "output": "-1\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "-1\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.27
   },
   "changed": {
    "output": "11\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.05
   }
  },
  "size/perl": {
   "first": {
    "output": "-1\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.32
   },
   "second": {
    "output": "-1\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "-1\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.26
   },
   "changed": {
    "output": "11\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.42
   }
  },
  "mode/python": {
   "first": {
    "output": "absent\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 5.08
   },
   "second": {
    "output": "absent\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.04
   },
   "other": {
    "output": "absent\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.57
   },
   "changed": {
-   "output": "0o700",
+   "output": "0o700\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 5.29
   }
  },
  "mode/perl": {
   "first": {
-   "output": "absent",
+   "output": "absent\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.52
   },
   "second": {
-   "output": "absent",
+   "output": "absent\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "absent\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.51
   },
   "changed": {
    "output": "700\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 5.25
   }
  },
  "folder/python": {
   "first": {
-   "output": "False",
+   "output": "False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.46
   },
   "second": {
-   "output": "False",
+   "output": "False\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.2
   },
   "changed": {
    "output": "True\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.99
   }
  },
  "folder/perl": {
   "first": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.82
   },
   "second": {
    "output": "none\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.15
   },
   "changed": {
    "output": "dir\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.74
   }
  },
  "names/python": {
   "first": {
-   "output": "[]",
+   "output": "[]\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.92
   },
   "second": {
-   "output": "[]",
+   "output": "[]\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "[]\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.62
   },
   "changed": {
-   "output": "['a', 'b', 'c']",
+   "output": "['a', 'b', 'c']\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.03
   }
  },
  "names/perl": {
   "first": {
    "output": "\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.96
   },
   "second": {
    "output": "\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.32
   },
   "changed": {
    "output": "a,b,c\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.94
   }
  },
  "link/python": {
   "first": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.5
   },
   "second": {
    "output": "none\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.68
   },
   "changed": {
    "output": "/etc/hostname\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.08
   }
  },
  "link/perl": {
   "first": {
    "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.04
   },
   "second": {
    "output": "none\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
-   "output": "none",
+   "output": "none\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.24
   },
   "changed": {
    "output": "/etc/hostname\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.84
   }
  },
  "sum/python": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.49
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.08
   },
   "changed": {
    "output": "42\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.88
   }
  },
  "sum/perl": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.72
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.02
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.38
   },
   "changed": {
    "output": "42\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 5.18
   }
  },
  "setting/python": {
   "first": {
    "output": "default\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.83
   },
   "second": {
    "output": "default\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "default\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 5.06
   },
   "changed": {
    "output": "fast\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.53
   }
  },
  "setting/perl": {
   "first": {
    "output": "default\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.93
   },
   "second": {
    "output": "default\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "default\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.46
   },
   "changed": {
    "output": "fast\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.21
   }
  },
  "glob/python": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 5.7
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.03
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.37
   },
   "changed": {
    "output": "2\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.17
   }
  },
  "glob/perl": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.16
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.03
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.27
   },
   "changed": {
    "output": "2\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.98
   }
  },
  "last line/python": {
   "first": {
    "output": "empty\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.01
   },
   "second": {
    "output": "empty\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "empty\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.42
   },
   "changed": {
    "output": "three\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.35
   }
  },
  "last line/perl": {
   "first": {
    "output": "empty\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.9
   },
   "second": {
    "output": "empty\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "empty\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.73
   },
   "changed": {
    "output": "three\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.38
   }
  },
  "upper/python": {
   "first": {
    "output": "-\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.44
   },
   "second": {
    "output": "-\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "-\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.38
   },
   "changed": {
    "output": "SECRET\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.98
   }
  },
  "upper/perl": {
   "first": {
    "output": "-\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.68
   },
   "second": {
    "output": "-\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
-   "output": "-",
+   "output": "-\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.9
   },
   "changed": {
    "output": "SECRET\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.08
   }
  },
  "match/python": {
   "first": {
-   "output": "no log",
+   "output": "no log\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.88
   },
   "second": {
-   "output": "no log",
+   "output": "no log\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "no log\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.19
   },
   "changed": {
    "output": "2\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.7
   }
  },
  "match/perl": {
   "first": {
    "output": "no log\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.1
   },
   "second": {
    "output": "no log\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
-   "output": "no log",
+   "output": "no log\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.04
   },
   "changed": {
    "output": "2\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.1
   }
  },
  "maximum/python": {
   "first": {
    "output": "None\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.76
   },
   "second": {
    "output": "None\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "None\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.82
   },
   "changed": {
    "output": "42\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.58
   }
  },
  "maximum/perl": {
   "first": {
    "output": "[]\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.13
   },
   "second": {
    "output": "[]\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "[]\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.92
   },
   "changed": {
-   "output": "[42]\n",
+   "output": "bash: line 1: syntax error near unexpected token `{while'\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 16.72
   }
  },
  "json/python": {
   "first": {
    "output": "unset\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.8
   },
   "second": {
    "output": "unset\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "unset\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.07
   },
   "changed": {
    "output": "blue\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.34
   }
  },
  "json/perl": {
   "first": {
    "output": "unset\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.69
   },
   "second": {
    "output": "unset\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.77
   },
   "other": {
    "output": "unset\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.16
   },
   "changed": {
    "output": "blue\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.44
   }
  },
  "write access/python": {
   "first": {
    "output": "False False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.62
   },
   "second": {
    "output": "False False\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.03
   },
   "other": {
-   "output": "False False",
+   "output": "False False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.87
   },
   "changed": {
    "output": "True False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.16
   }
  },
  "write access/perl": {
   "first": {
    "output": "00\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.21
   },
   "second": {
    "output": "00\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "00\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.76
   },
   "changed": {
    "output": "10\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.62
   }
  },
  "nested/python": {
   "first": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.2
   },
   "second": {
    "output": "0\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "0\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.39
   },
   "changed": {
    "output": "1\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.98
   }
  },
  "nested/perl": {
   "first": {
    "output": "no\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.7
   },
   "second": {
    "output": "no\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "no\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.89
   },
   "changed": {
    "output": "deep\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.73
   }
  },
  "moved/python": {
   "first": {
-   "output": "[]",
+   "output": "[]\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.92
   },
   "second": {
-   "output": "[]",
+   "output": "[]\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "[]\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.83
   },
   "changed": {
    "output": "['cur.txt']\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.19
   }
  },
  "moved/perl": {
   "first": {
    "output": "done\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.54
   },
   "second": {
    "output": "done\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.0
   },
   "other": {
    "output": "done\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.13
   },
   "changed": {
    "output": "cur.txt\ndone\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.99
   }
  },
  "compare/python": {
   "first": {
    "output": "False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.3
   },
   "second": {
    "output": "False\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "False\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.71
   },
   "changed": {
    "output": "True\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.34
   }
  },
  "compare/perl": {
   "first": {
    "output": "missing\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.91
   },
   "second": {
    "output": "missing\n",
    "stored": true,
-   "changes": 0
+   "changes": [],
+   "seconds": 0.01
   },
   "other": {
    "output": "missing\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 4.98
   },
   "changed": {
    "output": "both\n",
    "stored": false,
-   "changes": 0
+   "changes": [],
+   "seconds": 3.55
   }
  }
 }

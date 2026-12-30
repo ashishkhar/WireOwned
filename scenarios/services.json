@@ -1,0 +1,62 @@
+[
+ {
+  "check": "host name, shell and database",
+  "agree": true
+ },
+ {
+  "check": "full name, shell and mail banner",
+  "agree": true
+ },
+ {
+  "check": "full name, shell and mail greeting",
+  "agree": true
+ },
+ {
+  "check": "database version",
+  "agree": false
+ },
+ {
+  "check": "web server version",
+  "agree": false
+ },
+ {
+  "check": "SSH version, client package and banner",
+  "agree": true
+ },
+ {
+  "check": "listening ports, shell and network",
+  "agree": true
+ },
+ {
+  "check": "clock, shell and database",
+  "agree": true
+ },
+ {
+  "check": "clock, shell and web",
+  "agree": true
+ },
+ {
+  "check": "database folder exists in the shell",
+  "agree": true
+ },
+ {
+  "check": "broker version",
+  "agree": false
+ },
+ {
+  "check": "server programs in the process table",
+  "agree": true
+ },
+ {
+  "check": "file transfer, then shell",
+  "agree": true
+ },
+ {
+  "check": "shell, then file transfer",
+  "agree": true
+ },
+ {
+  "check": "processor, shell and database",
+  "agree": true
+ }
+]

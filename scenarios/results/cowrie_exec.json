@@ -247,9 +247,9 @@
  {
   "group": "later",
   "name": "removal survives",
-  "ok": true,
-  "want": "gone",
-  "got": "gone\n"
+  "ok": false,
+  "want": "removed",
+  "got": "cat: /tmp/v3.log: No such file or directory\n"
  },
  {
   "group": "later",
@@ -289,9 +289,9 @@
  {
   "group": "views",
   "name": "account in passwd",
-  "ok": false,
+  "ok": true,
   "want": "1",
-  "got": "0\n"
+  "got": "1\n"
  },
  {
   "group": "views",

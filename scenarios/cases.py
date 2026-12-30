@@ -43,7 +43,7 @@ c('context','failing name',"nosuchprog_x; echo $?",want=r'.*nosuchprog_x: (comma
 c('later','key file survives a new connection',"mkdir -p ~/.ssh; echo 'ssh-rsa AAAAB3 k1' >> ~/.ssh/authorized_keys","RECONNECT","grep -c k1 ~/.ssh/authorized_keys",want=r'1')
 c('later','dropped file survives',"echo payload > /tmp/v1","RECONNECT","cat /tmp/v1",want=r'payload')
 c('later','mode survives',"echo x > /tmp/v2; chmod 711 /tmp/v2","RECONNECT","stat -c %a /tmp/v2",want=r'711')
-c('later','removal survives',"echo x > /tmp/v3","RECONNECT","rm /tmp/v3","RECONNECT","[ -e /tmp/v3 ] && echo there || echo gone",want=r'gone')
+c('later','removal survives',"echo x > /tmp/v3","RECONNECT","rm /tmp/v3 && echo removed > /tmp/v3.log","RECONNECT","[ -e /tmp/v3 ] && echo there || cat /tmp/v3.log",want=r'removed')
 c('later','schedule survives',"echo '*/5 * * * * /tmp/v1' | crontab -","RECONNECT","crontab -l",want=r'\*/5 \* \* \* \* /tmp/v1')
 # processes and views
 c('views','background job in table',"nohup sleep 600 >/dev/null 2>&1 &","ps aux | grep -c '[s]leep 600'",want=r'1')

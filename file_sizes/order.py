@@ -31,7 +31,7 @@ def tables(name):
 def main():
     old, new = tables("2020.1.tab"), tables("2025.2.tab")
     seen = {p: {(r["dir"], r["code"]): r for r in json.loads((HERE / f"{p}.json").read_text())["rows"]} for p in ("size_first", "text_first")}
-    total = altered = 0
+    total = altered = valid = cut_zone = lost_rows = 0
     for direction, sizes, texts in (("update", old, new), ("rollback", new, old)):
         for code in sorted(set(old) & set(new)):
             total += 1
@@ -39,8 +39,17 @@ def main():
             altered += differs
             first, last = seen["size_first"][direction, code], seen["text_first"][direction, code]
             assert first["got"] == first["listed"] == len(sizes[code]) and first["intact"] == (not differs)
+            assert first["end"] == last["end"] == "empty reply"  # the client saw a normal end of file
+            if len(sizes[code]) < len(texts[code]):
+                rows = list(csv.reader(io.StringIO(texts[code][:len(sizes[code])].decode()), strict=False))
+                full = list(csv.reader(io.StringIO(texts[code].decode())))
+                if first["parses"]:
+                    valid += 1
+                    cut_zone += any(len(r) > 2 and r[2] not in {x[2] for x in full} for r in rows)
+                    lost_rows += len(rows) < len(full)
             assert last["got"] == last["listed"] == len(texts[code]) and last["intact"]
-    print({"files": total, "altered with the size first": altered, "altered with the text first": 0})
+    print({"files": total, "altered with the size first": altered, "altered with the text first": 0,
+           "shortened and still a table": valid, "with a cut zone": cut_zone, "with missing rows": lost_rows})
 
 
 if __name__ == "__main__":

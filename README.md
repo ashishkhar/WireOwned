@@ -9,10 +9,10 @@ WireOwned is a honeypot that answers from the state of one simulated host. A lan
 | Folder | Content | Section |
 |---|---|---|
 | [`reuse/`](reuse/) | Scorer for seven reuse rules, a recorder for facts, a small constructed trace, and the totals for 1,626,225 recorded lines | V-C |
-| [`generated/`](generated/) | 40 scripts, answers of the service with a language model for four kinds of visitor, and the output of Ubuntu 22.04 | V-C |
-| [`coverage/`](coverage/) | Kind of reply that WireOwned and Cowrie 3.1.14 gave to each of the 456 public commands of ReconPotBench | V-B |
-| [`file_sizes/`](file_sizes/) | Two releases of the time zone table and what an SMB client received for 494 files | V-D |
-| [`scenarios/`](scenarios/) | 44 state scenarios with a runner, and the results for WireOwned, Cowrie and Ubuntu 22.04 | V-E |
+| [`generated/`](generated/) | A first set of 40 scripts and a held-out set of 50, the answers of the service with a language model for four kinds of visitor, and the output of Ubuntu 22.04 | V-C |
+| [`coverage/`](coverage/) | Kind of reply that WireOwned and Cowrie 3.1.14 gave to each of the 456 public commands of ReconPotBench, without and with a language model | V-B |
+| [`file_sizes/`](file_sizes/) | Two releases of the time zone table and what an SMB client received for 494 files, totals for 63 live documents, and a listing test with a language model | V-D |
+| [`scenarios/`](scenarios/) | 44 state scenarios with a runner, the results for WireOwned, Cowrie and Ubuntu 22.04, and 15 facts compared across services | V-E |
 | [`live/`](live/) | Requests per service and source of the reply in 45 hours of live operation | V-F |
 | [`latency/`](latency/) | Reply times over loopback in milliseconds | V-F |
 
@@ -28,7 +28,7 @@ python -m pytest reuse
 python scenarios/run.py PORT admin PASSWORD my_host exec
 ```
 
-The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, together with `ssh` and `sshpass`. The mode `shell` also needs `asyncssh`. The scenarios leave files behind, so the host must be reset before each run.
+The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, together with `ssh` and `sshpass`. The mode `shell` also needs `asyncssh`. For Cowrie 3.1.14 we added the account and its home folder to the default configuration. The scenarios leave files behind, so the host must be reset before each run.
 
 ## Reuse rules
 
@@ -44,7 +44,22 @@ The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, toge
 
 Two commands of automated campaigns cause nearly all wrong answers. Without them, 62 remain under the rule on account and folder. The clock of the replay stands still, so an answer differs only if the state differs.
 
+A key of command, account and folder with an age limit gives 0.57% wrong answers after one day and 0.77% after seven days, against 1.05% without a limit.
+
 To score your own service, write one JSON object per command as described at the head of [`reuse/score.py`](reuse/score.py). The field `facts` is a digest of each entry that the command read from the visitor's machine, with the value it had before the command. A missing entry is a fact too. [`reuse/recorder.py`](reuse/recorder.py) shows a table that records these facts.
+
+## Generated answers
+
+Every answer is compared byte for byte with Ubuntu 22.04. Each set ran three times.
+
+| Visitor | Held-out, of 90 | First set, of 120 |
+|---|---:|---:|
+| first, nothing changed | 90 | 120 |
+| second, nothing changed | 90 | 120 |
+| third, unrelated change | 90 | 119 |
+| fourth, relevant change | 73 | 119 |
+
+All 207 answers from the store were correct. The first answer would have been wrong for the fourth visitor in every case. Of 120 held-out requests that change the machine, 118 had the correct effect.
 
 ## What is left out
 

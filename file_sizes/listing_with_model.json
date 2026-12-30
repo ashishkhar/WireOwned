@@ -1,0 +1,15 @@
+{
+ "folders": 12,
+ "requests": 24,
+ "failed": 3,
+ "files": 123,
+ "listed_equals_read": 123,
+ "texts": 29,
+ "proposed_equals_text": 0,
+ "median_relative_error": 5.12,
+ "texts_left_out": 37,
+ "seconds_median": 41.07,
+ "seconds_min": 38.06,
+ "seconds_max": 43.59,
+ "names_median": 21.06
+}
