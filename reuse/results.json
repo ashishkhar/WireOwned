@@ -4,50 +4,145 @@
  "distinct_texts": 8845,
  "distinct_texts_answered": 8736,
  "site_address_pairs": 8874,
- "lines_after_a_change": 1581044,
- "texts_with_changing_output": 5,
+ "lines_after_a_change": 1580693,
+ "lines_of_ten_most_frequent_texts": 1611329,
+ "varying_texts": 6,
+ "facts_per_line_median": 82,
+ "account_and_folder_wrong_percent": {
+  "rate": 1.0503996652410892,
+  "low": 0.9157727305437067,
+  "high": 1.2023924436158162,
+  "addresses": 8230,
+  "resamples": 2000
+ },
  "rules": {
   "command": {
    "reused": 1617056,
    "new": 8792,
-   "wrong": 19130,
-   "wrong_for_another_source": 19058,
-   "changing": 9475,
-   "recipients_of_wrong_answers": 2449
+   "wrong": 18668,
+   "wrong_for_another_source": 18596,
+   "varying": 11453,
+   "sources_served_by_another": 6406,
+   "recipients_of_wrong_answers": 2436
   },
   "output check": {
    "reused": 1616965,
    "new": 8883,
-   "wrong": 18951,
-   "wrong_for_another_source": 18932,
-   "changing": 9475,
-   "recipients_of_wrong_answers": 2403
+   "wrong": 18505,
+   "wrong_for_another_source": 18486,
+   "varying": 11437,
+   "sources_served_by_another": 6398,
+   "recipients_of_wrong_answers": 2401
   },
   "account and folder": {
    "reused": 1496002,
    "new": 129846,
-   "wrong": 15884,
-   "wrong_for_another_source": 15759,
-   "changing": 10562,
-   "recipients_of_wrong_answers": 2509
+   "wrong": 15714,
+   "wrong_for_another_source": 15593,
+   "varying": 9830,
+   "sources_served_by_another": 6018,
+   "recipients_of_wrong_answers": 2511
   },
   "unchanged machine": {
-   "reused": 31845,
-   "new": 1594003,
+   "reused": 32166,
+   "new": 1593682,
    "wrong": 0,
    "wrong_for_another_source": 0,
-   "changing": 5155,
+   "varying": 5506,
+   "sources_served_by_another": 4636,
+   "recipients_of_wrong_answers": 0
+  },
+  "deployed rule": {
+   "reused": 25246,
+   "new": 1600602,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "varying": 0,
+   "sources_served_by_another": 4541,
+   "recipients_of_wrong_answers": 0
+  },
+  "equal history": {
+   "reused": 41944,
+   "new": 1583904,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "varying": 5157,
+   "sources_served_by_another": 4393,
    "recipients_of_wrong_answers": 0
   },
   "recorded facts": {
-   "reused": 1454425,
-   "new": 171423,
+   "reused": 1454569,
+   "new": 171279,
    "wrong": 0,
    "wrong_for_another_source": 0,
-   "changing": 9105,
-   "recipients_of_wrong_answers": 0,
-   "reused_after_a_change": 1419925,
-   "facts_read_median": 82
+   "varying": 9267,
+   "sources_served_by_another": 5941,
+   "recipients_of_wrong_answers": 0
+  }
+ },
+ "rules_without_two_campaign_commands": {
+  "command": {
+   "reused": 1555297,
+   "new": 8788,
+   "wrong": 373,
+   "wrong_for_another_source": 301,
+   "varying": 11453,
+   "sources_served_by_another": 6361,
+   "recipients_of_wrong_answers": 181
+  },
+  "output check": {
+   "reused": 1555206,
+   "new": 8879,
+   "wrong": 210,
+   "wrong_for_another_source": 191,
+   "varying": 11437,
+   "sources_served_by_another": 6353,
+   "recipients_of_wrong_answers": 146
+  },
+  "account and folder": {
+   "reused": 1453043,
+   "new": 111042,
+   "wrong": 62,
+   "wrong_for_another_source": 56,
+   "varying": 9830,
+   "sources_served_by_another": 5982,
+   "recipients_of_wrong_answers": 39
+  },
+  "unchanged machine": {
+   "reused": 29192,
+   "new": 1534893,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "varying": 5506,
+   "sources_served_by_another": 4607,
+   "recipients_of_wrong_answers": 0
+  },
+  "deployed rule": {
+   "reused": 22283,
+   "new": 1541802,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "varying": 0,
+   "sources_served_by_another": 4514,
+   "recipients_of_wrong_answers": 0
+  },
+  "equal history": {
+   "reused": 37899,
+   "new": 1526186,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "varying": 5157,
+   "sources_served_by_another": 4357,
+   "recipients_of_wrong_answers": 0
+  },
+  "recorded facts": {
+   "reused": 1423682,
+   "new": 140403,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "varying": 9267,
+   "sources_served_by_another": 5248,
+   "recipients_of_wrong_answers": 0
   }
  }
 }

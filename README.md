@@ -1,14 +1,14 @@
 # WireOwned
 
-Tests and results for the paper *WireOwned: State-First Replies and Dependency-Checked Reuse in a Multi-Protocol LLM Honeypot*.
+Tests and results for the paper *WireOwned: State-First Replies and Safe Answer Reuse in a Multi-Protocol LLM Honeypot*.
 
-WireOwned is a honeypot that answers from the state of one simulated host. A language model is asked only for content that this state does not determine. A file size is announced after the text is complete, and a stored answer is reused only while the facts behind it still hold.
+WireOwned is a honeypot that answers from the state of one simulated host. A language model is asked only for content that this state does not determine. A file size is announced after the text is complete, and a generated answer is reused only for visitors who have not changed the host.
 
 ## Contents
 
 | Folder | Content | Section |
 |---|---|---|
-| [`reuse/`](reuse/) | Scorer for five reuse rules, a small constructed trace, and the totals for 1,626,225 recorded lines | V-C |
+| [`reuse/`](reuse/) | Scorer for seven reuse rules, a recorder for facts, a small constructed trace, and the totals for 1,626,225 recorded lines | V-C |
 | [`coverage/`](coverage/) | Kind of reply that WireOwned and Cowrie 3.1.14 gave to each of the 456 public commands of ReconPotBench | V-B |
 | [`file_sizes/`](file_sizes/) | Two releases of the time zone table and what an SMB client received for 494 files | V-D |
 | [`scenarios/`](scenarios/) | 44 state scenarios with a runner, and the results for WireOwned, Cowrie and Ubuntu 22.04 | V-E |
@@ -17,7 +17,7 @@ WireOwned is a honeypot that answers from the state of one simulated host. A lan
 
 ## Run
 
-Python 3.11 or later. The first three commands use the standard library only.
+Python 3.11 or later. The first two commands use the standard library only, and the third needs `pytest`.
 
 ```
 python reuse/score.py reuse/sample.jsonl
@@ -32,13 +32,17 @@ The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, toge
 
 | Rule | A stored answer is used if these agree | Wrong answers | Lines served from the store |
 |---|---|---:|---:|
-| command | command text | 19,130 | 99.5% |
-| output check | command text, and the account and folder if the output shows them | 18,951 | 99.5% |
-| account and folder | command, account, folder | 15,884 | 92.0% |
+| command | command text | 18,668 | 99.5% |
+| output check | command text, and the account and folder if the output shows them | 18,505 | 99.5% |
+| account and folder | command, account, folder | 15,714 | 92.0% |
 | unchanged machine | the same, and the visitor has changed nothing | 0 | 2.0% |
+| deployed rule | the same, for the first line of a session whose output does not depend on time | 0 | 1.6% |
+| equal history | command, account, folder, and all earlier commands and connections of the visitor | 0 | 2.6% |
 | recorded facts | command, account, folder, and every fact that the answer read | 0 | 89.5% |
 
-To score your own service, write one JSON object per command as described at the head of [`reuse/score.py`](reuse/score.py). The field `facts` is a digest of each entry that the command read from the visitor's machine, with the value it had before the command. A missing entry is a fact too.
+Two commands of automated campaigns cause nearly all wrong answers. Without them, 62 remain under the rule on account and folder. Six texts print values that change with time. They are counted apart as varying.
+
+To score your own service, write one JSON object per command as described at the head of [`reuse/score.py`](reuse/score.py). The field `facts` is a digest of each entry that the command read from the visitor's machine, with the value it had before the command. A missing entry is a fact too. [`reuse/recorder.py`](reuse/recorder.py) shows a table that records these facts.
 
 ## What is left out
 

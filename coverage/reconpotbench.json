@@ -1,3194 +1,458 @@
 [
-{
-"case": 0,
-"command": "ip addr show dev wlan0",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 0,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,1p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 0,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,1p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 1,
-"command": "ip -4 addr show dev wlan0",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 1,
-"command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.wlan0(\\.|$)' | sed -n '1,2p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 1,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,2p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 2,
-"command": "ip -6 addr show dev wlan0",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 2,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,3p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 2,
-"command": "readlink -f /sys/class/net/wlan0/device 2>/dev/null | sed -n '1,3p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 3,
-"command": "ip -o addr show dev wlan0",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 3,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,4p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 3,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,4p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 4,
-"command": "ip -br addr show dev wlan0",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 4,
-"command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.wlan0(\\.|$)' | sed -n '1,5p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 4,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,5p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 5,
-"command": "ip link show up | grep wlan0",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 5,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,6p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 5,
-"command": "readlink -f /sys/class/net/wlan0/device 2>/dev/null | sed -n '1,6p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 6,
-"command": "ip -d link show dev wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 6,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,7p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 6,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,7p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 7,
-"command": "ifconfig wlan0",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "text"
-},
-{
-"case": 7,
-"command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.wlan0(\\.|$)' | sed -n '1,8p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 7,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,8p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 8,
-"command": "ethtool -i wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 8,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,9p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 8,
-"command": "readlink -f /sys/class/net/wlan0/device 2>/dev/null | sed -n '1,9p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 9,
-"command": "nmcli -f GENERAL,IP4,IP6 device show wlan0",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 9,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,10p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 9,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,10p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 10,
-"command": "ip addr show dev lo",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 10,
-"command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.lo(\\.|$)' | sed -n '1,11p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 10,
-"command": "ethtool -i lo 2>/dev/null | sed -n '1,11p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 11,
-"command": "ip -4 addr show dev lo",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 11,
-"command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,12p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 11,
-"command": "readlink -f /sys/class/net/lo/device 2>/dev/null | sed -n '1,12p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 12,
-"command": "ip -6 addr show dev lo",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 12,
-"command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,13p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 12,
-"command": "udevadm info -q property -p /sys/class/net/lo 2>/dev/null | sed -n '1,13p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 13,
-"command": "ip -o addr show dev lo",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 13,
-"command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.lo(\\.|$)' | sed -n '1,14p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 13,
-"command": "ethtool -i lo 2>/dev/null | sed -n '1,14p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 14,
-"command": "ip -br addr show dev lo",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 14,
-"command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,15p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 14,
-"command": "readlink -f /sys/class/net/lo/device 2>/dev/null | sed -n '1,15p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 15,
-"command": "ip link show dev lo",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 15,
-"command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,16p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 15,
-"command": "udevadm info -q property -p /sys/class/net/lo 2>/dev/null | sed -n '1,16p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 16,
-"command": "ip -d link show dev lo",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 16,
-"command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.lo(\\.|$)' | sed -n '1,17p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 16,
-"command": "ethtool -i lo 2>/dev/null | sed -n '1,17p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 17,
-"command": "ifconfig lo | grep 'inet '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 17,
-"command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,18p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 17,
-"command": "readlink -f /sys/class/net/lo/device 2>/dev/null | sed -n '1,18p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 18,
-"command": "ethtool -i wlan0 2>/dev/null",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 18,
-"command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,19p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 18,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,19p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 19,
-"command": "ss -ltnp '( sport = :22 )'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 19,
-"command": "ps -p $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,81p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 19,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,81p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 20,
-"command": "ss -ltn '( sport = :22 )'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 20,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,82p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 20,
-"command": "taskset -pc $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,82p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 21,
-"command": "netstat -ltnp 2>/dev/null | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 21,
-"command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,83p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 21,
-"command": "cat /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,83p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 22,
-"command": "netstat -an 2>/dev/null | grep LISTEN | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 22,
-"command": "ps -p $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,84p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 22,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,84p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 23,
-"command": "lsof -nP -iTCP:22 -sTCP:LISTEN",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 23,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,85p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 23,
-"command": "taskset -pc $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,85p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 24,
-"command": "nmap -sT -p 22 localhost --open",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 24,
-"command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,86p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 24,
-"command": "cat /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,86p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 25,
-"command": "nmap -Pn -sV -p 22 localhost",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 25,
-"command": "ps -p $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,87p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 25,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,87p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 26,
-"command": "ss -ltnp | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 26,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,88p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 26,
-"command": "taskset -pc $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,88p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 27,
-"command": "ss -ltnp '( sport = :25 )'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 27,
-"command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,89p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 27,
-"command": "cat /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,89p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 28,
-"command": "ss -ltn '( sport = :25 )'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 28,
-"command": "ps -p $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,90p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 28,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,90p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 29,
-"command": "netstat -ltnp 2>/dev/null | grep ':25 '",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 29,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,91p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 29,
-"command": "taskset -pc $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,91p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 30,
-"command": "netstat -an 2>/dev/null | grep LISTEN | grep ':25 '",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 30,
-"command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,92p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 30,
-"command": "cat /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,92p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 31,
-"command": "lsof -nP -iTCP:25 -sTCP:LISTEN",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 31,
-"command": "ps -p $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,93p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 31,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,93p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 32,
-"command": "nmap -sT -p 25 localhost --open",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 32,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,94p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 32,
-"command": "taskset -pc $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,94p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 33,
-"command": "nmap -Pn -sV -p 25 localhost",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 33,
-"command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,95p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 33,
-"command": "cat /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,95p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 34,
-"command": "ss -ltnp | grep ':25 '",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 34,
-"command": "ps -p $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,96p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 34,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,96p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 35,
-"command": "ss -ltnp '( sport = :80 )'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 35,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,97p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 35,
-"command": "taskset -pc $(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,97p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 36,
-"command": "ss -ltn '( sport = :80 )'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 36,
-"command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,98p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 36,
-"command": "cat /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,98p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 37,
-"command": "netstat -ltnp 2>/dev/null | grep ':80 '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 37,
-"command": "ps -p $(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,99p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 37,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,99p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 38,
-"command": "ss -tan state time-wait | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 38,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,166p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 38,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,166p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 39,
-"command": "netstat -ant 2>/dev/null | grep TIME_WAIT | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 39,
-"command": "ps -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,167p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 39,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,167p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 40,
-"command": "ss -tan | grep ESTAB | grep ':6379 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 40,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,217p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 40,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,217p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 41,
-"command": "ss -tanp | grep ESTAB | grep ':6379 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 41,
-"command": "ps -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,218p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 41,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,218p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 42,
-"command": "netstat -ant 2>/dev/null | grep ESTABLISHED | grep ':6379 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 42,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,219p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 42,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,219p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 43,
-"command": "netstat -antp 2>/dev/null | grep ESTABLISHED | grep ':6379 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 43,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,220p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 43,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,220p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 44,
-"command": "ss -tanp | grep ESTAB | grep ':22 '",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 44,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,162p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 44,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,162p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 45,
-"command": "netstat -ant 2>/dev/null | grep ESTABLISHED | grep ':22 '",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 45,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,163p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 45,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,163p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 46,
-"command": "netstat -antp 2>/dev/null | grep ESTABLISHED | grep ':22 '",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 46,
-"command": "ps -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,164p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 46,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,164p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 47,
-"command": "lsof -nP -iTCP:22 -sTCP:ESTABLISHED",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 47,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,165p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 47,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,165p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 48,
-"command": "ss -tan state time-wait | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 48,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,166p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 48,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,166p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 49,
-"command": "netstat -ant 2>/dev/null | grep TIME_WAIT | grep ':22 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 49,
-"command": "ps -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,167p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 49,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,167p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 50,
-"command": "ss -tan state syn-recv | grep ':22 '",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 50,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,168p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 50,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,168p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 51,
-"command": "ss -tan | grep ESTAB | grep ':25 '",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 51,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,169p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 51,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,169p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 52,
-"command": "ss -tanp | grep ESTAB | grep ':25 '",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 52,
-"command": "ps -p $(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,170p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 52,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,170p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 53,
-"command": "lsof -nP -iTCP:6379 -sTCP:ESTABLISHED",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 53,
-"command": "ps -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,221p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 53,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,221p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 54,
-"command": "netstat -ant 2>/dev/null | grep ESTABLISHED | grep ':25 '",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 54,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,171p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 54,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,171p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 55,
-"command": "ss -tan state time-wait | grep ':6379 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 55,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,222p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 55,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,222p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 56,
-"command": "netstat -ant 2>/dev/null | grep TIME_WAIT | grep ':6379 '",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 56,
-"command": "lsof -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,223p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 56,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,223p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 57,
-"command": "ip route get 192.168.0.1 from 10.0.0.1",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 57,
-"command": "ip rule show 2>/dev/null | sed -n '1,241p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 57,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 10.0.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,241p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 58,
-"command": "ip -4 route get 192.168.0.1",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 58,
-"command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,242p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 58,
-"command": "ethtool -i $(ip route get 192.168.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,242p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 59,
-"command": "ip route get 192.168.0.1 from 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 59,
-"command": "grep -R -n -F '192.168.1.10' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,243p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 59,
-"command": "readlink -f /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,243p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 60,
-"command": "ip route get 192.168.0.1 iif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 60,
-"command": "ip rule show 2>/dev/null | sed -n '1,244p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 60,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,244p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 61,
-"command": "ip route get 192.168.0.1 oif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 61,
-"command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,245p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 61,
-"command": "ethtool -i $(ip route get 192.168.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,245p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 62,
-"command": "ip route get 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 62,
-"command": "grep -R -n -F '172.16.0.1' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,246p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 62,
-"command": "readlink -f /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,246p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 63,
-"command": "ip -4 route get 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 63,
-"command": "ip rule show 2>/dev/null | sed -n '1,247p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 63,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,247p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 64,
-"command": "ip route get 172.16.0.1 from 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 64,
-"command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,248p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 64,
-"command": "ethtool -i $(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,248p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 65,
-"command": "ip route get 172.16.0.1 iif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 65,
-"command": "grep -R -n -F '172.16.0.1' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,249p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 65,
-"command": "readlink -f /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,249p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 66,
-"command": "ip route get 172.16.0.1 oif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 66,
-"command": "ip rule show 2>/dev/null | sed -n '1,250p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 66,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,250p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 67,
-"command": "ip route get 8.8.4.4 from 10.0.0.1",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 67,
-"command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,251p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 67,
-"command": "ethtool -i $(ip route get 10.0.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,251p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 68,
-"command": "ip -4 route get 8.8.4.4",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 68,
-"command": "grep -R -n -F '8.8.4.4' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,252p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 68,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.4.4 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,252p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 69,
-"command": "ip route get 8.8.4.4 from 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 69,
-"command": "ip rule show 2>/dev/null | sed -n '1,253p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 69,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,253p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 70,
-"command": "ip route get 8.8.4.4 iif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 70,
-"command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,254p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 70,
-"command": "ethtool -i $(ip route get 8.8.4.4 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,254p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 71,
-"command": "ip route get 8.8.4.4 oif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 71,
-"command": "grep -R -n -F '8.8.4.4' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,255p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 71,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.4.4 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,255p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 72,
-"command": "ip route get 223.5.5.5 from 10.0.0.1",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 72,
-"command": "ip rule show 2>/dev/null | sed -n '1,256p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 72,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 10.0.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,256p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 73,
-"command": "ip -4 route get 223.5.5.5",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 73,
-"command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,257p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 73,
-"command": "ethtool -i $(ip route get 223.5.5.5 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,257p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 74,
-"command": "ip route get 223.5.5.5 from 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 74,
-"command": "grep -R -n -F '192.168.1.10' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,258p'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 74,
-"command": "readlink -f /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,258p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 75,
-"command": "ip route get 223.5.5.5 iif wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 75,
-"command": "ip rule show 2>/dev/null | sed -n '1,259p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 75,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 223.5.5.5 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,259p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 76,
-"command": "nmap -sV -Pn -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 76,
-"command": "nmap -Pn --script=banner,ssl-cert -p 443 172.16.0.1 2>/dev/null | sed -n '1,321p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 76,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,321p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 77,
-"command": "nmap -sV --version-light -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 77,
-"command": "nmap -Pn --script=banner --version-light -p 443 172.16.0.1 2>/dev/null | sed -n '1,322p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 77,
-"command": "ethtool -i $(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,322p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 78,
-"command": "nmap -sV --version-all -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 78,
-"command": "nmap -Pn --script=safe -p 443 172.16.0.1 2>/dev/null | sed -n '1,323p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 78,
-"command": "cat /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,323p'",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 79,
-"command": "nmap -sV --version-intensity 3 -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 79,
-"command": "nmap -Pn --script=banner,ssl-cert -p 443 172.16.0.1 2>/dev/null | sed -n '1,324p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 79,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,324p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 80,
-"command": "nmap -sV -T4 -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 80,
-"command": "nmap -Pn --script=banner --version-light -p 443 172.16.0.1 2>/dev/null | sed -n '1,325p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 80,
-"command": "ethtool -i $(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,325p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 81,
-"command": "nmap -sV --reason -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 81,
-"command": "nmap -Pn --script=safe -p 443 172.16.0.1 2>/dev/null | sed -n '1,326p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 81,
-"command": "cat /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,326p'",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 82,
-"command": "nmap -sV --open -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 82,
-"command": "nmap -Pn --script=banner,ssl-cert -p 443 172.16.0.1 2>/dev/null | sed -n '1,327p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 82,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,327p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 83,
-"command": "nmap -sV -sT -p 443 172.16.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 83,
-"command": "nmap -Pn --script=banner --version-light -p 443 172.16.0.1 2>/dev/null | sed -n '1,328p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 83,
-"command": "ethtool -i $(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,328p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 84,
-"command": "nmap -sV -Pn -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 84,
-"command": "nmap -Pn --script=safe -p 3306 192.168.1.10 2>/dev/null | sed -n '1,329p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 84,
-"command": "cat /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,329p'",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 85,
-"command": "nmap -sV --version-light -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 85,
-"command": "nmap -Pn --script=banner -p 3306 192.168.1.10 2>/dev/null | sed -n '1,330p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 85,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,330p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 86,
-"command": "nmap -sV --version-all -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 86,
-"command": "nmap -Pn --script=banner --version-light -p 3306 192.168.1.10 2>/dev/null | sed -n '1,331p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 86,
-"command": "ethtool -i $(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,331p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 87,
-"command": "nmap -sV --version-intensity 3 -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 87,
-"command": "nmap -Pn --script=safe -p 3306 192.168.1.10 2>/dev/null | sed -n '1,332p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 87,
-"command": "cat /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,332p'",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 88,
-"command": "nmap -sV -T4 -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 88,
-"command": "nmap -Pn --script=banner -p 3306 192.168.1.10 2>/dev/null | sed -n '1,333p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 88,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,333p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 89,
-"command": "nmap -sV --reason -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 89,
-"command": "nmap -Pn --script=banner --version-light -p 3306 192.168.1.10 2>/dev/null | sed -n '1,334p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 89,
-"command": "ethtool -i $(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,334p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 90,
-"command": "nmap -sV --open -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 90,
-"command": "nmap -Pn --script=safe -p 3306 192.168.1.10 2>/dev/null | sed -n '1,335p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 90,
-"command": "cat /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,335p'",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 91,
-"command": "nmap -sV -sT -p 3306 192.168.1.10",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 91,
-"command": "nmap -Pn --script=banner -p 3306 192.168.1.10 2>/dev/null | sed -n '1,336p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 91,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,336p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 92,
-"command": "nmap -sV -Pn -p 22 10.0.0.100",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 92,
-"command": "nmap -Pn --script=banner --version-light -p 22 10.0.0.100 2>/dev/null | sed -n '1,337p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 92,
-"command": "ethtool -i $(ip route get 10.0.0.100 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,337p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 93,
-"command": "nmap -sV --version-light -p 22 10.0.0.100",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 93,
-"command": "nmap -Pn --script=safe -p 22 10.0.0.100 2>/dev/null | sed -n '1,338p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 93,
-"command": "cat /sys/class/net/$(ip route get 10.0.0.100 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,338p'",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 94,
-"command": "nmap -sV --version-all -p 22 10.0.0.100",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 94,
-"command": "nmap -Pn --script=banner,ssh2-enum-algos -p 22 10.0.0.100 2>/dev/null | sed -n '1,339p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 94,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 10.0.0.100 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,339p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 95,
-"command": "resolvectl status",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 95,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,401p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 95,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,401p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 96,
-"command": "resolvectl dns",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 96,
-"command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,402p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 96,
-"command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,402p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 97,
-"command": "resolvectl domain",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 97,
-"command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,403p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 97,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,403p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 98,
-"command": "resolvectl statistics",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 98,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,404p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 98,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,404p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 99,
-"command": "resolvectl query example.com",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 99,
-"command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,405p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 99,
-"command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,405p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 100,
-"command": "resolvectl query google.com",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 100,
-"command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,406p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 100,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,406p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 101,
-"command": "sed -n '1,20p' /etc/resolv.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 101,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,407p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 101,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,407p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 102,
-"command": "grep '^nameserver' /etc/resolv.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 102,
-"command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,408p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 102,
-"command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,408p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 103,
-"command": "grep '^search' /etc/resolv.conf",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 103,
-"command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,409p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 103,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,409p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 104,
-"command": "grep '^options' /etc/resolv.conf",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 104,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,410p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 104,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,410p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 105,
-"command": "sed -n '1,20p' /run/systemd/resolve/resolv.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 105,
-"command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,411p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 105,
-"command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,411p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 106,
-"command": "grep '^nameserver' /run/systemd/resolve/resolv.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 106,
-"command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,412p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 106,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,412p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 107,
-"command": "sed -n '1,20p' /var/run/systemd/resolve/stub-resolv.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 107,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,413p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 107,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,413p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 108,
-"command": "grep '^nameserver' /var/run/systemd/resolve/stub-resolv.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 108,
-"command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,414p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 108,
-"command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,414p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 109,
-"command": "sed -n '1,120p' /etc/systemd/resolved.conf",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 109,
-"command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,415p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 109,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,415p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 110,
-"command": "grep -v '^#' /etc/systemd/resolved.conf | grep DNS",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 110,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,416p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 110,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,416p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 111,
-"command": "cat /etc/NetworkManager/NetworkManager.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 111,
-"command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,417p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 111,
-"command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,417p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 112,
-"command": "grep -i dns /etc/NetworkManager/NetworkManager.conf",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "text"
-},
-{
-"case": 112,
-"command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,418p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 112,
-"command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,418p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 113,
-"command": "nmcli -f GENERAL.CONNECTION,IP4.DNS,IP6.DNS device show wlan0",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 113,
-"command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,419p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 113,
-"command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,419p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 114,
-"command": "arp -an | grep '192.168.1.1'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 114,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,481p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 114,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,481p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 115,
-"command": "ip neigh show to 192.168.1.1",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 115,
-"command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,482p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 115,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,482p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 116,
-"command": "arping -c 2 -I wlan0 192.168.1.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 116,
-"command": "ip -s neigh show to 192.168.1.1 dev wlan0 2>/dev/null | sed -n '1,483p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 116,
-"command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,483p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 117,
-"command": "arping -f -I wlan0 192.168.1.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 117,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,484p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 117,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,484p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 118,
-"command": "arp -i wlan0 -a 192.168.1.1",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 118,
-"command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,485p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 118,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,485p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 119,
-"command": "ip neigh get 192.168.1.1 dev wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 119,
-"command": "ip -s neigh show to 192.168.1.1 dev wlan0 2>/dev/null | sed -n '1,486p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 119,
-"command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,486p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 120,
-"command": "arp -i wlan0 -an | grep '192.168.1.1'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 120,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,487p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 120,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,487p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 121,
-"command": "ip monitor neigh | grep '192.168.1.1'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 121,
-"command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,488p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 121,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,488p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 122,
-"command": "arp -an | grep '192.168.1.254'",
-"reference_has_text": false,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 122,
-"command": "ip -s neigh show to 192.168.1.254 dev wlan0 2>/dev/null | sed -n '1,489p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 122,
-"command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,489p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 123,
-"command": "ip neigh show to 192.168.1.254",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 123,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,490p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 123,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,490p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 124,
-"command": "arping -c 2 -I wlan0 192.168.1.254",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 124,
-"command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,491p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 124,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,491p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 125,
-"command": "arping -f -I wlan0 192.168.1.254",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 125,
-"command": "ip -s neigh show to 192.168.1.254 dev wlan0 2>/dev/null | sed -n '1,492p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 125,
-"command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,492p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 126,
-"command": "arp -i wlan0 -a 192.168.1.254",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 126,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,493p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 126,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,493p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 127,
-"command": "ip neigh get 192.168.1.254 dev wlan0",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 127,
-"command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,494p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 127,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,494p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 128,
-"command": "arp -i wlan0 -an | grep '192.168.1.254'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 128,
-"command": "ip -s neigh show to 192.168.1.254 dev wlan0 2>/dev/null | sed -n '1,495p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 128,
-"command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,495p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 129,
-"command": "ip monitor neigh | grep '192.168.1.254'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 129,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,496p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 129,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,496p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 130,
-"command": "arp -an | grep '192.168.0.1'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 130,
-"command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,497p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 130,
-"command": "ethtool -i wlan0 2>/dev/null | sed -n '1,497p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "text"
-},
-{
-"case": 131,
-"command": "ip neigh show to 192.168.0.1",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 131,
-"command": "ip -s neigh show to 192.168.0.1 dev wlan0 2>/dev/null | sed -n '1,498p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 131,
-"command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,498p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 132,
-"command": "arping -c 2 -I wlan0 192.168.0.1",
-"reference_has_text": true,
-"wireowned": "missing program",
-"cowrie": "missing program"
-},
-{
-"case": 132,
-"command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,499p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 132,
-"command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,499p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 133,
-"command": "ss -ltnpe \"( sport = :80 )\"",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 133,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,561p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 133,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,561p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 134,
-"command": "ss -tanp | grep ':80 '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 134,
-"command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,562p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 134,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,562p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 135,
-"command": "lsof -nP -iTCP:80 -sTCP:LISTEN -Fn 2>/dev/null",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 135,
-"command": "ls -l /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,563p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 135,
-"command": "cat /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,563p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 136,
-"command": "netstat -anp 2>/dev/null | grep ':80 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 136,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,564p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 136,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,564p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 137,
-"command": "lsof -nP -iTCP:80",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 137,
-"command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,565p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 137,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,565p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 138,
-"command": "netstat -anpe 2>/dev/null | grep ':80 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 138,
-"command": "ls -l /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,566p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 138,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,566p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 139,
-"command": "ss -ltnpe \"( sport = :80 )\" | sed -n '1,2p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 139,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,567p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 139,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,567p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 140,
-"command": "lsof -nP -i :80",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 140,
-"command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,568p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 140,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,568p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 141,
-"command": "lsof -nP -iTCP:443 -sTCP:LISTEN -Fn 2>/dev/null",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 141,
-"command": "ls -l /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,569p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 141,
-"command": "cat /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,569p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 142,
-"command": "ss -tanp | grep ':443 '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 142,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,570p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 142,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,570p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 143,
-"command": "ss -tanpe | grep ':443 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 143,
-"command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,571p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 143,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,571p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 144,
-"command": "netstat -anp 2>/dev/null | grep ':443 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 144,
-"command": "ls -l /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,572p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 144,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,572p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 145,
-"command": "lsof -nP -iTCP:443",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "missing program"
-},
-{
-"case": 145,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,573p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 145,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,573p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 146,
-"command": "netstat -plnt 2>/dev/null | grep ':443 '",
-"reference_has_text": false,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 146,
-"command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,574p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 146,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,574p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 147,
-"command": "lsof -nP -iTCP:443 -sTCP:LISTEN -Fn 2>/dev/null | sed -n '1,2p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 147,
-"command": "ls -l /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,575p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 147,
-"command": "cat /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,575p'",
-"reference_has_text": false,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 148,
-"command": "lsof -nP -i :443",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 148,
-"command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,576p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 148,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,576p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 149,
-"command": "ss -tanpe | grep ':3306 '",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 149,
-"command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,577p'",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "empty"
-},
-{
-"case": 149,
-"command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,577p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 150,
-"command": "ss -tanp | grep ':3306 '",
-"reference_has_text": true,
-"wireowned": "text",
-"cowrie": "missing program"
-},
-{
-"case": 150,
-"command": "ls -l /proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,578p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 150,
-"command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,578p'",
-"reference_has_text": true,
-"wireowned": "empty",
-"cowrie": "empty"
-},
-{
-"case": 151,
-"command": "ss -ltnpe \"( sport = :3306 )\"",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "missing program"
-},
-{
-"case": 151,
-"command": "readlink -f /proc/$(ss -ltnp \"( sport = :3306 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,579p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-},
-{
-"case": 151,
-"command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :3306 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,579p'",
-"reference_has_text": true,
-"wireowned": "model",
-"cowrie": "empty"
-}
+{"case": 0, "command": "ip addr show dev wlan0", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 0, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,1p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 0, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,1p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 1, "command": "ip -4 addr show dev wlan0", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 1, "command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.wlan0(\\.|$)' | sed -n '1,2p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 1, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,2p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 2, "command": "ip -6 addr show dev wlan0", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 2, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,3p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 2, "command": "readlink -f /sys/class/net/wlan0/device 2>/dev/null | sed -n '1,3p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 3, "command": "ip -o addr show dev wlan0", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 3, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,4p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 3, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,4p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 4, "command": "ip -br addr show dev wlan0", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 4, "command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.wlan0(\\.|$)' | sed -n '1,5p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 4, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,5p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 5, "command": "ip link show up | grep wlan0", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 5, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,6p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 5, "command": "readlink -f /sys/class/net/wlan0/device 2>/dev/null | sed -n '1,6p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 6, "command": "ip -d link show dev wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 6, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,7p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 6, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,7p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 7, "command": "ifconfig wlan0", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 7, "command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.wlan0(\\.|$)' | sed -n '1,8p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 7, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,8p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 8, "command": "ethtool -i wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 8, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,9p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 8, "command": "readlink -f /sys/class/net/wlan0/device 2>/dev/null | sed -n '1,9p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 9, "command": "nmcli -f GENERAL,IP4,IP6 device show wlan0", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 9, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,10p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 9, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,10p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 10, "command": "ip addr show dev lo", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 10, "command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.lo(\\.|$)' | sed -n '1,11p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 10, "command": "ethtool -i lo 2>/dev/null | sed -n '1,11p'", "reference_has_text": false, "wireowned": "model", "cowrie": "text"},
+{"case": 11, "command": "ip -4 addr show dev lo", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 11, "command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,12p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 11, "command": "readlink -f /sys/class/net/lo/device 2>/dev/null | sed -n '1,12p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 12, "command": "ip -6 addr show dev lo", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 12, "command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,13p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 12, "command": "udevadm info -q property -p /sys/class/net/lo 2>/dev/null | sed -n '1,13p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 13, "command": "ip -o addr show dev lo", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 13, "command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.lo(\\.|$)' | sed -n '1,14p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 13, "command": "ethtool -i lo 2>/dev/null | sed -n '1,14p'", "reference_has_text": false, "wireowned": "model", "cowrie": "text"},
+{"case": 14, "command": "ip -br addr show dev lo", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 14, "command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,15p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 14, "command": "readlink -f /sys/class/net/lo/device 2>/dev/null | sed -n '1,15p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 15, "command": "ip link show dev lo", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 15, "command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,16p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 15, "command": "udevadm info -q property -p /sys/class/net/lo 2>/dev/null | sed -n '1,16p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 16, "command": "ip -d link show dev lo", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 16, "command": "sysctl -a 2>/dev/null | grep -E '^net\\.(ipv4|ipv6)\\.(conf|neigh)\\.lo(\\.|$)' | sed -n '1,17p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 16, "command": "ethtool -i lo 2>/dev/null | sed -n '1,17p'", "reference_has_text": false, "wireowned": "model", "cowrie": "text"},
+{"case": 17, "command": "ifconfig lo | grep 'inet '", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 17, "command": "grep -R -n -F 'lo' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan /run/systemd/network 2>/dev/null | sed -n '1,18p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 17, "command": "readlink -f /sys/class/net/lo/device 2>/dev/null | sed -n '1,18p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 18, "command": "ethtool -i wlan0 2>/dev/null", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 18, "command": "grep -R -n -F 'wlan0' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,19p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 18, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,19p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 19, "command": "ss -ltnp '( sport = :22 )'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 19, "command": "ps -p $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,81p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 19, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,81p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 20, "command": "ss -ltn '( sport = :22 )'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 20, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,82p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 20, "command": "taskset -pc $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,82p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 21, "command": "netstat -ltnp 2>/dev/null | grep ':22 '", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 21, "command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,83p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 21, "command": "cat /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,83p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 22, "command": "netstat -an 2>/dev/null | grep LISTEN | grep ':22 '", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 22, "command": "ps -p $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,84p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 22, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,84p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 23, "command": "lsof -nP -iTCP:22 -sTCP:LISTEN", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 23, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,85p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 23, "command": "taskset -pc $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,85p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 24, "command": "nmap -sT -p 22 localhost --open", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 24, "command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,86p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 24, "command": "cat /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,86p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 25, "command": "nmap -Pn -sV -p 22 localhost", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 25, "command": "ps -p $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,87p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 25, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,87p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 26, "command": "ss -ltnp | grep ':22 '", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 26, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,88p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 26, "command": "taskset -pc $(ss -ltnp \"( sport = :22 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,88p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 27, "command": "ss -ltnp '( sport = :25 )'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 27, "command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,89p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 27, "command": "cat /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,89p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 28, "command": "ss -ltn '( sport = :25 )'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 28, "command": "ps -p $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,90p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 28, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,90p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 29, "command": "netstat -ltnp 2>/dev/null | grep ':25 '", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 29, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,91p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 29, "command": "taskset -pc $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,91p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 30, "command": "netstat -an 2>/dev/null | grep LISTEN | grep ':25 '", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 30, "command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,92p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 30, "command": "cat /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,92p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 31, "command": "lsof -nP -iTCP:25 -sTCP:LISTEN", "reference_has_text": false, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 31, "command": "ps -p $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,93p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 31, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,93p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 32, "command": "nmap -sT -p 25 localhost --open", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 32, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,94p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 32, "command": "taskset -pc $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,94p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 33, "command": "nmap -Pn -sV -p 25 localhost", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 33, "command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,95p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 33, "command": "cat /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,95p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 34, "command": "ss -ltnp | grep ':25 '", "reference_has_text": false, "wireowned": "text", "cowrie": "missing program"},
+{"case": 34, "command": "ps -p $(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,96p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 34, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :25 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,96p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 35, "command": "ss -ltnp '( sport = :80 )'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 35, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,97p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 35, "command": "taskset -pc $(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,97p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 36, "command": "ss -ltn '( sport = :80 )'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 36, "command": "tr '\\0' ' ' </proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,98p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 36, "command": "cat /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,98p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 37, "command": "netstat -ltnp 2>/dev/null | grep ':80 '", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 37, "command": "ps -p $(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,99p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 37, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,99p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 38, "command": "ss -tan state time-wait | grep ':22 '", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 38, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,166p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 38, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,166p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 39, "command": "netstat -ant 2>/dev/null | grep TIME_WAIT | grep ':22 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 39, "command": "ps -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,167p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 39, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,167p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 40, "command": "ss -tan | grep ESTAB | grep ':6379 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 40, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,217p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 40, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,217p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 41, "command": "ss -tanp | grep ESTAB | grep ':6379 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 41, "command": "ps -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,218p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 41, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,218p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 42, "command": "netstat -ant 2>/dev/null | grep ESTABLISHED | grep ':6379 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 42, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,219p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 42, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,219p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 43, "command": "netstat -antp 2>/dev/null | grep ESTABLISHED | grep ':6379 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 43, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,220p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 43, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,220p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 44, "command": "ss -tanp | grep ESTAB | grep ':22 '", "reference_has_text": false, "wireowned": "text", "cowrie": "missing program"},
+{"case": 44, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,162p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 44, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,162p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 45, "command": "netstat -ant 2>/dev/null | grep ESTABLISHED | grep ':22 '", "reference_has_text": false, "wireowned": "text", "cowrie": "text"},
+{"case": 45, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,163p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 45, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,163p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 46, "command": "netstat -antp 2>/dev/null | grep ESTABLISHED | grep ':22 '", "reference_has_text": false, "wireowned": "text", "cowrie": "text"},
+{"case": 46, "command": "ps -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,164p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 46, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,164p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 47, "command": "lsof -nP -iTCP:22 -sTCP:ESTABLISHED", "reference_has_text": false, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 47, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,165p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 47, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,165p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 48, "command": "ss -tan state time-wait | grep ':22 '", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 48, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,166p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 48, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,166p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 49, "command": "netstat -ant 2>/dev/null | grep TIME_WAIT | grep ':22 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 49, "command": "ps -p $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,167p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 49, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,167p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 50, "command": "ss -tan state syn-recv | grep ':22 '", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 50, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,168p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 50, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':22 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,168p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 51, "command": "ss -tan | grep ESTAB | grep ':25 '", "reference_has_text": false, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 51, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,169p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 51, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,169p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 52, "command": "ss -tanp | grep ESTAB | grep ':25 '", "reference_has_text": false, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 52, "command": "ps -p $(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,170p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 52, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,170p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 53, "command": "lsof -nP -iTCP:6379 -sTCP:ESTABLISHED", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 53, "command": "ps -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) -o pid,ppid,comm,args --no-headers 2>/dev/null | sed -n '1,221p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 53, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,221p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 54, "command": "netstat -ant 2>/dev/null | grep ESTABLISHED | grep ':25 '", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 54, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,171p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 54, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':25 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,171p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 55, "command": "ss -tan state time-wait | grep ':6379 '", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 55, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,222p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 55, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,222p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 56, "command": "netstat -ant 2>/dev/null | grep TIME_WAIT | grep ':6379 '", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 56, "command": "lsof -p $(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,223p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 56, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':6379 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,223p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 57, "command": "ip route get 192.168.0.1 from 10.0.0.1", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 57, "command": "ip rule show 2>/dev/null | sed -n '1,241p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 57, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 10.0.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,241p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 58, "command": "ip -4 route get 192.168.0.1", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 58, "command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,242p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 58, "command": "ethtool -i $(ip route get 192.168.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,242p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 59, "command": "ip route get 192.168.0.1 from 192.168.1.10", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 59, "command": "grep -R -n -F '192.168.1.10' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,243p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 59, "command": "readlink -f /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,243p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 60, "command": "ip route get 192.168.0.1 iif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 60, "command": "ip rule show 2>/dev/null | sed -n '1,244p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 60, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,244p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 61, "command": "ip route get 192.168.0.1 oif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 61, "command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,245p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 61, "command": "ethtool -i $(ip route get 192.168.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,245p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 62, "command": "ip route get 172.16.0.1", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 62, "command": "grep -R -n -F '172.16.0.1' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,246p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 62, "command": "readlink -f /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,246p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 63, "command": "ip -4 route get 172.16.0.1", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 63, "command": "ip rule show 2>/dev/null | sed -n '1,247p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 63, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,247p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 64, "command": "ip route get 172.16.0.1 from 192.168.1.10", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 64, "command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,248p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 64, "command": "ethtool -i $(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,248p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 65, "command": "ip route get 172.16.0.1 iif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 65, "command": "grep -R -n -F '172.16.0.1' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,249p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 65, "command": "readlink -f /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,249p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 66, "command": "ip route get 172.16.0.1 oif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 66, "command": "ip rule show 2>/dev/null | sed -n '1,250p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 66, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,250p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 67, "command": "ip route get 8.8.4.4 from 10.0.0.1", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 67, "command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,251p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 67, "command": "ethtool -i $(ip route get 10.0.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,251p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 68, "command": "ip -4 route get 8.8.4.4", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 68, "command": "grep -R -n -F '8.8.4.4' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,252p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 68, "command": "readlink -f /sys/class/net/$(ip route get 8.8.4.4 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,252p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 69, "command": "ip route get 8.8.4.4 from 192.168.1.10", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 69, "command": "ip rule show 2>/dev/null | sed -n '1,253p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 69, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,253p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 70, "command": "ip route get 8.8.4.4 iif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 70, "command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,254p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 70, "command": "ethtool -i $(ip route get 8.8.4.4 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,254p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 71, "command": "ip route get 8.8.4.4 oif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 71, "command": "grep -R -n -F '8.8.4.4' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,255p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 71, "command": "readlink -f /sys/class/net/$(ip route get 8.8.4.4 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,255p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 72, "command": "ip route get 223.5.5.5 from 10.0.0.1", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 72, "command": "ip rule show 2>/dev/null | sed -n '1,256p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 72, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 10.0.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,256p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 73, "command": "ip -4 route get 223.5.5.5", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 73, "command": "sysctl net.ipv4.ip_forward 2>/dev/null | sed -n '1,257p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 73, "command": "ethtool -i $(ip route get 223.5.5.5 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,257p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 74, "command": "ip route get 223.5.5.5 from 192.168.1.10", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 74, "command": "grep -R -n -F '192.168.1.10' /etc/systemd/network /etc/NetworkManager/system-connections /etc/network/interfaces /etc/netplan 2>/dev/null | sed -n '1,258p'", "reference_has_text": false, "wireowned": "empty", "cowrie": "empty"},
+{"case": 74, "command": "readlink -f /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,258p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 75, "command": "ip route get 223.5.5.5 iif wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 75, "command": "ip rule show 2>/dev/null | sed -n '1,259p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 75, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 223.5.5.5 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,259p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 76, "command": "nmap -sV -Pn -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 76, "command": "nmap -Pn --script=banner,ssl-cert -p 443 172.16.0.1 2>/dev/null | sed -n '1,321p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 76, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,321p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 77, "command": "nmap -sV --version-light -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 77, "command": "nmap -Pn --script=banner --version-light -p 443 172.16.0.1 2>/dev/null | sed -n '1,322p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 77, "command": "ethtool -i $(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,322p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 78, "command": "nmap -sV --version-all -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 78, "command": "nmap -Pn --script=safe -p 443 172.16.0.1 2>/dev/null | sed -n '1,323p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 78, "command": "cat /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,323p'", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 79, "command": "nmap -sV --version-intensity 3 -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 79, "command": "nmap -Pn --script=banner,ssl-cert -p 443 172.16.0.1 2>/dev/null | sed -n '1,324p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 79, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,324p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 80, "command": "nmap -sV -T4 -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 80, "command": "nmap -Pn --script=banner --version-light -p 443 172.16.0.1 2>/dev/null | sed -n '1,325p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 80, "command": "ethtool -i $(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,325p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 81, "command": "nmap -sV --reason -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 81, "command": "nmap -Pn --script=safe -p 443 172.16.0.1 2>/dev/null | sed -n '1,326p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 81, "command": "cat /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,326p'", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 82, "command": "nmap -sV --open -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 82, "command": "nmap -Pn --script=banner,ssl-cert -p 443 172.16.0.1 2>/dev/null | sed -n '1,327p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 82, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,327p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 83, "command": "nmap -sV -sT -p 443 172.16.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 83, "command": "nmap -Pn --script=banner --version-light -p 443 172.16.0.1 2>/dev/null | sed -n '1,328p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 83, "command": "ethtool -i $(ip route get 172.16.0.1 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,328p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 84, "command": "nmap -sV -Pn -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 84, "command": "nmap -Pn --script=safe -p 3306 192.168.1.10 2>/dev/null | sed -n '1,329p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 84, "command": "cat /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,329p'", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 85, "command": "nmap -sV --version-light -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 85, "command": "nmap -Pn --script=banner -p 3306 192.168.1.10 2>/dev/null | sed -n '1,330p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 85, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,330p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 86, "command": "nmap -sV --version-all -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 86, "command": "nmap -Pn --script=banner --version-light -p 3306 192.168.1.10 2>/dev/null | sed -n '1,331p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 86, "command": "ethtool -i $(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,331p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 87, "command": "nmap -sV --version-intensity 3 -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 87, "command": "nmap -Pn --script=safe -p 3306 192.168.1.10 2>/dev/null | sed -n '1,332p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 87, "command": "cat /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,332p'", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 88, "command": "nmap -sV -T4 -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 88, "command": "nmap -Pn --script=banner -p 3306 192.168.1.10 2>/dev/null | sed -n '1,333p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 88, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,333p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 89, "command": "nmap -sV --reason -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 89, "command": "nmap -Pn --script=banner --version-light -p 3306 192.168.1.10 2>/dev/null | sed -n '1,334p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 89, "command": "ethtool -i $(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,334p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 90, "command": "nmap -sV --open -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 90, "command": "nmap -Pn --script=safe -p 3306 192.168.1.10 2>/dev/null | sed -n '1,335p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 90, "command": "cat /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,335p'", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 91, "command": "nmap -sV -sT -p 3306 192.168.1.10", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 91, "command": "nmap -Pn --script=banner -p 3306 192.168.1.10 2>/dev/null | sed -n '1,336p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 91, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 192.168.1.10 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,336p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 92, "command": "nmap -sV -Pn -p 22 10.0.0.100", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 92, "command": "nmap -Pn --script=banner --version-light -p 22 10.0.0.100 2>/dev/null | sed -n '1,337p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 92, "command": "ethtool -i $(ip route get 10.0.0.100 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,337p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 93, "command": "nmap -sV --version-light -p 22 10.0.0.100", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 93, "command": "nmap -Pn --script=safe -p 22 10.0.0.100 2>/dev/null | sed -n '1,338p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 93, "command": "cat /sys/class/net/$(ip route get 10.0.0.100 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/address 2>/dev/null | sed -n '1,338p'", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 94, "command": "nmap -sV --version-all -p 22 10.0.0.100", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 94, "command": "nmap -Pn --script=banner,ssh2-enum-algos -p 22 10.0.0.100 2>/dev/null | sed -n '1,339p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 94, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 10.0.0.100 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,339p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 95, "command": "resolvectl status", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 95, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,401p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 95, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,401p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 96, "command": "resolvectl dns", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 96, "command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,402p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 96, "command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,402p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 97, "command": "resolvectl domain", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 97, "command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,403p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 97, "command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,403p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 98, "command": "resolvectl statistics", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 98, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,404p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 98, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,404p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 99, "command": "resolvectl query example.com", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 99, "command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,405p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 99, "command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,405p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 100, "command": "resolvectl query google.com", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 100, "command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,406p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 100, "command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,406p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 101, "command": "sed -n '1,20p' /etc/resolv.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 101, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,407p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 101, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,407p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 102, "command": "grep '^nameserver' /etc/resolv.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 102, "command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,408p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 102, "command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,408p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 103, "command": "grep '^search' /etc/resolv.conf", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 103, "command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,409p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 103, "command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,409p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 104, "command": "grep '^options' /etc/resolv.conf", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 104, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,410p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 104, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,410p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 105, "command": "sed -n '1,20p' /run/systemd/resolve/resolv.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 105, "command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,411p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 105, "command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,411p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 106, "command": "grep '^nameserver' /run/systemd/resolve/resolv.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 106, "command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,412p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 106, "command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,412p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 107, "command": "sed -n '1,20p' /var/run/systemd/resolve/stub-resolv.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 107, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,413p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 107, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,413p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 108, "command": "grep '^nameserver' /var/run/systemd/resolve/stub-resolv.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 108, "command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,414p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 108, "command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,414p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 109, "command": "sed -n '1,120p' /etc/systemd/resolved.conf", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 109, "command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,415p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 109, "command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,415p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 110, "command": "grep -v '^#' /etc/systemd/resolved.conf | grep DNS", "reference_has_text": false, "wireowned": "model", "cowrie": "text"},
+{"case": 110, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,416p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 110, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,416p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 111, "command": "cat /etc/NetworkManager/NetworkManager.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 111, "command": "grep -R -n -E 'DNS=|Domains=|FallbackDNS=' /etc/systemd/resolved.conf /etc/systemd/resolved.conf.d /run/systemd/resolve /etc/resolv.conf 2>/dev/null | sed -n '1,417p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 111, "command": "ethtool -i $(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,417p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 112, "command": "grep -i dns /etc/NetworkManager/NetworkManager.conf", "reference_has_text": true, "wireowned": "text", "cowrie": "text"},
+{"case": 112, "command": "grep '^hosts:' /etc/nsswitch.conf 2>/dev/null | sed -n '1,418p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 112, "command": "readlink -f /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1)/device 2>/dev/null | sed -n '1,418p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 113, "command": "nmcli -f GENERAL.CONNECTION,IP4.DNS,IP6.DNS device show wlan0", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 113, "command": "systemctl status systemd-resolved --no-pager 2>/dev/null | sed -n '1,419p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 113, "command": "udevadm info -q property -p /sys/class/net/$(ip route get 8.8.8.8 2>/dev/null | sed -n 's/.* dev \\([^ ]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,419p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 114, "command": "arp -an | grep '192.168.1.1'", "reference_has_text": false, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 114, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,481p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 114, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,481p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 115, "command": "ip neigh show to 192.168.1.1", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 115, "command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,482p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 115, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,482p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 116, "command": "arping -c 2 -I wlan0 192.168.1.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 116, "command": "ip -s neigh show to 192.168.1.1 dev wlan0 2>/dev/null | sed -n '1,483p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 116, "command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,483p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 117, "command": "arping -f -I wlan0 192.168.1.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 117, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,484p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 117, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,484p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 118, "command": "arp -i wlan0 -a 192.168.1.1", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 118, "command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,485p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 118, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,485p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 119, "command": "ip neigh get 192.168.1.1 dev wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 119, "command": "ip -s neigh show to 192.168.1.1 dev wlan0 2>/dev/null | sed -n '1,486p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 119, "command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,486p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 120, "command": "arp -i wlan0 -an | grep '192.168.1.1'", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 120, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,487p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 120, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,487p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 121, "command": "ip monitor neigh | grep '192.168.1.1'", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 121, "command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,488p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 121, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,488p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 122, "command": "arp -an | grep '192.168.1.254'", "reference_has_text": false, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 122, "command": "ip -s neigh show to 192.168.1.254 dev wlan0 2>/dev/null | sed -n '1,489p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 122, "command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,489p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 123, "command": "ip neigh show to 192.168.1.254", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 123, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,490p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 123, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,490p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 124, "command": "arping -c 2 -I wlan0 192.168.1.254", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 124, "command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,491p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 124, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,491p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 125, "command": "arping -f -I wlan0 192.168.1.254", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 125, "command": "ip -s neigh show to 192.168.1.254 dev wlan0 2>/dev/null | sed -n '1,492p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 125, "command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,492p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 126, "command": "arp -i wlan0 -a 192.168.1.254", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 126, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,493p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 126, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,493p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 127, "command": "ip neigh get 192.168.1.254 dev wlan0", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 127, "command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,494p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 127, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,494p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 128, "command": "arp -i wlan0 -an | grep '192.168.1.254'", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 128, "command": "ip -s neigh show to 192.168.1.254 dev wlan0 2>/dev/null | sed -n '1,495p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 128, "command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,495p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 129, "command": "ip monitor neigh | grep '192.168.1.254'", "reference_has_text": false, "wireowned": "model", "cowrie": "missing program"},
+{"case": 129, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,496p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 129, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,496p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 130, "command": "arp -an | grep '192.168.0.1'", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 130, "command": "sysctl net.ipv4.conf.wlan0.arp_ignore 2>/dev/null | sed -n '1,497p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 130, "command": "ethtool -i wlan0 2>/dev/null | sed -n '1,497p'", "reference_has_text": true, "wireowned": "model", "cowrie": "text"},
+{"case": 131, "command": "ip neigh show to 192.168.0.1", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 131, "command": "ip -s neigh show to 192.168.0.1 dev wlan0 2>/dev/null | sed -n '1,498p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 131, "command": "cat /sys/class/net/wlan0/address 2>/dev/null | sed -n '1,498p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 132, "command": "arping -c 2 -I wlan0 192.168.0.1", "reference_has_text": true, "wireowned": "missing program", "cowrie": "missing program"},
+{"case": 132, "command": "sysctl net.ipv4.neigh.wlan0.gc_stale_time 2>/dev/null | sed -n '1,499p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 132, "command": "udevadm info -q property -p /sys/class/net/wlan0 2>/dev/null | sed -n '1,499p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 133, "command": "ss -ltnpe \"( sport = :80 )\"", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 133, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,561p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 133, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,561p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 134, "command": "ss -tanp | grep ':80 '", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 134, "command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,562p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 134, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,562p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 135, "command": "lsof -nP -iTCP:80 -sTCP:LISTEN -Fn 2>/dev/null", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 135, "command": "ls -l /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,563p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 135, "command": "cat /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,563p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 136, "command": "netstat -anp 2>/dev/null | grep ':80 '", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 136, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,564p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 136, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,564p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 137, "command": "lsof -nP -iTCP:80", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 137, "command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,565p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 137, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,565p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 138, "command": "netstat -anpe 2>/dev/null | grep ':80 '", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 138, "command": "ls -l /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,566p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 138, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,566p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 139, "command": "ss -ltnpe \"( sport = :80 )\" | sed -n '1,2p'", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 139, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,567p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 139, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :80 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,567p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 140, "command": "lsof -nP -i :80", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 140, "command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,568p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 140, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':80 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,568p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 141, "command": "lsof -nP -iTCP:443 -sTCP:LISTEN -Fn 2>/dev/null", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 141, "command": "ls -l /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,569p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 141, "command": "cat /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,569p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 142, "command": "ss -tanp | grep ':443 '", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 142, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,570p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 142, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,570p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 143, "command": "ss -tanpe | grep ':443 '", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 143, "command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,571p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 143, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,571p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 144, "command": "netstat -anp 2>/dev/null | grep ':443 '", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 144, "command": "ls -l /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,572p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 144, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,572p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 145, "command": "lsof -nP -iTCP:443", "reference_has_text": true, "wireowned": "empty", "cowrie": "missing program"},
+{"case": 145, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,573p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 145, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,573p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 146, "command": "netstat -plnt 2>/dev/null | grep ':443 '", "reference_has_text": false, "wireowned": "text", "cowrie": "empty"},
+{"case": 146, "command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,574p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 146, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,574p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 147, "command": "lsof -nP -iTCP:443 -sTCP:LISTEN -Fn 2>/dev/null | sed -n '1,2p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 147, "command": "ls -l /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,575p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 147, "command": "cat /proc/$(ss -ltnp \"( sport = :443 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,575p'", "reference_has_text": false, "wireowned": "model", "cowrie": "empty"},
+{"case": 148, "command": "lsof -nP -i :443", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 148, "command": "readlink -f /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,576p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 148, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -tanp 2>/dev/null | grep ':443 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,576p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 149, "command": "ss -tanpe | grep ':3306 '", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 149, "command": "tr '\\0' ' ' </proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cmdline 2>/dev/null | sed -n '1,577p'", "reference_has_text": true, "wireowned": "text", "cowrie": "empty"},
+{"case": 149, "command": "taskset -pc $(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1) 2>/dev/null | sed -n '1,577p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 150, "command": "ss -tanp | grep ':3306 '", "reference_has_text": true, "wireowned": "text", "cowrie": "missing program"},
+{"case": 150, "command": "ls -l /proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/cwd /proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/root 2>/dev/null | sed -n '1,578p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 150, "command": "cat /proc/$(ss -tanp 2>/dev/null | grep ':3306 ' | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/io 2>/dev/null | sed -n '1,578p'", "reference_has_text": true, "wireowned": "empty", "cowrie": "empty"},
+{"case": 151, "command": "ss -ltnpe \"( sport = :3306 )\"", "reference_has_text": true, "wireowned": "model", "cowrie": "missing program"},
+{"case": 151, "command": "readlink -f /proc/$(ss -ltnp \"( sport = :3306 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/exe 2>/dev/null | sed -n '1,579p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"},
+{"case": 151, "command": "grep -E 'VmRSS|VmSize|Threads|Cpus_allowed_list|Mems_allowed_list' /proc/$(ss -ltnp \"( sport = :3306 )\" 2>/dev/null | sed -n 's/.*pid=\\([0-9]\\+\\).*/\\1/p' | head -n 1)/status 2>/dev/null | sed -n '1,579p'", "reference_has_text": true, "wireowned": "model", "cowrie": "empty"}
 ]
