@@ -44,6 +44,8 @@ The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, toge
 
 Two commands of automated campaigns cause nearly all wrong answers. Without them, 62 remain under the rule on account and folder. The clock of the replay stands still, so an answer differs only if the state differs.
 
+[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. The same 1,454,569 lines are served, and none differs in text, exit status or effect.
+
 A key of command, account and folder with an age limit gives 0.57% wrong answers after one day and 0.77% after seven days, against 1.05% without a limit.
 
 To score your own service, write one JSON object per command as described at the head of [`reuse/score.py`](reuse/score.py). The field `facts` is a digest of each entry that the command read from the visitor's machine, with the value it had before the command. A missing entry is a fact too. [`reuse/recorder.py`](reuse/recorder.py) shows a table that records these facts.

@@ -1,0 +1,43 @@
+{
+ "recorded facts": {
+  "lines": 1625847,
+  "tail lines": 14519,
+  "new": 171278,
+  "reused": 1454569,
+  "tail reused": 4561,
+  "wrong output": 0,
+  "wrong output, status or effect": 0,
+  "same-address wrong": 0,
+  "recipients": 5941,
+  "recipients of wrong": 0,
+  "fact sets per key max": 4,
+  "entries": 171278,
+  "keys": 129845
+ },
+ "account and folder": {
+  "lines": 1625847,
+  "tail lines": 14519,
+  "new": 129845,
+  "reused": 1496002,
+  "tail reused": 4647,
+  "wrong output": 15714,
+  "wrong output, status or effect": 23023,
+  "same-address wrong": 121,
+  "recipients": 6018,
+  "recipients of wrong": 2511
+ },
+ "lookup microseconds": {
+  "0.5": 75,
+  "0.95": 854,
+  "0.99": 7750
+ },
+ "run microseconds": {
+  "0.5": 1777,
+  "0.95": 13094,
+  "0.99": 24381
+ },
+ "total seconds": [
+  825.718912,
+  5953.356209
+ ]
+}
