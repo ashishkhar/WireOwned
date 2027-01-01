@@ -39,5 +39,12 @@
  "total seconds": [
   738.907763,
   5452.306934
- ]
+ ],
+ "without_change": {
+  "answered": 1625848,
+  "answered_without_change": 1504369,
+  "reused": 1454569,
+  "reused_without_change": 1401539,
+  "of_these_different": 0
+ }
 }

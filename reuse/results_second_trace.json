@@ -5,14 +5,17 @@
  "not_answered": {
   "uploads": 45049,
   "network_operator": 25746,
-  "other": 335
+  "other": 241
  },
  "distinct_texts": 51682,
  "site_address_pairs": 1195,
  "lines_after_a_change": 703187,
  "account_and_folder_wrong_percent": {
-  "low": 0.476883170684631,
-  "high": 0.8721434541927547
+  "rate": 0.6758355255027277,
+  "low": 0.46369049716359534,
+  "high": 0.8569337724112697,
+  "addresses": 631,
+  "resamples": 2000
  },
  "wrong_in_lines_that_write_a_word_to_one_temporary_file": 3756,
  "rules": {
@@ -131,11 +134,44 @@
    "recipients_of_wrong_answers": 0
   }
  },
- "facts_checked_before_the_line": {
-  "reused": 546756,
-  "wrong text": 0,
-  "wrong text, status or effect": 1,
-  "recipients": 594,
-  "recipients_wrong": 0
+ "distinct_texts_answered": 6429,
+ "distinct_texts_of_uploads": 45025,
+ "addresses_that_write_a_word_to_one_temporary_file": 29,
+ "lookup_replay": {
+  "answered": 667409,
+  "not_answered": {
+   "uploads": 45049,
+   "network_operator": 25746,
+   "other": 335
+  },
+  "note": "94 lines read other facts in the second pass than in the first and count as not answered here",
+  "account and folder": {
+   "reused": 566407,
+   "wrong text": 3828,
+   "wrong text, status or effect": 12221,
+   "recipients": 602,
+   "recipients_wrong": 39
+  },
+  "unchanged machine": {
+   "reused": 33609,
+   "wrong text": 0,
+   "wrong text, status or effect": 99,
+   "recipients": 434,
+   "recipients_wrong": 0
+  },
+  "recorded facts": {
+   "reused": 546756,
+   "wrong text": 0,
+   "wrong text, status or effect": 1,
+   "recipients": 594,
+   "recipients_wrong": 0
+  },
+  "without_change": {
+   "answered": 667409,
+   "answered_without_change": 639998,
+   "reused": 546756,
+   "reused_without_change": 543844,
+   "of_these_different": 1
+  }
  }
 }

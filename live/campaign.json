@@ -9,7 +9,7 @@
   "local": 39428,
   "failed": 28811,
   "model": 3443,
-  "store": 60,
+  "store": 0,
   "addresses": 33911
  },
  "encoded_python": {
@@ -23,10 +23,28 @@
   "local": 2234,
   "failed": 722,
   "model": 339,
-  "store": 156
+  "store": 18
  },
  "addresses": 35391,
  "addresses_script_or_encoded": 34788,
  "stored_texts": 24,
- "stored_reuses": 2201
+ "stored_reuses": 2201,
+ "encoded_shell_text": {
+  "store": 198
+ },
+ "refused_by_wider_check_applied_afterward": 2200,
+ "sample_of_lines_with_a_recorded_script": {
+  "selection": "all lines passed to the model with a recorded script in seven intervals of 3 to 10 minutes",
+  "intervals_utc": [
+   "2026-12-31 18:00-18:10",
+   "2026-12-31 21:00-21:04",
+   "2026-12-31 22:20-22:24",
+   "2027-01-01 00:20-00:24",
+   "2027-01-01 01:30-01:34",
+   "2027-01-01 03:30-03:33",
+   "2027-01-01 06:00-06:04"
+  ],
+  "lines": 489,
+  "need_the_reply_of_an_outside_server": 483
+ }
 }

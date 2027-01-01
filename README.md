@@ -48,7 +48,7 @@ Two commands of automated campaigns cause nearly all wrong answers of the first 
 
 In a first run of the second trace, recorded facts gave two wrong answers. The recorder had missed that a listing of processes depends on the background jobs of the visitor. Both traces were replayed with this fact.
 
-[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. As many lines are served, 1,454,569, and none differs in text, exit status or recorded change. Every line still runs, since its fresh result is the reference.
+[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. As many lines of the first trace are served, 1,454,569, and none differs in text, exit status or recorded change. In the second trace 546,756 are served, all with the right text and one with a different recorded change. In 96.4% and 99.5% of these cases the line changes nothing. Every line still runs, since its fresh result is the reference.
 
 A key of command, account and folder with an age limit gives 0.57% wrong answers after one day and 0.77% after seven days, against 1.05% without a limit.
 
@@ -65,7 +65,11 @@ Every answer is compared byte for byte with Ubuntu 22.04. Each set ran three tim
 | third, unrelated change | 90 | 90 | 119 |
 | fourth, relevant change | 73 | 75 | 119 |
 
-For the second visitor of the first set, 117 answers came from the store and three were generated again. All 207 answers from the store were correct. The first answer would have been wrong for the fourth visitor in every case. Of 120 held-out requests that change the machine, 118 had the correct effect with Haiku and all 120 with Sonnet.
+For the second visitor of the first set, 117 answers came from the store and three were generated again. All 297 answers from the store were correct, 117 in the first set and 90 for each model in the held-out set. The first answer would have been wrong for the fourth visitor in every case. Of 120 held-out requests that change the machine, 118 had the correct effect with Haiku and all 120 with Sonnet.
+
+## How the tests were run
+
+[`MANIFEST.md`](MANIFEST.md) lists versions, time limits and settings, and the checks whose raw records are private.
 
 ## What can be repeated
 

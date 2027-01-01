@@ -56,3 +56,16 @@ def test_recorder_keeps_the_value_from_before():
     files.start()
     assert sorted(files) == ["/a", "/b"]
     assert files.facts()[0][0] == "every entry"
+
+
+def test_a_listing_reads_the_tables_behind_it():
+    """The number of entries in /proc depends on the background jobs of the visitor, also when no file was read."""
+    def count(jobs, note_jobs):
+        files, running = Recorded({"/etc/passwd": "root"}), Recorded(jobs)
+        names = len(running) if note_jobs else dict.__len__(running)
+        return 750 + names, files.facts() + running.facts()
+
+    (few, before), (more, after) = count({}, False), count({4021: "sleep 60"}, False)
+    assert few != more and before == after          # the missed fact: equal facts, different answers
+    (few, before), (more, after) = count({}, True), count({4021: "sleep 60"}, True)
+    assert few != more and before != after
