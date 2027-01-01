@@ -48,7 +48,7 @@ Two commands of automated campaigns cause nearly all wrong answers of the first 
 
 In a first run of the second trace, recorded facts gave two wrong answers. The recorder had missed that a listing of processes depends on the background jobs of the visitor. Both traces were replayed with this fact.
 
-[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. As many lines of the first trace are served, 1,454,569, and none differs in text, exit status or recorded change. In the second trace 546,756 are served, all with the right text and one with a different recorded change. In 96.4% and 99.5% of these cases the line changes nothing. Every line still runs, since its fresh result is the reference.
+[`reuse/lookup_first.json`](reuse/lookup_first.json) repeats the last rule with the facts checked before each line runs. As many lines of the first trace are served, 1,454,569, and none differs in text, exit status or recorded change. In the second trace 546,756 are served, all with the right text and one with a different recorded change. In 96.4% and 99.5% of these cases the stored run had changed nothing, apart from the counter of nested shells (`SHLVL`). The one different change of the second trace is among them. The shares estimate how often a service could skip the run, which was not tested. Every line still runs, since its fresh result is the reference.
 
 A key of command, account and folder with an age limit gives 0.57% wrong answers after one day and 0.77% after seven days, against 1.05% without a limit.
 

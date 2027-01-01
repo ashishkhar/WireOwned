@@ -45,6 +45,11 @@
    "2027-01-01 06:00-06:04"
   ],
   "lines": 489,
-  "need_the_reply_of_an_outside_server": 483
+  "need_the_reply_of_an_outside_server": 483,
+  "method": "numbers, digests and encoded text replaced by a placeholder, one line of each form run through the shell, its result applied to the form",
+  "forms": 22,
+  "shell_stopped_at_a_request_to_an_outside_server": 426,
+  "python_programs_not_run_by_the_shell": 57,
+  "of_these_contact_an_outside_server_in_the_decoded_text": 57
  }
 }
