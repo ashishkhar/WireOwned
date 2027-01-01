@@ -44,7 +44,7 @@ The scenario runner needs an SSH host on 127.0.0.1 with an account `admin`, toge
 
 The first trace covers 7 July to 12 December 2026 and guided the development of the shell. The second covers 13 to 29 December.
 
-Two commands of automated campaigns cause nearly all wrong answers of the first trace. Without them, 62 remain under the rule on account and folder. The clock of the replay stands still, so an answer differs only if the state differs. In the second trace, 3,756 of the 3,828 wrong answers belong to lines that write a word into one temporary file, which another account of the same visitor may own.
+Two commands of automated campaigns cause nearly all wrong answers of the first trace. Without them, 62 remain under the rule on account and folder. The clock of the replay advances only when a line sleeps, so an answer differs only if the state differs. In the second trace, 3,756 of the 3,828 wrong answers belong to lines that write a word into one temporary file, which another account of the same visitor may own.
 
 In a first run of the second trace, recorded facts gave two wrong answers. The recorder had missed that a listing of processes depends on the background jobs of the visitor. Both traces were replayed with this fact.
 
