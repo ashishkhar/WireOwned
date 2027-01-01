@@ -1,0 +1,32 @@
+{
+ "site": "riyadh",
+ "from": "2026-12-31 16:00",
+ "to": "2027-01-01 07:00",
+ "lines": 77648,
+ "before_lines": 553,
+ "before_model": 25,
+ "script_over_input": {
+  "local": 39428,
+  "failed": 28811,
+  "model": 3443,
+  "store": 60,
+  "addresses": 33911
+ },
+ "encoded_python": {
+  "local": 1,
+  "failed": 441,
+  "model": 28,
+  "store": 1985,
+  "addresses": 2373
+ },
+ "other": {
+  "local": 2234,
+  "failed": 722,
+  "model": 339,
+  "store": 156
+ },
+ "addresses": 35391,
+ "addresses_script_or_encoded": 34788,
+ "stored_texts": 24,
+ "stored_reuses": 2201
+}

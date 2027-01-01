@@ -6,7 +6,7 @@
  "listed_equals_read": 248,
  "texts": 54,
  "proposed_equals_text": 0,
- "median_relative_error": 5.12,
+ "median_relative_error": 5.09,
  "texts_left_out": 76,
  "file_calls_over_deadline": 73,
  "seconds_median": 40.87,

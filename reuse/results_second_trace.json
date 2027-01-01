@@ -1,0 +1,141 @@
+{
+ "period": "2026-12-13 to 2026-12-29",
+ "lines": 738539,
+ "answered": 667503,
+ "not_answered": {
+  "uploads": 45049,
+  "network_operator": 25746,
+  "other": 335
+ },
+ "distinct_texts": 51682,
+ "site_address_pairs": 1195,
+ "lines_after_a_change": 703187,
+ "account_and_folder_wrong_percent": {
+  "low": 0.476883170684631,
+  "high": 0.8721434541927547
+ },
+ "wrong_in_lines_that_write_a_word_to_one_temporary_file": 3756,
+ "rules": {
+  "command": {
+   "reused": 659834,
+   "new": 7669,
+   "wrong": 21125,
+   "wrong_for_another_source": 17855,
+   "sources_served_by_another": 741,
+   "recipients_of_wrong_answers": 123
+  },
+  "output check": {
+   "reused": 656011,
+   "new": 11492,
+   "wrong": 8382,
+   "wrong_for_another_source": 6772,
+   "sources_served_by_another": 738,
+   "recipients_of_wrong_answers": 111
+  },
+  "account and folder": {
+   "reused": 566410,
+   "new": 101093,
+   "wrong": 3828,
+   "wrong_for_another_source": 3202,
+   "sources_served_by_another": 602,
+   "recipients_of_wrong_answers": 39
+  },
+  "unchanged machine": {
+   "reused": 33609,
+   "new": 633894,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 434,
+   "recipients_of_wrong_answers": 0
+  },
+  "deployed rule": {
+   "reused": 32149,
+   "new": 635354,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 396,
+   "recipients_of_wrong_answers": 0
+  },
+  "equal history": {
+   "reused": 20646,
+   "new": 646857,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 421,
+   "recipients_of_wrong_answers": 0
+  },
+  "recorded facts": {
+   "reused": 546755,
+   "new": 120748,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 594,
+   "recipients_of_wrong_answers": 0
+  }
+ },
+ "rules_without_the_two_commands_of_the_first_trace": {
+  "command": {
+   "reused": 657037,
+   "new": 7665,
+   "wrong": 20968,
+   "wrong_for_another_source": 17701,
+   "sources_served_by_another": 713,
+   "recipients_of_wrong_answers": 45
+  },
+  "output check": {
+   "reused": 653214,
+   "new": 11488,
+   "wrong": 8225,
+   "wrong_for_another_source": 6618,
+   "sources_served_by_another": 710,
+   "recipients_of_wrong_answers": 32
+  },
+  "account and folder": {
+   "reused": 564611,
+   "new": 100091,
+   "wrong": 3794,
+   "wrong_for_another_source": 3178,
+   "sources_served_by_another": 590,
+   "recipients_of_wrong_answers": 21
+  },
+  "unchanged machine": {
+   "reused": 33588,
+   "new": 631114,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 426,
+   "recipients_of_wrong_answers": 0
+  },
+  "deployed rule": {
+   "reused": 32149,
+   "new": 632553,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 396,
+   "recipients_of_wrong_answers": 0
+  },
+  "equal history": {
+   "reused": 20625,
+   "new": 644077,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 409,
+   "recipients_of_wrong_answers": 0
+  },
+  "recorded facts": {
+   "reused": 546695,
+   "new": 118007,
+   "wrong": 0,
+   "wrong_for_another_source": 0,
+   "sources_served_by_another": 581,
+   "recipients_of_wrong_answers": 0
+  }
+ },
+ "facts_checked_before_the_line": {
+  "reused": 546756,
+  "wrong text": 0,
+  "wrong text, status or effect": 1,
+  "recipients": 594,
+  "recipients_wrong": 0
+ }
+}

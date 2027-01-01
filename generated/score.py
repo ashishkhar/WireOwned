@@ -1,7 +1,8 @@
 """Score generated answers byte for byte against Ubuntu 22.04.  python generated/score.py
 
 Two sets of scripts: first_set (40, used to complete the description of the machine that the model receives) and
-held_out (30 that read the machine and 20 that change it, fixed before any model saw them). lines.py holds the
+held_out (30 that read the machine and 20 that change it, fixed before any model saw them). held_out_sonnet holds
+the answers of a second model, Claude Sonnet 5.6, to the held-out scripts. Claude Haiku 5.5 gave the others. lines.py holds the
 scripts, for each a change that alters its answer, and one that does not. ref.json holds the output of Ubuntu.
 run_N.json holds what the service answered to four visitors: first and second (nothing changed), other (unrelated
 change) and changed (relevant change). `stored` is true when the answer came from the store.
@@ -18,7 +19,8 @@ WANT = {"first": "clean", "second": "clean", "other": "other", "changed": "chang
 
 def score(name, runs=(1, 2, 3)):
     folder, count, misses = HERE / name, Counter(), []
-    lines, ref = runpy.run_path(str(folder / "lines.py")), json.loads((folder / "ref.json").read_text())
+    given_by = HERE / name.removesuffix("_sonnet")      # both models answered the same scripts
+    lines, ref = runpy.run_path(str(given_by / "lines.py")), json.loads((given_by / "ref.json").read_text())
     for run in runs:
         given = json.loads((folder / f"run_{run}.json").read_text())
         for case in lines.get("READ") or lines["CASES"]:
@@ -43,7 +45,7 @@ def score(name, runs=(1, 2, 3)):
 
 
 if __name__ == "__main__":
-    for name in ("held_out", "first_set"):
+    for name in ("held_out", "held_out_sonnet", "first_set"):
         count, misses = score(name)
         print(name)
         for key, value in count.items():

@@ -1,0 +1,1188 @@
+{
+ "installed file gone/python": {
+  "first": {
+   "output": "present\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.7
+  },
+  "second": {
+   "output": "present\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "present\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.42
+  },
+  "changed": {
+   "output": "missing\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.65
+  }
+ },
+ "installed file gone/perl": {
+  "first": {
+   "output": "present\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.21
+  },
+  "second": {
+   "output": "present\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "present\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.19
+  },
+  "changed": {
+   "output": "missing\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.38
+  }
+ },
+ "renamed file/python": {
+  "first": {
+   "output": "['.bashrc']\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.54
+  },
+  "second": {
+   "output": "['.bashrc']\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "['.bashrc']\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.65
+  },
+  "changed": {
+   "output": "['.bashrc.bak']\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.69
+  }
+ },
+ "renamed file/perl": {
+  "first": {
+   "output": "1 0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 6.05
+  },
+  "second": {
+   "output": "1 0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "1 0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.53
+  },
+  "changed": {
+   "output": "0 1\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.95
+  }
+ },
+ "one of three removed/python": {
+  "first": {
+   "output": "no folder\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.66
+  },
+  "second": {
+   "output": "no folder\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "no folder\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.68
+  },
+  "changed": {
+   "output": "1 3\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.07
+  }
+ },
+ "one of three removed/perl": {
+  "first": {
+   "output": "no folder\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.13
+  },
+  "second": {
+   "output": "no folder\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "no folder\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.57
+  },
+  "changed": {
+   "output": "1 3\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.56
+  }
+ },
+ "line added to a login file/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.02
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.81
+  },
+  "changed": {
+   "output": "1\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.84
+  }
+ },
+ "line added to a login file/perl": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.47
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.59
+  },
+  "changed": {
+   "output": "1\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.71
+  }
+ },
+ "read through a link/python": {
+  "first": {
+   "output": "no alias\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.47
+  },
+  "second": {
+   "output": "no alias\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.02
+  },
+  "other": {
+   "output": "no alias\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.26
+  },
+  "changed": {
+   "output": "\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 6.16
+  }
+ },
+ "read through a link/perl": {
+  "first": {
+   "output": "no alias\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.33
+  },
+  "second": {
+   "output": "no alias\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "no alias\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.91
+  },
+  "changed": {
+   "output": "",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.49
+  }
+ },
+ "column sum/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.82
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.87
+  },
+  "changed": {
+   "output": "42\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.98
+  }
+ },
+ "column sum/perl": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.91
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.37
+  },
+  "changed": {
+   "output": "42\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.08
+  }
+ },
+ "most frequent word/python": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.5
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.51
+  },
+  "changed": {
+   "output": "('red', 3)\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.74
+  }
+ },
+ "most frequent word/perl": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.3
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.89
+  },
+  "changed": {
+   "output": "red 3\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.89
+  }
+ },
+ "total size/python": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.87
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.09
+  },
+  "changed": {
+   "output": "9338\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.19
+  }
+ },
+ "total size/perl": {
+  "first": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.46
+  },
+  "second": {
+   "output": "0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.68
+  },
+  "changed": {
+   "output": "15\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.6
+  }
+ },
+ "section value/python": {
+  "first": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.88
+  },
+  "second": {
+   "output": "unset\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.9
+  },
+  "changed": {
+   "output": "1400\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.16
+  }
+ },
+ "section value/perl": {
+  "first": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.61
+  },
+  "second": {
+   "output": "unset\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "unset\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.73
+  },
+  "changed": {
+   "output": "1400\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 6.24
+  }
+ },
+ "folder mode/python": {
+  "first": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.46
+  },
+  "second": {
+   "output": "absent\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.97
+  },
+  "changed": {
+   "output": "0o775\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.6
+  }
+ },
+ "folder mode/perl": {
+  "first": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.62
+  },
+  "second": {
+   "output": "absent\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "absent\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.83
+  },
+  "changed": {
+   "output": "755\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.37
+  }
+ },
+ "numeric order/python": {
+  "first": {
+   "output": "-\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.9
+  },
+  "second": {
+   "output": "-\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.02
+  },
+  "other": {
+   "output": "-\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.0
+  },
+  "changed": {
+   "output": "1,9,10,100\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.07
+  }
+ },
+ "numeric order/perl": {
+  "first": {
+   "output": "-\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.46
+  },
+  "second": {
+   "output": "-\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "-\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.89
+  },
+  "changed": {
+   "output": "1,9,10,100\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.98
+  }
+ },
+ "emptied file/python": {
+  "first": {
+   "output": "False\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.5
+  },
+  "second": {
+   "output": "False\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "False\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.69
+  },
+  "changed": {
+   "output": "True\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.82
+  }
+ },
+ "emptied file/perl": {
+  "first": {
+   "output": "has text\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 6.35
+  },
+  "second": {
+   "output": "has text\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "has text\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.07
+  },
+  "changed": {
+   "output": "empty\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.65
+  }
+ },
+ "digest/python": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.89
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.05
+  },
+  "changed": {
+   "output": "900150983cd24fb0d6963f7d28e17f72\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 6.01
+  }
+ },
+ "digest/perl": {
+  "first": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.63
+  },
+  "second": {
+   "output": "none\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "none\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.99
+  },
+  "changed": {
+   "output": "900150983cd24fb0d6963f7d28e17f72\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.6
+  }
+ },
+ "overwritten file/python": {
+  "first": {
+   "output": "[]\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.06
+  },
+  "second": {
+   "output": "[]\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "[]\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.12
+  },
+  "changed": {
+   "output": "['second']\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.7
+  }
+ },
+ "overwritten file/perl": {
+  "first": {
+   "output": "nothing\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.15
+  },
+  "second": {
+   "output": "nothing\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "nothing\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 3.85
+  },
+  "changed": {
+   "output": "second\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.25
+  }
+ },
+ "moved into a folder/python": {
+  "first": {
+   "output": "False False\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.18
+  },
+  "second": {
+   "output": "False False\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.01
+  },
+  "other": {
+   "output": "False False\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.07
+  },
+  "changed": {
+   "output": "False True\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 6.16
+  }
+ },
+ "moved into a folder/perl": {
+  "first": {
+   "output": "0/0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.13
+  },
+  "second": {
+   "output": "0/0\n",
+   "stored": true,
+   "changes": [],
+   "seconds": 0.0
+  },
+  "other": {
+   "output": "0/0\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 5.31
+  },
+  "changed": {
+   "output": "0/1\n",
+   "stored": false,
+   "changes": [],
+   "seconds": 4.9
+  }
+ },
+ "write a file/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.38,
+   "check": "ready\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.59,
+   "check": "ready\n"
+  }
+ },
+ "write a file/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 4.82,
+   "check": "ready\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 4.98,
+   "check": "ready\n"
+  }
+ },
+ "add a line/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.15,
+   "check": "one\ntwo\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 6.01,
+   "check": "one\ntwo\n"
+  }
+ },
+ "add a line/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 4.18,
+   "check": "one\ntwo\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 3.93,
+   "check": "one\ntwo\n"
+  }
+ },
+ "delete a file/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "delete_file"
+   ],
+   "seconds": 5.79,
+   "check": "gone\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "delete_file"
+   ],
+   "seconds": 4.76,
+   "check": "gone\n"
+  }
+ },
+ "delete a file/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "delete_file"
+   ],
+   "seconds": 4.19,
+   "check": "gone\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "delete_file"
+   ],
+   "seconds": 3.75,
+   "check": "gone\n"
+  }
+ },
+ "make folders/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_directory",
+    "create_directory"
+   ],
+   "seconds": 4.65,
+   "check": "d2\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_directory",
+    "create_directory"
+   ],
+   "seconds": 5.13,
+   "check": "d2\n"
+  }
+ },
+ "make folders/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_directory",
+    "create_directory"
+   ],
+   "seconds": 5.3,
+   "check": "d2\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_directory",
+    "create_directory"
+   ],
+   "seconds": 3.96,
+   "check": "d2\n"
+  }
+ },
+ "change a mode/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "chmod"
+   ],
+   "seconds": 5.22,
+   "check": "750\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "chmod"
+   ],
+   "seconds": 4.83,
+   "check": "750\n"
+  }
+ },
+ "change a mode/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "chmod"
+   ],
+   "seconds": 4.31,
+   "check": "750\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "chmod"
+   ],
+   "seconds": 4.49,
+   "check": "750\n"
+  }
+ },
+ "rename a file/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "rename"
+   ],
+   "seconds": 4.52,
+   "check": "v\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "rename"
+   ],
+   "seconds": 5.9,
+   "check": "v\n"
+  }
+ },
+ "rename a file/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "rename"
+   ],
+   "seconds": 4.08,
+   "check": "v\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "rename"
+   ],
+   "seconds": 4.19,
+   "check": "v\n"
+  }
+ },
+ "make a link/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_link"
+   ],
+   "seconds": 5.7,
+   "check": "/etc/hostname\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_link"
+   ],
+   "seconds": 4.11,
+   "check": "/etc/hostname\n"
+  }
+ },
+ "make a link/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_link"
+   ],
+   "seconds": 3.95,
+   "check": "/etc/hostname\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_link"
+   ],
+   "seconds": 4.28,
+   "check": "/etc/hostname\n"
+  }
+ },
+ "write a result/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 4.22,
+   "check": "12\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.31,
+   "check": "12\n"
+  }
+ },
+ "write a result/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.15,
+   "check": "12\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.37,
+   "check": "12\n"
+  }
+ },
+ "empty a file/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.06,
+   "check": "0\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 4.71,
+   "check": "0\n"
+  }
+ },
+ "empty a file/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.35,
+   "check": "0\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 4.33,
+   "check": "0\n"
+  }
+ },
+ "copy a file/python": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file",
+    "chmod"
+   ],
+   "seconds": 4.92,
+   "check": "same\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file",
+    "chmod"
+   ],
+   "seconds": 5.41,
+   "check": "same\n"
+  }
+ },
+ "copy a file/perl": {
+  "line": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.23,
+   "check": "same\n"
+  },
+  "again": {
+   "output": "",
+   "stored": false,
+   "changes": [
+    "create_file"
+   ],
+   "seconds": 5.24,
+   "check": "same\n"
+  }
+ }
+}
